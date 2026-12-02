@@ -2,7 +2,7 @@
 
 Module tạo **proposal phòng vệ**, giữ nguyên nguồn và external CSID contract. Không có training export, scam utterance generation hoặc API fallback. Codex CLI dùng dịch vụ ngoài qua login hiện tại, không là local inference.
 
-[Throughput benchmark 200 / 240 seconds](../../reports/THROUGHPUT_BENCHMARK.md) ghi kết quả preflight thực tế. Script `python data_pipeline/scripts/benchmark_annotation_throughput.py` chỉ kiểm dữ liệu và ghi báo cáo; không gọi model. Khi chưa đủ 200 unique non-greeting inputs đã được clearance, nó ghi `BLOCKED_BEFORE_DISPATCH` và exit nonzero, không thay bằng input lặp hoặc suy ra throughput giả.
+[Throughput benchmark 200 / 240 seconds](../../reports/THROUGHPUT_BENCHMARK.md) ghi lần chạy thực tế và QA tách riêng. `python data_pipeline/scripts/benchmark_annotation_throughput.py` chỉ recount/chọn dữ liệu, không gọi model; thêm `--run` để thực thi 8 batches × 25, tối đa 8 workers, single annotator, reasoning low, checkpoint từng batch và shared deadline 240 giây. Không thay bằng input lời chào lặp hoặc mô phỏng throughput. QA độc lập chỉ chạy trên 20 proposals phân tầng cần kiểm chứng và không là human gold.
 
 ```powershell
 python -m data_pipeline.annotation.agentic doctor
@@ -17,15 +17,15 @@ python data_pipeline/scripts/check_agentic_resume.py
 
 `smoke --fixture-provider` là test double, token numbers là fixtures, không là provider usage. `smoke` gọi Codex thật với bốn câu vô hại có hash cố định. Không dùng smoke hoặc fixtures để mở production. Chạy lại cùng config/rubric/code/source giữ run ID và checkpoint; không lặp model calls đã thành công.
 
-`privacy-prepare` kiểm terms, phát hiện/redact PII local, tạo 21 shard manifest theo toàn bộ 208.677 sample ID và snapshot private riêng. `prepare` chỉ chọn train families theo source, weak label, family, length, observation stage và flags; không gửi dữ liệu. Khi đã có privacy manifest hoàn chỉnh, nó chỉ đọc lại các source ID có certificate để kiểm source hash, source family/split và payload hash. Initial budgets CSID/ICFD/ViScamDial là 30/50/30. Khi không có payload đủ điều kiện, `calibrate` gọi model **0 lần**.
+`prepare` chọn train families local theo dataset permission, leakage prevention, dedup và quality, không gửi dữ liệu. Không dùng Privacy Filter, closed grammar, PII redaction hoặc Privacy Manifest làm điều kiện loại local. Initial calibration budgets CSID/ICFD/ViScamDial vẫn 30/50/30; benchmark dùng 200 ICFD. `privacy-prepare` là công cụ redaction/manifest lịch sử và tùy chọn, không là bước bắt buộc trước local selection. Khi không có payload đủ điều kiện external, `calibrate` gọi model **0 lần**.
 
-CSID chưa xác thực license của ZIP; ViScamDial vẫn anonymous-peer-review-only nên external processing giữ BLOCKED. ICFD có published defensive-research scope và tuyên bố identifiers là synthetic. Theo chỉ dẫn của người dùng, mode `conditional_verified_terms` chỉ cho xét các snapshot deidentified dùng cho nghiên cứu phòng vệ trong Codex. Đây là đánh giá vận hành có giới hạn, không là blanket grant cho thương mại, redistribution, training hoặc mọi API processing. Đặt `external_processing=false` vẫn là hard deny.
+CSID chưa xác thực license của ZIP; ViScamDial vẫn anonymous-peer-review-only nên external processing giữ BLOCKED. ICFD có published defensive-research scope và tuyên bố identifiers là synthetic. Mode `verified_synthetic_release` kiểm terms, SHA-256 các source shards và tái dựng payload được chọn từ nguồn, không giới hạn ở 391 greetings cũ. PII thật có bằng chứng luôn local-only. Đây không là blanket grant cho thương mại, redistribution hoặc training. Đặt `external_processing=false` vẫn là hard deny.
 
-Automatic certificate không dùng regex đơn thuần để tuyên bố mọi text sạch PII: chỉ chấp nhận grammar hữu hạn của greeting/low-information contexts ngắn, ASCII và các placeholder đã redact; mọi free text khác vẫn cần entity/privacy review. Rationale nguồn bị withheld nếu không thuộc tập template an toàn hữu hạn. Không xóa/sửa source rationale hoặc coi withheld là gold rỗng. Chứng nhận này là AUTOMATED_CLOSED_CONTEXT_CLEARED, không HUMAN_VERIFIED. Các mẫu này thiên lệch về prefix ngắn, không đại diện corpus hoặc thay đánh giá chất lượng annotation đầy đủ.
+391 automatic closed-context certificates thuộc pilot lịch sử, không là điều kiện selection hiện tại. Redaction vẫn có thể dùng để hiển thị review và bảo vệ dữ liệu thật; regex hits trong nguồn synthetic không tự chứng minh PII thật. Raw/canonical và original labels/rationales được giữ nguyên. Benchmark annotation/reviewer không thấy source labels/rationales hoặc future context.
 
 Config runtime: [annotation.yaml](../configs/annotation.yaml). Rubric draft: [ANNOTATION_RUBRIC.md](../rubrics/ANNOTATION_RUBRIC.md). Provider protocol trong `provider.py` có thể được triển khai bằng local open-weight model với license phù hợp; chưa có local model được cài hoặc chạy trong bước này.
 
-Để mở một pilot nguồn, người có thẩm quyền phải xác minh quyền review/external processing và ghi bằng chứng thật vào permission config. Redact snapshot trước khi dùng; không sửa raw. Người kiểm PII phải ghi clearance trong ignored `data_pipeline/private/agentic/clearances.json`:
+Các nguồn chưa có verified synthetic provenance vẫn cần bằng chứng quyền và clearance phù hợp trước external processing; PII thật chỉ xử lý local. Workflow clearance lịch sử (không bắt buộc cho ICFD verified synthetic) lưu trong ignored `data_pipeline/private/agentic/clearances.json`:
 
 ```json
 {"records":[{"sample_id":"<canonical hash>","provider":"codex","status":"HUMAN_REDACTION_CLEARED","payload_sha256":"<clearance_digest(record)>","privacy_reviewer":"<reviewer>","reviewed_at":"<review time>","evidence_reference":"<documented clearance>"}]}

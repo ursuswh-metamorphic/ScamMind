@@ -41,6 +41,6 @@ quality:
 permissions:
   # A grant must reference documented rights; a boolean alone is insufficient.
   CSID: {review: false, external_processing: false, evidence_reference: ''}
-  ICFD: {review: true, external_processing: conditional_verified_terms, evidence_reference: 'data_pipeline/results/agentic_dataset_rights.json#ICFD'}
+  ICFD: {review: true, external_processing: verified_synthetic_release, evidence_reference: 'data_pipeline/results/agentic_dataset_rights.json#ICFD'}
   ViScamDial: {review: false, external_processing: false, evidence_reference: ''}
 clearance_manifest: data_pipeline/private/agentic/clearances.json

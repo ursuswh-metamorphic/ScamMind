@@ -1,8 +1,8 @@
 # ETSA — internal defensive data preparation
 
-[Agentic annotation extension](annotation/agentic/README.md) dùng Codex CLI với permission/PII gates, calibration, independent review và checkpoint. [Kết quả annotation](reports/ANNOTATION_RESULTS.md) phân biệt live harmless smoke, dataset pilot bị chặn và human verification; không tự mở training pool.
+[Agentic annotation extension](annotation/agentic/README.md) dùng Codex CLI với dataset rights, synthetic provenance, calibration, independent review và checkpoint. Local selection không dùng privacy/redaction/closed-grammar gates; PII thật luôn local-only. [Benchmark thực tế 200 mẫu](reports/THROUGHPUT_BENCHMARK.md) và [eligibility recount](results/throughput_eligibility.json) là kết quả hiện tại; các pilot cũ giữ làm lịch sử, không tự mở training pool.
 
-ETSA dùng nguyên lý evidence/temporal alignment, không tuyên bố novelty hay reproduction Snorkel/ERASER/DEITA. Chưa training/model inference, bulk translation hoặc generative scam-target export.
+ETSA dùng nguyên lý evidence/temporal alignment, không tuyên bố novelty hay reproduction Snorkel/ERASER/DEITA. Đã chạy inference annotation bằng Codex; chưa training, bulk translation hoặc generative scam-target export.
 
 ```powershell
 python -m pip install -r data_pipeline/requirements.txt

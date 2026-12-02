@@ -8,6 +8,14 @@ from .privacy import certified_snapshot, POLICY_VERSION
 from .rights import verified_scope
 
 
+def real_personal_data(r):
+    """Explicit evidence beats a synthetic release declaration; regex is not provenance."""
+    meta = r.get('metadata', {})
+    return (any(meta.get(k) is True for k in ['contains_real_pii', 'real_pii_confirmed', 'real_personal_data'])
+            or bool(set(r.get('quality_flags', [])) & {'REAL_PII_CONFIRMED', 'REAL_PERSONAL_DATA'})
+            or r.get('privacy_status') in ['REAL_PII_CONFIRMED', 'REAL_PERSONAL_DATA'])
+
+
 def observed(r):
     return {'sample_id': r['sample_id'], 'conversation': r['conversation'],
             'observation_boundary': r['observation_boundary']}
@@ -52,7 +60,8 @@ def blockers(r, cfg, external, clearances, phase):
     if not permission.get('review'):
         reasons.append('SOURCE_REVIEW_PERMISSION')
     mode=permission.get('external_processing',False)
-    scope=bool(external and mode=='conditional_verified_terms' and verified_scope(cfg,r['source_dataset']))
+    scope=bool(external and mode in ['conditional_verified_terms', 'verified_synthetic_release']
+               and permission.get('evidence_reference') and verified_scope(cfg,r['source_dataset']))
     if external and not scope and (mode is not True or not permission.get('evidence_reference')):
         reasons.append('EXTERNAL_PROCESSING_PERMISSION_UNCONFIRMED')
     if not r['conversation']:
@@ -60,6 +69,19 @@ def blockers(r, cfg, external, clearances, phase):
     if any(x in r['quality_flags'] for x in ['INVALID_TIMESTAMP', 'INVALID_SOURCE_TIMESTAMP', 'UNORDERED_SOURCE']):
         reasons.append('INVALID_TEMPORAL_CONTEXT')
     if external:
+        if real_personal_data(r):
+            return reasons + ['REAL_PERSONAL_DATA_LOCAL_ONLY']
+        if mode == 'verified_synthetic_release':
+            release = cfg.get('_synthetic_release', {})
+            bound = cfg.get('_synthetic_payloads', {}).get(r['sample_id'])
+            if not (scope and r['source_dataset'] == 'ICFD' and release.get('verified')
+                    and release.get('revision') == r['source_revision']):
+                reasons.append('SYNTHETIC_RELEASE_NOT_VERIFIED')
+            if bound != clearance_digest(r):
+                reasons.append('SYNTHETIC_SOURCE_PAYLOAD_MISMATCH')
+            # Names/numbers in this verified release are declared synthetic by its
+            # authors. No redaction certificate or closed grammar is required.
+            return reasons
         grant = clearances.get(r['sample_id'], {})
         required = ['privacy_reviewer', 'reviewed_at', 'evidence_reference']
         automated=(scope and grant.get('status')=='AUTOMATED_CLOSED_CONTEXT_CLEARED'

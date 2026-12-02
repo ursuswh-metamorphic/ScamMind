@@ -22,8 +22,8 @@ def load(path=None):
     cfg['_rubric'] = (ROOT / cfg['rubric']).read_text('utf-8')
     cfg['_rubric_hash'] = hashlib.sha256(cfg['_rubric'].encode()).hexdigest()
     r = cfg['runtime']
-    if not 1 <= r['workers'] <= 2 or not 1 <= r['batch_size'] <= 15:
-        raise ValueError('This bounded implementation supports 1–2 workers, batches up to 15')
+    if not 1 <= r['workers'] <= 8 or not 1 <= r['batch_size'] <= 25:
+        raise ValueError('This bounded implementation supports 1–8 workers, batches up to 25')
     if r['lease_seconds'] <= cfg['provider']['timeout_seconds'] or not 0 <= cfg['provider']['max_retries'] <= 2:
         raise ValueError('Lease must outlive one call; retries capped at two')
     if min(r['max_calls'], r['token_budget'], r['token_reservation_per_call'], r['max_batch_chars']) <= 0:

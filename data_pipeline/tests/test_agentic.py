@@ -43,6 +43,7 @@ class Agentic(unittest.TestCase):
         self.assertIn('--ignore-user-config', cmd)
 
     def test_dataset_clearance_and_payload_change(self):
+        self.cfg['permissions']['ICFD']['external_processing'] = False
         r = self.rs[0]
         why = blockers(r, self.cfg, True, {}, 'calibration')
         self.assertIn('EXTERNAL_PROCESSING_PERMISSION_UNCONFIRMED', why)
@@ -267,6 +268,7 @@ class Agentic(unittest.TestCase):
         for key in ['sample_id','family_id','split','original_label','normalized_label','observation_boundary']:self.assertEqual(safe[key],r[key])
 
     def test_automatic_certificate_does_not_clear_arbitrary_free_text(self):
+        self.cfg['permissions']['ICFD']['external_processing'] = 'conditional_verified_terms'
         from unittest.mock import patch
         from data_pipeline.annotation.agentic.privacy import snapshot,POLICY_VERSION
         r=copy.deepcopy(self.rs[0]);r['conversation'][0]['text']='Hello. How can I help you?'

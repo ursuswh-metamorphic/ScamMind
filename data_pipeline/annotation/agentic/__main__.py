@@ -38,7 +38,7 @@ def main():
             frozen = require_frozen(store, cfg, active['fingerprint'], CodexBackend(cfg).identity)
             excluded = {(json.loads(t['record'])['source_dataset'], json.loads(t['record'])['family_id'])
                         for rid in frozen['run_ids'] for t in store.snapshot(rid)[1]}
-        selected, plan = prepare(cfg, external=True, phase='production' if a.command == 'production' else 'calibration', excluded_families=excluded)
+        selected, plan = prepare(cfg, external=a.command != 'prepare', phase='production' if a.command == 'production' else 'calibration', excluded_families=excluded)
         private = Path(cfg['_private']);private.mkdir(parents=True, exist_ok=True)
         (private / 'calibration_records.json').write_text(json.dumps(selected, ensure_ascii=False), encoding='utf-8')
         reports(cfg, plan=plan)

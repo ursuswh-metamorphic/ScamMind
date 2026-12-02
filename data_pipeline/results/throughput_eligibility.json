@@ -1,0 +1,69 @@
+{
+  "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+  "counts": {
+    "canonical_records": 185195,
+    "heldout_records": 62450,
+    "train_records": 122745,
+    "local_permission_quality_eligible": 121230,
+    "leakage_safe_records": 120975,
+    "unique_local_eligible": 119879,
+    "synthetic_outbound_candidates_pending_source_binding": 119879,
+    "substantive_benchmark_candidates": 74824,
+    "selected": 200
+  },
+  "exclusions": {
+    "BENCHMARK_INSUFFICIENT_SUBSTANTIVE_CONTEXT": 45052,
+    "EMPTY_OBSERVATION": 1350,
+    "EMPTY_TURN_OR_UNKNOWN_SPEAKER": 165,
+    "HELDOUT_CONTEXT_OR_FAMILY_OVERLAP": 255,
+    "DUPLICATE_NORMALIZED_OBSERVATION": 1096,
+    "INVALID_TEMPORAL_CONTEXT": 100,
+    "BENCHMARK_UNKNOWN_WEAK_SOURCE_LABEL": 3
+  },
+  "strata_available": {
+    "('NO', 0)": 28414,
+    "('NO', 1)": 20920,
+    "('NO', 2)": 2153,
+    "('NO', 3)": 24,
+    "('YES', 0)": 9930,
+    "('YES', 1)": 11694,
+    "('YES', 2)": 1647,
+    "('YES', 3)": 42
+  },
+  "selected_strata": {
+    "('NO', 0)": 31,
+    "('NO', 1)": 31,
+    "('NO', 2)": 31,
+    "('NO', 3)": 7,
+    "('YES', 0)": 30,
+    "('YES', 1)": 30,
+    "('YES', 2)": 30,
+    "('YES', 3)": 10
+  },
+  "selected_unique_families": 200,
+  "selected_unique_after_redaction": 200,
+  "selected_turns_min_median_max": [
+    4,
+    12.0,
+    90
+  ],
+  "selected_words_min_median_max": [
+    80,
+    214.5,
+    868
+  ],
+  "release_verification": {
+    "verified": true,
+    "revision": "ef6b72a2948396eadd4870b926bf21b77c827032",
+    "files_verified": 16,
+    "bytes_verified": 12880871,
+    "terms_sha256": "9d98599248b72fe34a1d3f148ff7f97001ce9aa29eb0d5f1e0534a26ca862e28"
+  },
+  "payload_provenance": {
+    "selected_observations_verified": 200,
+    "real_personal_data_local_only": 0
+  },
+  "selection_digest": "a974e5cdc2b9d5845ab6c26b2342428e17766ab5aab1f17c37a17044e9ebab40",
+  "preparation_wall_seconds": 58.438,
+  "policy": "Local: permission, train/leakage, quality, dedup only. Synthetic egress: release checksum + source payload binding; real PII local-only. No closed grammar/privacy manifest required."
+}

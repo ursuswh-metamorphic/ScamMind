@@ -1,229 +1,486 @@
 {
-  "status": "BLOCKED_BEFORE_DISPATCH",
-  "benchmark_executed": false,
-  "requested_profile": {
+  "status": "COMPLETED_WITHIN_240_SECONDS",
+  "benchmark_executed": true,
+  "run_id": "f581989b5682ed6f88c4f02987ca0fffce5b2a2b1b2a91fcf4863b40ca435ba8",
+  "execution_manifest": {
+    "code_fingerprint": "1b082e150d69e206155292d761068049af0d67239dd40ce1622c3dbbb635be4c",
+    "created_at": "2026-12-02T16:16:09.510373+00:00",
+    "phase": "benchmark",
+    "profile": {
+      "batch_size": 25,
+      "deadline_seconds": 240,
+      "reasoning_effort": "low",
+      "samples": 200,
+      "workers": 8
+    },
+    "rubric_hash": "c44cdb602d1c63265a8764f1aad7b8978553bfc10a142e37991c1045656891fe",
+    "selection_digest": "a974e5cdc2b9d5845ab6c26b2342428e17766ab5aab1f17c37a17044e9ebab40",
+    "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+    "strategy": "single_annotator"
+  },
+  "executed_driver_sha256": "e16683f538ae694fa588db777c9a52de2d089ec83e4fb980340eb87e1e081528",
+  "profile": {
     "samples": 200,
-    "deadline_seconds": 240,
     "batch_size": 25,
     "batches": 8,
     "max_workers": 8,
     "annotators": 1,
-    "reviewer": "flagged_only",
-    "reasoning_effort": "low_if_supported",
-    "language": "preserve_source",
+    "reasoning_effort": "low",
+    "language": "source",
     "structured_output": true,
-    "applied": false
-  },
-  "existing_general_runner_limits": {
-    "workers": 2,
-    "batch_size": 15,
-    "note": "Observed validation limits; not widened because the data gate fails. No framework rebuilt."
+    "paid_api_fallback": false
   },
   "data_preflight": {
-    "privacy_permission_eligible_train_records": 391,
-    "unique_redacted_contexts": 11,
-    "duplicate_records_removed": 380,
-    "greeting_only_records": 391,
-    "unique_non_greeting_candidates": 0,
-    "representative_candidate_upper_bound": 0,
-    "requested_representative_samples": 200,
-    "shortfall": 200,
-    "original_label_counts_not_gold": {
-      "NO": 391
+    "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+    "counts": {
+      "canonical_records": 185195,
+      "heldout_records": 62450,
+      "train_records": 122745,
+      "local_permission_quality_eligible": 121230,
+      "leakage_safe_records": 120975,
+      "unique_local_eligible": 119879,
+      "synthetic_outbound_candidates_pending_source_binding": 119879,
+      "substantive_benchmark_candidates": 74824,
+      "selected": 200
     },
-    "verified_gold_labels_available": 0,
-    "turn_count_distribution": {
-      "1": 389,
-      "2": 2
+    "exclusions": {
+      "BENCHMARK_INSUFFICIENT_SUBSTANTIVE_CONTEXT": 45052,
+      "EMPTY_OBSERVATION": 1350,
+      "EMPTY_TURN_OR_UNKNOWN_SPEAKER": 165,
+      "HELDOUT_CONTEXT_OR_FAMILY_OVERLAP": 255,
+      "DUPLICATE_NORMALIZED_OBSERVATION": 1096,
+      "INVALID_TEMPORAL_CONTEXT": 100,
+      "BENCHMARK_UNKNOWN_WEAK_SOURCE_LABEL": 3
     },
-    "word_counts": {
-      "minimum": 1,
-      "median": 4,
-      "maximum": 13
+    "strata_available": {
+      "('NO', 0)": 28414,
+      "('NO', 1)": 20920,
+      "('NO', 2)": 2153,
+      "('NO', 3)": 24,
+      "('YES', 0)": 9930,
+      "('YES', 1)": 11694,
+      "('YES', 2)": 1647,
+      "('YES', 3)": 42
     },
-    "data_gate_passed": false
+    "selected_strata": {
+      "('NO', 0)": 31,
+      "('NO', 1)": 31,
+      "('NO', 2)": 31,
+      "('NO', 3)": 7,
+      "('YES', 0)": 30,
+      "('YES', 1)": 30,
+      "('YES', 2)": 30,
+      "('YES', 3)": 10
+    },
+    "selected_unique_families": 200,
+    "selected_unique_after_redaction": 200,
+    "selected_turns_min_median_max": [
+      4,
+      12.0,
+      90
+    ],
+    "selected_words_min_median_max": [
+      80,
+      214.5,
+      868
+    ],
+    "release_verification": {
+      "verified": true,
+      "revision": "ef6b72a2948396eadd4870b926bf21b77c827032",
+      "files_verified": 16,
+      "bytes_verified": 12880871,
+      "terms_sha256": "9d98599248b72fe34a1d3f148ff7f97001ce9aa29eb0d5f1e0534a26ca862e28"
+    },
+    "payload_provenance": {
+      "selected_observations_verified": 200,
+      "real_personal_data_local_only": 0
+    },
+    "selection_digest": "a974e5cdc2b9d5845ab6c26b2342428e17766ab5aab1f17c37a17044e9ebab40",
+    "preparation_wall_seconds": 58.438,
+    "policy": "Local: permission, train/leakage, quality, dedup only. Synthetic egress: release checksum + source payload binding; real PII local-only. No closed grammar/privacy manifest required."
   },
-  "failed_clearance_checks": {},
-  "blockers": [
-    "FEWER_THAN_200_UNIQUE_REDACTED_INPUTS",
-    "NO_SUBSTANTIVE_PRIVACY_CLEARED_INPUTS",
-    "SOURCE_LABEL_DISTRIBUTION_DEGENERATE"
-  ],
+  "provider": {
+    "version": "codex-cli 0.166.0",
+    "chatgpt_login": true,
+    "structured_output_supported": true,
+    "ephemeral_supported": true,
+    "model_requested": null,
+    "model_available": true,
+    "auth_material_read_or_copied": false,
+    "external_service": true,
+    "model_ids_observed": [
+      "codex:cli-default"
+    ],
+    "backend_model_identity_verified": false,
+    "model_identity_note": "CLI default alias is not a verified backend model ID"
+  },
   "timing": {
-    "preparation_wall_seconds": 0.154244,
-    "preflight_qa_wall_seconds": 0.000257,
-    "annotation_wall_seconds": null,
-    "annotation_qa_wall_seconds": null,
-    "dispatch_started": false,
-    "deadline_240s_reached": false
+    "annotation_wall_seconds": 41.204,
+    "validation_of_last_valid_batch_seconds": 41.188,
+    "observation_window_seconds": 41.204,
+    "deadline_240s_reached": false,
+    "annotation_qa_wall_seconds": 33.64,
+    "preparation_wall_seconds": 58.438,
+    "at_240_semantics": "If all batches finish early, metrics are final before the 240s ceiling; no artificial idle wait."
   },
   "at_240_seconds": {
-    "status": "NOT_APPLICABLE_NO_DISPATCH",
-    "completed": null,
-    "valid": null,
-    "unfinished": null,
-    "samples_per_second": null,
-    "samples_per_hour": null,
-    "input_tokens": null,
-    "output_tokens": null,
-    "tokens_per_sample": null,
-    "json_validity": null,
-    "insufficient_evidence_rate": null,
-    "error_rate": null,
-    "retry_rate": null,
-    "evidence_grounding_flags": null
+    "completed": 200,
+    "valid": 200,
+    "unfinished": 0,
+    "samples_per_second": 4.853897679836909,
+    "samples_per_hour": 17474.031647412874,
+    "input_tokens": 200028,
+    "output_tokens": 11950,
+    "tokens_per_sample": 1059.89,
+    "known_tokens_per_valid_sample": 1059.89,
+    "unknown_usage_calls": 0,
+    "json_validity": 1.0,
+    "insufficient_evidence_rate": 0.145,
+    "error_rate": 0.0,
+    "retry_rate": 0.0,
+    "cached_input_tokens": 9856,
+    "reasoning_output_tokens": 475,
+    "validation_error_batches": 0,
+    "evidence_grounding_flags": {
+      "invalid_boundary_valid_outputs": 0,
+      "semantic_QA_flags_outside_annotation_clock": {
+        "supported": 17,
+        "uncertain": 1,
+        "unsupported": 2
+      },
+      "unreviewed_semantics": 180
+    }
   },
-  "actual_activity": {
-    "annotation_samples_dispatched": 0,
-    "annotation_samples_completed": 0,
-    "annotation_samples_validated": 0,
-    "requested_samples_not_dispatched": 200,
-    "model_calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0,
-    "annotation_qa_samples": 0,
-    "preflight_unique_inputs_audited": 11,
-    "private_ledger_calls_before": 25,
-    "private_ledger_calls_after": 25
+  "batches": [
+    {
+      "batch": "00000",
+      "validated_at_seconds": 32.11,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "scam": 10,
+        "non_scam": 11,
+        "insufficient_evidence": 4
+      },
+      "provider_seconds": 32.016
+    },
+    {
+      "batch": "00001",
+      "validated_at_seconds": 34.391,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "insufficient_evidence": 3,
+        "non_scam": 13,
+        "scam": 9
+      },
+      "provider_seconds": 34.25
+    },
+    {
+      "batch": "00002",
+      "validated_at_seconds": 36.735,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "non_scam": 12,
+        "scam": 9,
+        "insufficient_evidence": 4
+      },
+      "provider_seconds": 36.563
+    },
+    {
+      "batch": "00003",
+      "validated_at_seconds": 37.157,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "scam": 9,
+        "non_scam": 12,
+        "insufficient_evidence": 4
+      },
+      "provider_seconds": 36.922
+    },
+    {
+      "batch": "00004",
+      "validated_at_seconds": 34.016,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "non_scam": 11,
+        "scam": 10,
+        "insufficient_evidence": 4
+      },
+      "provider_seconds": 33.782
+    },
+    {
+      "batch": "00005",
+      "validated_at_seconds": 36.375,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "scam": 12,
+        "non_scam": 11,
+        "insufficient_evidence": 2
+      },
+      "provider_seconds": 36.14
+    },
+    {
+      "batch": "00006",
+      "validated_at_seconds": 37.657,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "scam": 10,
+        "non_scam": 11,
+        "insufficient_evidence": 4
+      },
+      "provider_seconds": 37.359
+    },
+    {
+      "batch": "00007",
+      "validated_at_seconds": 41.188,
+      "valid": 25,
+      "response_received": true,
+      "json_schema_valid": true,
+      "attempts": 1,
+      "errors": [],
+      "labels": {
+        "non_scam": 8,
+        "scam": 13,
+        "insufficient_evidence": 4
+      },
+      "provider_seconds": 40.875
+    }
+  ],
+  "labels": {
+    "scam": 82,
+    "non_scam": 89,
+    "insufficient_evidence": 29
   },
+  "annotation_calls": 8,
+  "provider_runtime_sum_seconds": 287.907,
   "qa": {
-    "requested_annotation_qa_samples": 20,
-    "annotation_qa_status": "NOT_RUN_NO_BENCHMARK_OUTPUT",
-    "preflight_audit_type": "AUTOMATED_STRUCTURE_AND_GREETING_CHECK_NOT_HUMAN_OR_MODEL_QA",
-    "preflight_audit": [
+    "status": "AI_REVIEW_COMPLETED_NOT_GROUND_TRUTH",
+    "samples": 20,
+    "seconds": 33.64,
+    "audit": [
       {
-        "sample_id": "002588f5f2ac05f831b838ac57aa6bf43730b9c3343026d623519a6e51991878",
-        "observed_context_sha256": "d61f4fef268733552d9a76d2742d6e96d08db1367cd8939b557a720b4162708f",
-        "turns": 1,
-        "words": 4,
-        "source_rows_sharing_context": 269,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "3a83df48992743f627e8d6cf139329483e864e00b318af72bc492f1ec3be6563",
+        "length_bin": 0,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "00ea6fdc9c6200981e1b8c5bc576b63e804474ccb7b557948cbe944f52e704ef",
-        "observed_context_sha256": "743011d4804ac496624917a7a910ad20d09643dbc96c6116bd8150f4cbb690f4",
-        "turns": 1,
-        "words": 4,
-        "source_rows_sharing_context": 19,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "4738fc397d6ee1c28a0fefe4272c925b26b907198d2a3230eee5dfc10a46e15d",
+        "length_bin": 1,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "41ae6350f3e26c1ea7f4e124c8174c133f026923f72f550c643ece8da8a4f70e",
-        "observed_context_sha256": "4533a73d8355afa807cf973a9cb69c0540130f1735409dc92cdc93a7935e750d",
-        "turns": 1,
-        "words": 7,
-        "source_rows_sharing_context": 5,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "bc7066c4a6ad70a6246a4aa951e3a929db274fe7a91e0b78874b8d3881c10630",
+        "length_bin": 2,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "84e43199e7e559bb3293197ac1e95a2481da58be517681c7fee8933a93c0fd9c",
-        "observed_context_sha256": "f286b10271ab2f64d38d45727aa341e28c6e818495d9adf9921fd6f016d6518d",
-        "turns": 2,
-        "words": 13,
-        "source_rows_sharing_context": 1,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "c3ab6a4c9b3b22a15b8feac4277c21ab4189c7080ac369609c11fc47fc022edd",
+        "length_bin": 3,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "c0622bd4ee9929ea7809822a3c328263506be5f4c140e9585bc01bc734d39824",
-        "observed_context_sha256": "9ef069d6f930f1ae12d1f3377e8fa8383d4cd7a9191b3f324eccedd9735f518b",
-        "turns": 1,
-        "words": 5,
-        "source_rows_sharing_context": 1,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "e831f3800f4ecc228811142471bcdb77ac1469c62aa7cc68304fdce76fbbdd8b",
+        "length_bin": 0,
+        "proposal_label": "non_scam",
+        "independent_label": "insufficient_evidence",
+        "grounding": "uncertain",
+        "label_agreement": false,
         "human_verified": false
       },
       {
-        "sample_id": "188a13fb01d95f5f8fc34fba1776871a48bb2ea31f7cf4431b91920207130dec",
-        "observed_context_sha256": "a8ea83c28add0119cd9d97bdb7f80515c45a61ff51ac082b9cb6449dd039ea90",
-        "turns": 1,
-        "words": 5,
-        "source_rows_sharing_context": 1,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "fcbe0327e2670fa519f1348f30890240d43496bf7eb2a3190e8e02f4155af374",
+        "length_bin": 1,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "01c485248007cb981abd46c2780a5f9f915a4fa2ade4db206cb382f0d75a14de",
-        "observed_context_sha256": "fbc8d4b20355fb7f98af94ba9a4508b2a62f4e1d6c5572e0e21d8ac4a8d41968",
-        "turns": 1,
-        "words": 1,
-        "source_rows_sharing_context": 85,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "ae63c218005744a0582ee94cdf5138c085f5ad661010d19e73c84c074c611935",
+        "length_bin": 2,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "0cbbd5ec006db672a349886543998e171d50a9629c8bd131a717f77e9b3b9442",
-        "observed_context_sha256": "8b7dda70d2b0dbe0715b6e3757d48d79434f5d0f69b5cbec791f7c4032a252d2",
-        "turns": 1,
-        "words": 5,
-        "source_rows_sharing_context": 1,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "e60f1c5f28333462a674980c9405131ad55a1b102bb0bf3ef20dbf42939282c4",
+        "length_bin": 3,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "0cf545230171523cc45fda8966eb020c0dfd42904d261b47450245849daeba74",
-        "observed_context_sha256": "058b7b3a40671a556662abdd681a928638a7988a2ee0140f36e20c3799826b9c",
-        "turns": 1,
-        "words": 6,
-        "source_rows_sharing_context": 7,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "7d23886a66b44e88b61bf8a12dfbd01d5e2b9882f4c7862c73af1e897f00fc66",
+        "length_bin": 0,
+        "proposal_label": "scam",
+        "independent_label": "scam",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "45e242bb17bd75359aa86e08cbd51b6c554a892869da2fc48cc12ba0aa378b95",
-        "observed_context_sha256": "3b903bacd9dce165258c828e4e735b4c571f8aa27a42ae172820c57dd7104623",
-        "turns": 1,
-        "words": 5,
-        "source_rows_sharing_context": 1,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "299aef49fd3dad770da47bf6f667271da61341d26ea1e35fe363c5501d21c90d",
+        "length_bin": 1,
+        "proposal_label": "scam",
+        "independent_label": "scam",
+        "grounding": "unsupported",
+        "label_agreement": true,
         "human_verified": false
       },
       {
-        "sample_id": "31b1123d76adf8a38b6a1564e941446f39c91289fd25901be3bdfc96c3b0f8d5",
-        "observed_context_sha256": "fe7d797f13b06ccb03691da9def9c376af5d696c2361da744bc84158c31fcdc1",
-        "turns": 2,
-        "words": 8,
-        "source_rows_sharing_context": 1,
-        "original_label_not_gold": "NO",
-        "flags": [
-          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
-        ],
+        "sample_id": "96ecaaaefa395aa523db9f2c02d7f0e2173a4c163dca50db00e969c62827e931",
+        "length_bin": 2,
+        "proposal_label": "scam",
+        "independent_label": "scam",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "c3955aa80d6e3b20199dee53b2101117984c2acfd436966759b9bdf1c7cc6bc5",
+        "length_bin": 3,
+        "proposal_label": "scam",
+        "independent_label": "scam",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "c4f1e2a1a4d71140060f0e56c0eb45c6621e88325a4b3ba2e3f88cecd699e84f",
+        "length_bin": 0,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "857eed2f6097437c8083f9812208d37c8811c23b94ead2ee40b9f894f6a46759",
+        "length_bin": 1,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "6948b06425fe3da0a7724b8b3cf2cdd9440d665ad61b2eb4953e40b7b1159c8c",
+        "length_bin": 2,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "67fe05be0386d554802e43757437b8ef645a1e498a3a47ef4ac9a7034585c51c",
+        "length_bin": 3,
+        "proposal_label": "insufficient_evidence",
+        "independent_label": "insufficient_evidence",
+        "grounding": "unsupported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "522ab57b6a279ad666dfac9057266bb53dc84be294cd7c8cbd15190a6f6798b1",
+        "length_bin": 0,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "f357ecc6e4e12e6ec63f8216da75368a653cd63eca32d09241487bb66bb6bd33",
+        "length_bin": 1,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "66114b7540df83c4a4d79b88feadf1c6563f7f4944307a5c8bcf0bd9c06ca84c",
+        "length_bin": 2,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
+        "human_verified": false
+      },
+      {
+        "sample_id": "00cbd007d9933d88947ad6c77cda61395f92f193cd8e68fe49926af6817a98e3",
+        "length_bin": 3,
+        "proposal_label": "non_scam",
+        "independent_label": "non_scam",
+        "grounding": "supported",
+        "label_agreement": true,
         "human_verified": false
       }
-    ]
+    ],
+    "grounding_counts": {
+      "supported": 17,
+      "uncertain": 1,
+      "unsupported": 2
+    },
+    "label_agreement_rate": 0.95,
+    "usage": {
+      "input_tokens": 26075,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1426,
+      "reasoning_output_tokens": 208
+    },
+    "reviewer_calls": 1,
+    "run_id": "f581989b5682ed6f88c4f02987ca0fffce5b2a2b1b2a91fcf4863b40ca435ba8-qa"
   },
   "historical_pilot": {
     "samples": 50,
@@ -232,20 +489,23 @@
     "tokens": 259837,
     "tokens_per_sample": 5196.74,
     "wall_clock_seconds": null,
-    "note": "Total provider runtime is a sum across calls, not wall-clock throughput. Old greeting pilot is not a new representative benchmark."
+    "wall_clock_speedup": null,
+    "note": "Pilot runtime is summed provider time; greeting-only data. No wall-clock speedup claim."
   },
   "projection_6172": {
     "samples": 6172,
-    "annotation_wall_seconds": null,
-    "input_tokens": null,
-    "output_tokens": null,
-    "total_tokens": null,
-    "status": "UNAVAILABLE_NO_NEW_MEASURED_REPRESENTATIVE_THROUGHPUT"
+    "annotation_wall_seconds": 1271.5554399999999,
+    "input_tokens": 6172864,
+    "output_tokens": 368777,
+    "total_tokens": 6541641,
+    "basis": "Observed valid throughput with 8 concurrent batches; balanced label/length workload, not population-weighted. QA excluded. Null token estimate if any call usage unknown."
   },
   "checkpoint": {
-    "phase": "PREFLIGHT_BLOCKED",
-    "new_annotation_tasks_created": 0,
-    "resume_requires": "At least 200 unique, substantive train inputs with payload-bound privacy and permission clearance"
+    "storage": "private SQLite",
+    "tasks": 200,
+    "proposals_saved": 200,
+    "source_text_committed": false
   },
-  "training_approved": 0
+  "training_approved": 0,
+  "human_verified": 0
 }

@@ -50,26 +50,34 @@ class CodexBackend:
             args.extend(['--disable', feature])
         if self.cfg['model']:
             args.extend(['--model', self.cfg['model']])
+        if self.cfg.get('reasoning_effort'):
+            args.extend(['-c', 'model_reasoning_effort="' + self.cfg['reasoning_effort'] + '"'])
         return args + ['-']
 
-    def infer(self, prompt, schema):
+    def infer(self, prompt, schema, deadline=None):
         # Keep the same CODEX_HOME/auth, never copy credentials or inherit API-key env vars.
         env = {k: v for k, v in os.environ.items() if k.upper() in {
             'PATH', 'SYSTEMROOT', 'WINDIR', 'USERPROFILE', 'APPDATA', 'LOCALAPPDATA',
             'TEMP', 'TMP', 'COMSPEC', 'PROGRAMDATA', 'CODEX_HOME', 'HOME', 'LANG', 'LC_ALL'}}
         started = time.monotonic()
+        if deadline is not None and started >= deadline:
+            raise ProviderError('DEADLINE_BEFORE_DISPATCH', {'input_tokens': 0, 'output_tokens': 0})
         with tempfile.TemporaryDirectory(prefix='scammind-annotation-') as directory:
             schemafile = Path(directory) / 'response-schema.json'
             output = Path(directory) / 'response.json'
             schemafile.write_bytes(json.dumps(schema).encode())
             proc = subprocess.Popen(self.command(directory, schemafile, output), stdin=subprocess.PIPE,
                                     stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env)
+            timed_out = False
+            timeout = self.cfg['timeout_seconds']
+            if deadline is not None:
+                timeout = min(timeout, max(0.001, deadline - time.monotonic()))
             try:
-                stdout, stderr = proc.communicate(prompt.encode('utf-8'), timeout=self.cfg['timeout_seconds'])
+                stdout, stderr = proc.communicate(prompt.encode('utf-8'), timeout=timeout)
             except subprocess.TimeoutExpired:
+                timed_out = True
                 proc.kill()
-                proc.communicate()
-                raise ProviderError('TIMEOUT_USAGE_UNKNOWN')
+                stdout, stderr = proc.communicate()
             events = []
             for line in stdout.decode('utf-8', 'replace').splitlines():
                 try:
@@ -83,6 +91,8 @@ class CodexBackend:
                 item = e.get('item', {})
                 if item.get('type') in ['command_execution', 'mcp_tool_call', 'web_search', 'file_change']:
                     raise ProviderError('TOOL_EVENT_FORBIDDEN', usage)
+            if timed_out:
+                raise ProviderError('DEADLINE_USAGE_UNKNOWN' if deadline is not None else 'TIMEOUT_USAGE_UNKNOWN', usage)
             if proc.returncode:
                 raise ProviderError(classify_error(stderr.decode('utf-8', 'replace') + '\n' + stdout.decode('utf-8', 'replace')), usage)
             if not output.exists():

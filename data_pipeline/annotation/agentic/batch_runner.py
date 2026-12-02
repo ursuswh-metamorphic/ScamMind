@@ -40,7 +40,7 @@ def run(records, cfg, provider, phase='calibration', source_fingerprint='', roun
         raise ValueError('Unknown phase')
     if getattr(provider, 'testing', False) and phase != 'smoke':
         raise ValueError('Test doubles cannot calibrate datasets or unlock production')
-    clearances = read_clearances(cfg)
+    clearances = read_clearances(cfg) if provider.external else {}
     cfg['_verified_scopes']={source:verified_scope(cfg,source) for source in cfg['calibration']['budgets']}
     for r in records:
         why = blockers(r, cfg, provider.external, clearances, phase)

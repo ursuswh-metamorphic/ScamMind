@@ -1,13 +1,13 @@
 {
-  "scope": "Noncommercial defensive research review of deidentified observed snapshots in Codex; no training/deployment/output-rights approval",
+  "scope": "Noncommercial defensive research annotation of verified synthetic ICFD observations in Codex; real personal data local only; no training/deployment/output-rights approval",
   "ICFD": {
     "review": "PERMITTED_DEFENSIVE_RESEARCH",
     "terms_retrieval": "VERIFIED_PINNED_PUBLIC_TERMS",
-    "external_processing": "CONDITIONAL_DEIDENTIFIED_RESEARCH",
+    "external_processing": "VERIFIED_SYNTHETIC_DEFENSIVE_RESEARCH",
     "evidence_url": "https://raw.githubusercontent.com/SPELLAILab/ICFD-31k/5d02311657b2ca6454b5fb1c67bcdeb056b589c3/LICENSE-DATA.md",
     "terms_sha256": "9d98599248b72fe34a1d3f148ff7f97001ce9aa29eb0d5f1e0534a26ca862e28",
     "release_card_sha256": "b9cd4d7fbd7bddcc29831a9424919bb9abf55d46166dbea22af8cfeed0d6e94f",
-    "interpretation": "Published scope permits defensive research; user explicitly requested Codex review of verified eligible snapshots. No blanket grant for commercial deployment, redistribution or model training. External eligibility additionally requires the narrow payload privacy certificate."
+    "interpretation": "Published terms declare all names, phone/account details and other PII synthetic, without real calls/victim data. User authorized defensive annotation of this release. Verify shard hashes and bind each outbound observation to the release. Real personal data overrides synthetic provenance and remains local. Local selection does not require a privacy manifest, redaction or closed grammar. No commercial deployment, redistribution or model-training grant is inferred."
   },
   "CSID": {
     "review": "BLOCKED_ARCHIVE_RIGHTS_UNRESOLVED",
