@@ -1,0 +1,177 @@
+{
+  "revision": "ef6b72a2948396eadd4870b926bf21b77c827032",
+  "version": "v1.0",
+  "scope": "EXACT_FULL_RELEASE_SOURCE_AND_STREAMING",
+  "acquired_files": 87,
+  "manifest_shards_verified": 83,
+  "source_counts": {
+    "cross_domain": 1000,
+    "test": 4500,
+    "train": 21000,
+    "validation": 4500
+  },
+  "source_counts_match_release_summary": true,
+  "streaming_counts": {
+    "cross_domain": 45115,
+    "test": 179827,
+    "train": 712316,
+    "validation": 173813
+  },
+  "streaming_counts_match_release_summary": true,
+  "source_total": 31000,
+  "streaming_total": 1111071,
+  "unique_source_conversation_uids": 31000,
+  "source_statistics": {
+    "numeric_string_timestamp_turns": 0,
+    "invalid_timestamp_turns": 49,
+    "records_with_invalid_timestamp": 7,
+    "unordered_transcripts": 26,
+    "empty_transcripts": 0,
+    "invalid_final_labels": 0,
+    "final_rationale_present": 31000,
+    "phone_pattern_records": 226,
+    "long_number_pattern_records": 2439,
+    "email_pattern_records": 538
+  },
+  "roles": {
+    "Agent": 218479,
+    "Customer": 200832,
+    "System": 3,
+    "Bank of America": 4,
+    "Senior Technician": 124
+  },
+  "source_original_analysis_counts": {
+    "records": 185171,
+    "rationale_present": 185136,
+    "valid_label": 185167
+  },
+  "source_original_analysis_candidates": {
+    "strict_positive_original_analysis_candidates": 24023,
+    "nonempty_observed_prefix_annotations": 183225,
+    "invalid_timestamp": 21
+  },
+  "chunk_statistics": {
+    "missing_rationale": 0,
+    "empty_text": 0,
+    "invalid_label": 0,
+    "split_mismatch_to_source": 0,
+    "not_exact_source_prefix": 181,
+    "timestamp_prefix_length_mismatch": 33,
+    "future_timestamp_turns": 0,
+    "cumulative_text_json_mismatch": 181,
+    "early_NO_with_fraudulent_source": 235672,
+    "YES_with_benign_source": 0,
+    "strict_positive_field_candidates_raw_chunks": 206751,
+    "benign_negative_contract_candidates_raw_chunks": 468539,
+    "rationale_equals_final_before_full_observation": 0
+  },
+  "rationale_skeleton_counts": {
+    "4edd4312d77b12be30be5a98de030cdfe011c21eb03c70d343aadcf7f1c2040a": 406442,
+    "acc5956e5a222dd589a6d1f2855c03ef93f6dec1e316b3b741f70a31a15d824a": 398458,
+    "de405972d9df0e7343327be341e3b05174ff06ec89e2ea27b9c7c5cc351c111b": 306171
+  },
+  "leakage": {
+    "conversation_uid_cross_source_splits": 0,
+    "conversation_uid_cross_chunk_splits": 0,
+    "exact_source_text_cross_splits": 0,
+    "normalized_chunk_text_cross_splits_min200chars": 0,
+    "source_generation_family_cross_splits": 0,
+    "source_generation_families": 31000,
+    "source_duplicate_text_excess": 0,
+    "chunk_normalized_duplicate_excess": 723528,
+    "reused_session_ids_across_source_uids": 3000,
+    "semantic_independence": "UNVERIFIED; template/persona families and lexical overlap need separate interpretation"
+  },
+  "candidates": {
+    "strict_positive_distinct_observed_prefixes": 67375,
+    "strict_positive_distinct_supervision_tuples": 206751,
+    "benign_negative_distinct_prefixes": 169341,
+    "all_distinct_uid_observation_label_prefixes": 391625,
+    "full_task_approved_samples": 0,
+    "positive_templates_are_not_evidence_grounded_rationale": true
+  },
+  "temporal_sample_source_conversations": 200,
+  "temporal_sample_annotations": 1497,
+  "temporal_sample_annotations_with_future_exclusive_ngrams": 27,
+  "temporal_lexical_screen_not_human_ground_truth": true,
+  "source_lengths": {
+    "chars_mean": 1430.446870967742,
+    "chars_min": 228,
+    "chars_max": 6109,
+    "chars_p25": 1086.0,
+    "chars_p50": 1365.0,
+    "chars_p75": 1699.0,
+    "chars_p90": 2068.0,
+    "chars_p95": 2328.0,
+    "chars_p99": 2923.0,
+    "whitespace_words_mean": 251.4791612903226,
+    "whitespace_words_min": 41,
+    "whitespace_words_max": 1060,
+    "whitespace_words_p25": 191.0,
+    "whitespace_words_p50": 240.0,
+    "whitespace_words_p75": 298.0,
+    "whitespace_words_p90": 364.0,
+    "whitespace_words_p95": 409.0,
+    "whitespace_words_p99": 513.0,
+    "turns_mean": 13.530387096774193,
+    "turns_min": 4,
+    "turns_max": 97,
+    "turns_p25": 10.0,
+    "turns_p50": 12.0,
+    "turns_p75": 15.0,
+    "turns_p90": 19.0,
+    "turns_p95": 23.0,
+    "turns_p99": 42.0
+  },
+  "chunk_lengths": {
+    "chars_mean": 853.968086647928,
+    "chars_min": 16,
+    "chars_max": 5983,
+    "chars_p25": 399.0,
+    "chars_p50": 768.0,
+    "chars_p75": 1193.0,
+    "chars_p90": 1625.0,
+    "chars_p95": 1912.0,
+    "chars_p99": 2542.0
+  },
+  "training_approval": "BLOCKED",
+  "task_specific_T2_terms": "UNRESOLVED_AUTHOR_CLARIFICATION_REQUIRED",
+  "full_file_audit_complete": true,
+  "semantic_quality_expert_verified": false,
+  "source_case_verdict_tension_records": 843,
+  "source_case_verdict_tension_interpretation": "Scenario/verdict disagreement is a QA flag, not proof of incorrect ground truth",
+  "source_cases_requiring_label_review": [
+    {
+      "case_type": "Ambiguous but Ultimately Normal",
+      "final_verdict": "YES",
+      "records": 36
+    },
+    {
+      "case_type": "Clear Fraud",
+      "final_verdict": "NO",
+      "records": 66
+    },
+    {
+      "case_type": "Clear Normal",
+      "final_verdict": "YES",
+      "records": 582
+    },
+    {
+      "case_type": "Clear_Fraud",
+      "final_verdict": "NO",
+      "records": 28
+    },
+    {
+      "case_type": "Subtle Fraud",
+      "final_verdict": "NO",
+      "records": 120
+    },
+    {
+      "case_type": "Subtle_Fraud",
+      "final_verdict": "NO",
+      "records": 11
+    }
+  ],
+  "incremental_cross_dataset_scope": "CSID all splits + ViScamDial core + public ICFD examples + V1 duplicate-group index; not all prior unique texts or semantic duplicates",
+  "schema_alias_records": 2
+}

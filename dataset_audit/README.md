@@ -2,9 +2,11 @@
 
 Ngày audit: 02/12/2026. Báo cáo tiếng Việt; chỉ audit/selection, chưa normalization/training.
 
-**V2:** đọc [FINAL_DATASET_SELECTION_V2.md](reports/FINAL_DATASET_SELECTION_V2.md). Cấu hình đề xuất duy nhất: CSID → CSID-VN planned → ViScamDial core, đều chưa được phê duyệt training. ICFD full access, CSID source/target/rights review, ViScamDial permission/rationales và independent Vietnamese test còn thiếu; không tuyên bố audit/selection đã hoàn tất.
+**V2:** đọc [FINAL_DATASET_SELECTION_V2.md](reports/FINAL_DATASET_SELECTION_V2.md). Đã xác thực HF và đọc toàn bộ 31.000 ICFD source conversations + 1.111.071 chunks (83 data shards kiểm hash/count). ICFD ở group C / RESERVE vì generic chunk rationales, policy-label semantics/class-skew và T2 terms; không còn access blocker. Cấu hình kỹ thuật duy nhất vẫn CSID → CSID-VN planned → ViScamDial core. CSID source/target/rights, ViScamDial permission/rationales và independent Vietnamese test chưa clear; approved training pool rỗng. V1 tables/figures giữ như snapshot trước full ICFD; V2 reports/results và inventory cập nhật là nguồn hiện hành.
 
 V2 không chạy lại toàn bộ V1. Để tái lập phần bổ sung: `icfd_access_v2.py` (không in token), `csid_source_probe_v2.py`, `download_laworder_v2.py`, `inspect_laworder_schema_v2.py`, `csid_lineage_v2.py`, `bridge_lineage_v2.py`, `selection_v2.py`, `validate_selection_v2.py`. Chỉ chạy `download_icfd_full_v2.py` sau khi người dùng tự login/chấp thuận terms; acquisition không đồng nghĩa đã full-profiled. HF SDK cần `huggingface_hub` (môi trường đã có 0.32.3). `paper_provenance_v2.py` là kiểm tra tùy chọn bằng `pypdf` từ bundled runtime; text extract giữ private. `v2_checksums.py` ghi hash raw mới mà không commit raw. V1 scripts/reports/results vẫn giữ để truy vết.
+
+Full ICFD pipeline sau access: `download_icfd_full_v2.py` → `inspect_icfd_release_v2.py` → `icfd_code_provenance_v2.py` → `icfd_full_profile_v2.py` → `icfd_full_supplements_v2.py` → `selection_v2.py` → `validate_selection_v2.py`. Zstandard sources được stream, Parquet theo batch128; DB/text nằm trong ignored private/. `icfd_full_selection_update_v2.py` được selection_v2 gọi khi full measured profile tồn tại. Không biến số cả release thành train count; xem `icfd_task_candidates_by_split_v2.csv` cho train-only candidates.
 
 Đọc [FINAL_DATASET_SELECTION.md](reports/FINAL_DATASET_SELECTION.md) để xem quyết định, sáu bảng tổng hợp và ba phương án dữ liệu. Phương pháp, hạn chế và nguồn ở [DATASET_AUDIT_REPORT.md](reports/DATASET_AUDIT_REPORT.md).
 

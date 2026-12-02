@@ -1,0 +1,18 @@
+[
+  {
+    "conversation_uid_hash": "b038ffc748ae13c0610f7dd3f8fc67e4be2ff607674e7ea5ef8e839596007cb5",
+    "fields": [
+      "chunk_level_analysis!"
+    ],
+    "existing_annotation_items_in_alias": 24,
+    "status": "DETERMINISTIC_ALIAS_REVIEW_REQUIRED; excluded from canonical-field annotation counts"
+  },
+  {
+    "conversation_uid_hash": "cd8fff98930ac6d7644fa8821d9263bf475105f9f9b5a753cb7e48e5f7ff612f",
+    "fields": [
+      "violated_policies="
+    ],
+    "existing_annotation_items_in_alias": 0,
+    "status": "DETERMINISTIC_ALIAS_REVIEW_REQUIRED; excluded from canonical-field annotation counts"
+  }
+]

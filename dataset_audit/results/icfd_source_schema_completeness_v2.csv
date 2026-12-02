@@ -1,0 +1,17 @@
+﻿field,types,present_records,missing_or_empty_records
+transcript,"{""list"": 31000}",31000,0
+multimodal_analysis,"{""dict"": 31000}",31000,0
+key_entities,"{""dict"": 31000}",31000,0
+chunk_level_analysis,"{""list"": 30999}",30999,1
+final_slow_thinking_rationale,"{""str"": 31000}",31000,0
+final_verdict,"{""str"": 31000}",31000,0
+violated_policies,"{""list"": 30999}",30999,1
+scam_outcome,"{""str"": 31000}",31000,0
+generation_metadata,"{""dict"": 31000}",31000,0
+session_id,"{""int"": 31000}",31000,0
+agent_persona,"{""str"": 31000}",31000,0
+customer_persona,"{""str"": 31000}",31000,0
+scenario,"{""dict"": 31000}",31000,0
+release_metadata,"{""dict"": 31000}",31000,0
+chunk_level_analysis!,"{""list"": 1}",1,30999
+violated_policies=,"{""list"": 1}",1,30999

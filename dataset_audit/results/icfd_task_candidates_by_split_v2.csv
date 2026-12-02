@@ -1,0 +1,5 @@
+﻿split,raw_chunks,strict_positive_unique_prefixes,benign_negative_unique_prefixes,approved_full_task_samples,scope
+cross_domain,45115,3778,485,0,field/temporal eligibility only; no train import from validation/test/cross_domain
+test,179827,19284,316,0,field/temporal eligibility only; no train import from validation/test/cross_domain
+train,712316,25367,168126,0,field/temporal eligibility only; no train import from validation/test/cross_domain
+validation,173813,18946,414,0,field/temporal eligibility only; no train import from validation/test/cross_domain

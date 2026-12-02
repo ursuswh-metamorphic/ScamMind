@@ -1,0 +1,7 @@
+﻿dataset,component,records_compared,shared_normalized_source_hashes,scope
+DS01,task_SA_dev.json,2271,0,"Exact normalized full-source text only, no semantic/cross-lingual independence claim"
+DS01,task_SA_test.json,2272,0,"Exact normalized full-source text only, no semantic/cross-lingual independence claim"
+DS01,task_SA_train.json,18169,0,"Exact normalized full-source text only, no semantic/cross-lingual independence claim"
+DT01,core,200,0,"Exact normalized full-source text only, no semantic/cross-lingual independence claim"
+DS02_repo,public_examples,20,20,"Exact normalized full-source text only, no semantic/cross-lingual independence claim"
+V1_DUPLICATE_GROUP_INDEX,old repeated-text hashes only; not all V1 unique records,60945,0,Partial old index only; no absence-of-overlap claim for all prior corpora

@@ -10,5 +10,11 @@
   "required_v2_artifacts": 9,
   "strict_decisions": 10,
   "approved_training_samples": 0,
-  "scope": "Known evidence invariants only; not complete semantic independence, license approval or full ICFD audit"
+  "scope": "Full ICFD file/hash/count audit plus known CSID grouping invariants; not expert semantic grounding, license approval or complete cross-lingual independence",
+  "icfd_full_source_records": 31000,
+  "icfd_full_streaming_chunks": 1111071,
+  "icfd_shards_hash_verified": 83,
+  "independent_candidate_role_target_checks": 200,
+  "icfd_exact_cross_split_identity_matches": 0,
+  "limits": "Role/target identity checks are not expert rationale/label validation"
 }

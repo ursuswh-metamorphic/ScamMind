@@ -231,5 +231,8 @@ Không cần audit lại DB02/DB04/DT03 đã loại cho v1, trừ khi nguồn/ri
 - [ScriptMind paper](https://aclanthology.org/2026.eacl-industry.2/) mục 3.2/B.4/F.1 mô tả source/task/ethics; paper-level claims không thay thế file-level checks. Không nhận nhãn newly generated bởi closed model trong audit.
 '''
     report('FINAL_DATASET_SELECTION_V2.md',final)
+    if (ROOT/'results/icfd_full_profile_v2.json').exists():
+        import icfd_full_selection_update_v2
+        icfd_full_selection_update_v2.run()
     print('V2 reports/selection written: technical recommendations fixed; evidence incomplete; approved full-task samples 0')
 if __name__=='__main__':main()

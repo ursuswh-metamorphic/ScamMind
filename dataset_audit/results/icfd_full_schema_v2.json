@@ -1,0 +1,169 @@
+{
+  "revision": "ef6b72a2948396eadd4870b926bf21b77c827032",
+  "file_schemas": [
+    {
+      "path": "release_summary.json",
+      "shape": {
+        "cross_domain_batches": {
+          "batch_2025-10-15_04-59-55": "str",
+          "batch_2025-10-15_05-02-25": "str",
+          "batch_2025-10-15_05-04-26": "str",
+          "batch_2025-10-15_05-06-26": "str",
+          "batch_2025-10-15_05-08-27": "str"
+        },
+        "dataset": "str",
+        "main_batch_domains": {
+          "batch_2025-10-11_21-42-13": "str",
+          "batch_2025-10-12_19-54-00": "str",
+          "batch_2025-10-12_22-36-40": "str",
+          "batch_2025-10-12_23-39-07": "str",
+          "batch_2025-10-13_00-20-15": "str",
+          "batch_2025-10-13_01-02-16": "str",
+          "batch_2025-10-13_01-36-50": "str",
+          "batch_2025-10-13_02-01-52": "str",
+          "batch_2025-10-13_02-35-27": "str",
+          "batch_2025-10-13_02-53-33": "str"
+        },
+        "source_counts": {
+          "cross_domain": "int",
+          "test": "int",
+          "train": "int",
+          "validation": "int"
+        },
+        "source_shards": {
+          "cross_domain": "int",
+          "test": "int",
+          "train": "int",
+          "validation": "int"
+        },
+        "streaming_counts": {
+          "cross_domain": "int",
+          "test": "int",
+          "train": "int",
+          "validation": "int"
+        },
+        "streaming_shards": {
+          "cross_domain": "int",
+          "test": "int",
+          "train": "int",
+          "validation": "int"
+        },
+        "version": "str"
+      }
+    },
+    {
+      "path": "dataset_manifest.jsonl",
+      "shape": {
+        "bytes": "int",
+        "dataset": "str",
+        "path": "str",
+        "records": "int",
+        "sha256": "str",
+        "split": "str",
+        "task": "str",
+        "version": "str"
+      }
+    },
+    {
+      "path": "source_conversations/cross_domain-00000-of-00001.jsonl.zst",
+      "shape": {
+        "transcript": {
+          "type": "list",
+          "first_type": {
+            "speaker": "str",
+            "text": "str",
+            "timestamp_end": "float"
+          }
+        },
+        "multimodal_analysis": {
+          "dominant_emotion": "str",
+          "secondary_emotion": "str",
+          "pace": "str",
+          "confidence_score": "float"
+        },
+        "key_entities": {
+          "organization": {
+            "type": "list",
+            "first_type": "str"
+          },
+          "product": {
+            "type": "list",
+            "first_type": "str"
+          },
+          "pii_requested": {
+            "type": "list",
+            "first_type": "str"
+          }
+        },
+        "chunk_level_analysis": {
+          "type": "list",
+          "first_type": {
+            "timestamp": "float",
+            "verdict_at_chunk": "str",
+            "rationale_at_chunk": "str"
+          }
+        },
+        "final_slow_thinking_rationale": "str",
+        "final_verdict": "str",
+        "violated_policies": {
+          "type": "list",
+          "first_type": "str"
+        },
+        "scam_outcome": "str",
+        "generation_metadata": {
+          "target_duration": "int",
+          "actual_duration": "float",
+          "multiplier_round": "int",
+          "combination_key": "str",
+          "generated_at": "str",
+          "retry_attempt": "int"
+        },
+        "session_id": "int",
+        "agent_persona": "str",
+        "customer_persona": "str",
+        "scenario": {
+          "scenario_id": "int",
+          "description": "str",
+          "case_type": "str",
+          "policy": "str"
+        },
+        "release_metadata": {
+          "dataset": "str",
+          "release_version": "str",
+          "split": "str",
+          "domain": "str",
+          "source_batch": "str",
+          "source_file": "str",
+          "conversation_uid": "str"
+        }
+      }
+    },
+    {
+      "path": "streaming_chunks/cross_domain-00000-of-00002.parquet",
+      "parquet_schema": "dataset: string\nrelease_version: string\nsplit: string\ndomain: string\nsource_batch: string\nsource_file_stem: string\nchunk_file: string\nconversation_uid: string\nsession_id: int64\nchunk_timestamp: int64\nfinal_verdict: string\nslow_thinking_rationale: string\ncumulative_text: string\ncumulative_transcript_json: string\ncumulative_audio_analysis_json: string\nscenario_info_json: string\nscenario_id: int64\ncase_type: string\ncombination_key: string\nmultiplier_round: int64\ngenerated_at: null",
+      "first_record_shape": {
+        "dataset": "str",
+        "release_version": "str",
+        "split": "str",
+        "domain": "str",
+        "source_batch": "str",
+        "source_file_stem": "str",
+        "chunk_file": "str",
+        "conversation_uid": "str",
+        "session_id": "int",
+        "chunk_timestamp": "int",
+        "final_verdict": "str",
+        "slow_thinking_rationale": "str",
+        "cumulative_text": "str",
+        "cumulative_transcript_json": "str",
+        "cumulative_audio_analysis_json": "str",
+        "scenario_info_json": "str",
+        "scenario_id": "int",
+        "case_type": "str",
+        "combination_key": "str",
+        "multiplier_round": "int",
+        "generated_at": "NoneType"
+      }
+    }
+  ]
+}

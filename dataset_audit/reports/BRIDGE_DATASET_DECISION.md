@@ -27,7 +27,12 @@ Tele translated: toàn bộ IDs match raw và turn count bảo toàn. Localized 
 | Phương án | Giữ CSID supervision | Alignment / domain | Diversity | Annotation / translation effort | Duplication / negative transfer | Quyết định |
 |---|---|---|---|---|---|---|
 | Chỉ CSID-VN | Kế thừa input + existing next/rationale nếu dịch và kiểm đúng | Parallel source↔VN rõ theo family; cần localization entity cẩn trọng | Hạn chế Korean prosecutorial source | Một pipeline; pilot 200 source-linked train families, chưa có actual derivative | Chủ đích train parallel, giữ holdout families tách biệt; tránh nhầm Korean procedure thành VN | **CHỌN CHÍNH THỨC VỀ THIẾT KẾ V1** |
-| CSID-VN + ICFD-VN | CSID giữ task; ICFD chưa chứng minh full-prefix mapping/terms | Có thể thêm India/English-Hinglish transfer | Tiềm năng nhưng chưa đo sau full access | Hai pipeline + QA; chưa thể ước lượng số mẫu hợp lệ/cost ICFD | Thêm country policy/role mismatch và T2 license uncertainty | Loại ICFD-VN khỏi v1; không dịch trước full audit |
+| CSID-VN + ICFD-VN | CSID giữ task; ICFD chưa chứng minh full-prefix mapping/terms | Có thể thêm India/English-Hinglish transfer | Tiềm năng nhưng chưa đo sau full access | Hai pipeline + QA; chưa thể ước lượng số mẫu hợp lệ/cost ICFD | Thêm country policy/role mismatch và T2 license uncertainty | Loại ICFD-VN khỏi v1; full audit không clear rationale/label/terms gates |
 | DB03 translated/localized + parallel nhỏ | Thiếu full CSID prefix rationale; không đủ chỉ đổi schema | Có VN data sẵn nhưng translation/role fidelity chưa verified | Nhiều source domains, có DailyDialog ngoài miền | Giảm raw translation volume nhưng tăng annotation/rights/alignment effort | Shared mirrored source và out-of-domain benign/policy artifacts | RESERVE; không nhập tự động vào full-task SFT |
 
 Đề xuất một bridge duy nhất là **CSID-VN planned**. Pilot budget 200 source-linked train families sau khi split/rights được duyệt; chưa chọn records để dịch, chưa tạo output derivative. Budget family không phải record/instruction sample count. Không dùng closed-source LLM sinh label/rationale; dịch input và target có sẵn cũng cần công cụ được policy cho phép và người kiểm chứng. Tất cả metadata/family IDs lưu riêng, không thêm vào output của model.
+
+
+## Cập nhật sau full ICFD file audit
+
+Đã đếm 31000 source UIDs và 1111071 chunks qua toàn release. Có 3 skeletons trong 3s rationale, 0 generation families trải qua các split. Original timestamped analyses được kiểm riêng và còn cần grounding review. Vì vậy quyết định **chỉ CSID-VN** vẫn giữ nguyên dựa trên full-file evidence, không còn dựa vào access blocker. ICFD-VN không giải quyết thiếu CSID-grade rationale bằng việc chỉ dịch text; chi phí annotation, permission và family regroup không đủ lợi ích cho V1.

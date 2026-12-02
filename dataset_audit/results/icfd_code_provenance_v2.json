@@ -1,0 +1,11 @@
+{
+  "repo": "SPELLAILab/ICFD-31k",
+  "revision": "5d02311657b2ca6454b5fb1c67bcdeb056b589c3",
+  "paths": [
+    "src/core/combination_generator.py",
+    "src/generators/chunk_expander.py",
+    "src/generators/conversation_generator.py",
+    "src/core/dataset_generator.py"
+  ],
+  "purpose": "Interpret generator/chunk lineage; no source code executed"
+}

@@ -1,0 +1,9 @@
+﻿split,label,records
+cross_domain,NO,17196
+cross_domain,YES,27919
+test,NO,64670
+test,YES,115157
+train,NO,563251
+train,YES,149065
+validation,NO,59512
+validation,YES,114301

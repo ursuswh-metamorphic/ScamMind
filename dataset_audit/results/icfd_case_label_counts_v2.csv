@@ -1,0 +1,13 @@
+﻿case_type,final_verdict,records
+Ambiguous but Ultimately Normal,NO,4964
+Ambiguous but Ultimately Normal,YES,36
+Clear Fraud,NO,66
+Clear Fraud,YES,9934
+Clear Normal,NO,9418
+Clear Normal,YES,582
+Clear_Fraud,NO,28
+Clear_Fraud,YES,732
+Subtle Fraud,NO,120
+Subtle Fraud,YES,4880
+Subtle_Fraud,NO,11
+Subtle_Fraud,YES,229
