@@ -1,0 +1,54 @@
+{
+  "run_id": "b183509e3b0eaa64a4df1447240bd640a41609604686f936a13c09ba468482c0",
+  "phase": "smoke",
+  "strategy": "dual_arbiter",
+  "source_fingerprint": "harmless-fixtures-only",
+  "rubric_hash": "85b3b255807dfdfad02668d231d29b43b92d6100b4b2021f2cd8bf768cdec35b",
+  "rubric_version": "1.0",
+  "selected": 4,
+  "processed": 4,
+  "sources": {
+    "FIXTURE": {
+      "selected": 4,
+      "processed": 4,
+      "original_accepted": 0,
+      "ai_proposals": 4,
+      "conflicts": 0,
+      "needs_review": 4,
+      "human_verified": 0
+    }
+  },
+  "states": {
+    "HUMAN_REVIEW": 4
+  },
+  "label_agreement": 1.0,
+  "cohens_kappa": null,
+  "kappa_distribution_allows": false,
+  "paired_annotations": 4,
+  "mean_evidence_jaccard": 1.0,
+  "ai_reviewer_grounding_accept_rate": 1.0,
+  "unsupported_claim_flag_rate": 0.0,
+  "future_information_flag_rate": 0.0,
+  "rationale_correctness_human": null,
+  "grounding_quality_human": null,
+  "json_schema_validity": 1.0,
+  "evidence_boundary_failures": 0,
+  "provider_calls": 3,
+  "known_actual_tokens": 43773,
+  "unknown_usage_attempts": 0,
+  "reserved_or_observed_tokens_charged": 43773,
+  "provider_runtime_seconds": 55.218,
+  "cost_usd": null,
+  "cost_note": "ChatGPT-managed CLI; no API fallback or inferred dollar price",
+  "independence": "Independent ephemeral runs of the same configured model; not independent model knowledge or human truth",
+  "model_ids_observed": [
+    "codex:cli-default"
+  ],
+  "model_identity_note": "codex:cli-default is a configured alias, not a verified backend model ID when CLI omits it",
+  "errors": {},
+  "all_batches_terminal": true,
+  "training_approved": 0,
+  "calibration_budget_coverage": {},
+  "engineering_targets_met": false,
+  "production_authorized": false
+}

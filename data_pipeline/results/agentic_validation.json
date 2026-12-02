@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "public_sample_ids": 208677,
+  "manifest_shards_verified": 21,
+  "private_certificates_source_bound": 391,
+  "source_id_coverage_exact": true,
+  "training_approved": 0,
+  "human_verified": 0,
+  "privacy_scope": "Finite closed grammar only; no general NER or human clearance claim"
+}

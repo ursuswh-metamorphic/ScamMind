@@ -1,0 +1,46 @@
+version: 1
+seed: 42
+automatic_terms_review: true
+private_dir: data_pipeline/private/agentic
+rubric: data_pipeline/annotation/rubrics/ANNOTATION_RUBRIC.md
+rubric_version: '1.0'
+provider:
+  kind: codex
+  binary: codex
+  model: null
+  timeout_seconds: 180
+  max_retries: 2
+  backoff_seconds: 2
+  output_training_permission: UNCONFIRMED_DO_NOT_EXPORT
+runtime:
+  workers: 2
+  batch_size: 10
+  max_batch_chars: 18000
+  lease_seconds: 240
+  max_calls: 20
+  token_budget: 512000
+  token_reservation_per_call: 32000
+  production_records: 20
+  mode: single_reviewer
+calibration:
+  budgets: {CSID: 30, ICFD: 50, ViScamDial: 30}
+  label_agreement: 0.90
+  kappa: 0.80
+  json_validity: 1.0
+  min_per_class_for_kappa: 2
+  minimum_rounds: 2
+  max_needs_review_rate: 0.10
+quality:
+  max_rationale_words: 150
+  evidence_jaccard: 0.5
+  drift_every_batches: 4
+  drift_total_variation: 0.25
+  drift_rate_delta: 0.20
+  audit_fraction: 0.1
+  audit_minimum: 20
+permissions:
+  # A grant must reference documented rights; a boolean alone is insufficient.
+  CSID: {review: false, external_processing: false, evidence_reference: ''}
+  ICFD: {review: true, external_processing: conditional_verified_terms, evidence_reference: 'data_pipeline/results/agentic_dataset_rights.json#ICFD'}
+  ViScamDial: {review: false, external_processing: false, evidence_reference: ''}
+clearance_manifest: data_pipeline/private/agentic/clearances.json

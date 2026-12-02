@@ -1,0 +1,16 @@
+{
+  "earlier_unscoped_calibration_attempt": "REJECTED_BY_AUTOMATIC_REVIEW_BEFORE_EXECUTION",
+  "subsequent_user_instruction": "Verify terms, deidentify and run only proven eligible real snapshots; no blanket approval request",
+  "current_dataset_calibration_status": "PERMITTED_SUBSET_EXECUTED",
+  "source": "ICFD",
+  "selected_records": 50,
+  "processed_records": 50,
+  "provider_calls": 15,
+  "source_records_sent_to_codex": 50,
+  "only_deidentified_closed_grammar_payloads_sent": true,
+  "source_rationale_withheld_records": 50,
+  "CSID": "BLOCKED_ARCHIVE_RIGHTS_UNRESOLVED",
+  "ViScamDial": "BLOCKED_PEER_REVIEW_ONLY",
+  "training_approved": 0,
+  "provider_output_training_permission": "UNCONFIRMED_DO_NOT_EXPORT"
+}

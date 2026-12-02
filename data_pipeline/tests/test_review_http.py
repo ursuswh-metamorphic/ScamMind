@@ -15,7 +15,7 @@ class LocalReviewHTTP(unittest.TestCase):
             r=fixture();r['conversation'][0]['text']='Lịch họp. Email test@example.org';sid=r['sample_id'];dbpath=tmp/'fixture.sqlite'
             with sqlite3.connect(dbpath) as db:db.execute('CREATE TABLE records(id TEXT PRIMARY KEY,payload TEXT)');db.execute('INSERT INTO records VALUES (?,?)',(sid,json.dumps(r)))
             db.close()
-            (tmp/'active_run.json').write_text(json.dumps({'database':str(dbpath)}));(tmp/'pilot.json').write_text(json.dumps([{'sample_id':sid,'source':'ICFD','double_annotation':True}]))
+            (tmp/'active_run.json').write_text(json.dumps({'database':str(dbpath),'fingerprint':'fixture-fingerprint'}));(tmp/'pilot.json').write_text(json.dumps([{'sample_id':sid,'source':'ICFD','double_annotation':True}]))
             ready=threading.Event();state={}
             def callback(server):state['server']=server;ready.set()
             thread=threading.Thread(target=serve,args=(tmp/'etsa.yaml',0,callback),daemon=True);thread.start();self.assertTrue(ready.wait(10));server=state['server'];base='http://127.0.0.1:'+str(server.server_port)
@@ -25,11 +25,20 @@ class LocalReviewHTTP(unittest.TestCase):
                 csrf=re.search("token='([a-f0-9]+)'",get('/')).group(1)
                 context=json.loads(get('/context?id='+sid+'&reviewer=reviewer_a'));self.assertNotIn('original_label',context);self.assertNotIn('test@example.org',json.dumps(context))
                 with self.assertRaises(urllib.error.HTTPError):get('/rationale?id='+sid+'&reviewer=reviewer_a')
+                with self.assertRaises(urllib.error.HTTPError):get('/agentic?id='+sid+'&reviewer=reviewer_a')
                 def post(kind,who='reviewer_a',**kwargs):
                     a={'sample_id':sid,'reviewer':who,'kind':kind,'label':'non_scam','redaction_checked':True,'observation_hash':context['observation_hash'],'evidence_turn_ids':[0],**kwargs}
                     req=urllib.request.Request(base+'/annotation',data=json.dumps(a).encode(),headers={'X-CSRF-Token':csrf,'Content-Type':'application/json'})
                     with urllib.request.urlopen(req,timeout=5) as resp:return json.loads(resp.read())
                 self.assertTrue(post('blind_label')['saved']);self.assertIn('rationale',json.loads(get('/rationale?id='+sid+'&reviewer=reviewer_a')))
+                self.assertIsNone(json.loads(get('/agentic?id='+sid+'&reviewer=reviewer_a'))['proposal'])
+                # Private fixture proposal joins the existing UI only after blind labeling.
+                from data_pipeline.annotation.agentic.checkpoint import Store
+                folder=tmp/'agentic';store=Store(folder/'checkpoints.sqlite');store.initialize('fixture-run',{},[[r]]);bid,_=store.claim('fixture-run','fixture-worker',240)
+                proposal={'sample_id':sid,'label_assessment':'non_scam','rationale_proposal':None,'needs_review':True,'evidence_turn_ids':[0],'decision':'REVIEW_REQUIRED'}
+                store.finish('fixture-run',bid,'fixture-worker',[{'sample_id':sid,'state':'HUMAN_REVIEW','proposal':proposal,'review':{},'arbitration':None,'disagreements':[]}])
+                (folder/'active.json').write_text(json.dumps({'run_id':'fixture-run','database':str(store.path),'phase':'calibration','source_fingerprint':'fixture-fingerprint','rubric_hash':'fixture-rubric'}))
+                ai=json.loads(get('/agentic?id='+sid+'&reviewer=reviewer_a'));self.assertEqual(ai['proposal']['sample_id'],sid);self.assertFalse(ai['training_approved']);self.assertEqual(ai['verification_status'],'AI_REVIEWED_NOT_HUMAN_VERIFIED')
                 with self.assertRaises(urllib.error.HTTPError):post('rationale_review',evidence_turn_ids=[99])
                 with self.assertRaises(urllib.error.HTTPError):get('/provenance?id='+sid+'&reviewer=reviewer_a')
                 criteria={k:'accept' for k in ['groundedness','temporal_validity','label_consistency','specificity','sufficiency','conciseness','defensive_relevance']}

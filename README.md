@@ -1,5 +1,7 @@
 # ScamMind
 
+[Agentic annotation](data_pipeline/annotation/agentic/README.md) extends ETSA with a read-only Codex CLI provider, calibration gates, independent verification, private checkpoints and proposals in the existing review app. See [annotation results](data_pipeline/reports/ANNOTATION_RESULTS.md); dataset permissions, human PII clearance and training-use approval remain separate gates.
+
 ## ETSA data preparation
 
 [ETSA pipeline](data_pipeline/README.md) implements local canonical preparation, temporal/evidence flags, review infrastructure and gated selection/bridge manifests. The current user architecture requires **CSID + ICFD defensive tasks**, planned **CSID-VN + ICFD-VN**, and **ViScamDial core**. See [current readiness](data_pipeline/reports/FINAL_DATA_READINESS.md). Historical audit reports below remain evidence snapshots; training approval is separate.

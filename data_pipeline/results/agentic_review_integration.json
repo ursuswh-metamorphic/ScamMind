@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "existing_review_queue_items": 100,
+  "agentic_audit_items": 50,
+  "blind_label_before_ai_view": true,
+  "training_approval_changed": false,
+  "browser_ui_access": "UNAVAILABLE_IN_CHAT; real loopback HTTP and workflow tests used"
+}

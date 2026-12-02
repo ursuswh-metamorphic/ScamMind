@@ -1,5 +1,7 @@
 # ETSA — internal defensive data preparation
 
+[Agentic annotation extension](annotation/agentic/README.md) dùng Codex CLI với permission/PII gates, calibration, independent review và checkpoint. [Kết quả annotation](reports/ANNOTATION_RESULTS.md) phân biệt live harmless smoke, dataset pilot bị chặn và human verification; không tự mở training pool.
+
 ETSA dùng nguyên lý evidence/temporal alignment, không tuyên bố novelty hay reproduction Snorkel/ERASER/DEITA. Chưa training/model inference, bulk translation hoặc generative scam-target export.
 
 ```powershell

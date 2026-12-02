@@ -1,0 +1,162 @@
+{
+  "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+  "policy_version": "closed-greetings-v1",
+  "sources": {
+    "CSID": {
+      "records": 22712,
+      "automatic_review_eligible": 0,
+      "redacted_records": 62,
+      "pii_span_counts": {
+        "NUMBER": 71
+      },
+      "classes": {
+        "SOURCE_RIGHTS_BLOCKED": 22712
+      }
+    },
+    "ICFD": {
+      "records": 185195,
+      "automatic_review_eligible": 391,
+      "redacted_records": 156452,
+      "pii_span_counts": {
+        "PERSON": 305984,
+        "IDENTIFIER": 75670,
+        "URL": 479,
+        "NUMBER": 10479,
+        "EMAIL": 1232,
+        "ADDRESS": 47,
+        "HANDLE": 412,
+        "GOV_ID": 205
+      },
+      "classes": {
+        "HOLDOUT_NOT_FOR_CALIBRATION": 62450,
+        "REDACTED_STILL_REQUIRES_ENTITY_REVIEW": 104928,
+        "ENTITY_REVIEW_REQUIRED": 16076,
+        "AUTOMATED_DEIDENTIFIED_REVIEW_ELIGIBLE": 391,
+        "TEMPORAL_CONTEXT_BLOCKED": 1350
+      }
+    },
+    "ViScamDial": {
+      "records": 770,
+      "automatic_review_eligible": 0,
+      "redacted_records": 770,
+      "pii_span_counts": {
+        "PERSON": 4866,
+        "NUMBER": 1127,
+        "IDENTIFIER": 181,
+        "EMAIL": 63
+      },
+      "classes": {
+        "SOURCE_RIGHTS_BLOCKED": 770
+      }
+    }
+  },
+  "records": 208677,
+  "shards": [
+    {
+      "path": "manifests/agentic_processing_rights/part_0000.jsonl",
+      "records": 10000,
+      "sha256": "9c8672f531a96a65229b1a6f268fe52d12e4b19ced708840f654e3027f2750de"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0001.jsonl",
+      "records": 10000,
+      "sha256": "be059ebdd219350f86b7310cf9348d55b71870535ab37715e8599ebe793b201d"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0002.jsonl",
+      "records": 10000,
+      "sha256": "1d7ad7bf3143df832702f92359a7d3de4da0111043f65916e3cffca151d086b4"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0003.jsonl",
+      "records": 10000,
+      "sha256": "e6f077e6b6051c9588da33b0b75f7e3cf6ea15be9e23729e428aef3cb774834f"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0004.jsonl",
+      "records": 10000,
+      "sha256": "6d90bb097e670afaf2e54c59ef4c766ad50d76b51bebc374c5c3bef03ea5d794"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0005.jsonl",
+      "records": 10000,
+      "sha256": "720dbffac41f0a617f6befcca1644896127cbc94052a12cdf32795a8f3670eb0"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0006.jsonl",
+      "records": 10000,
+      "sha256": "c266ac8c4ed21545d03fcd8548df56f05e4992841f4d09b1e50a8950a1d53a0e"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0007.jsonl",
+      "records": 10000,
+      "sha256": "ab28084c59043ea45f4cb1a5fb4fbc57218fcdb39e0f6291ef2d29fc74267896"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0008.jsonl",
+      "records": 10000,
+      "sha256": "c3c3f1cb95b7c739146e205bb8ae9f063460f09fc26fd8651720ee5885304973"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0009.jsonl",
+      "records": 10000,
+      "sha256": "230dde6156a71a3ccb6ec669054004db81f33f0df17154445c98c30ccfb517d6"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0010.jsonl",
+      "records": 10000,
+      "sha256": "c00b740a9b3a78c8257982212e3908dee015386ca36fdabd817bea9a4dc8c036"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0011.jsonl",
+      "records": 10000,
+      "sha256": "0f2bd3973e99f1aa73fefb085bdc128878b134b3204eb565ad512b4d70193aa0"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0012.jsonl",
+      "records": 10000,
+      "sha256": "7786a6c99a47a93f8aac1b0727e4e3fab26ca433fc6bb90e3120727a04b08732"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0013.jsonl",
+      "records": 10000,
+      "sha256": "d3fb39967403e7acaa30cb05ce58b18558aca397d6af4551efd40d604f86a9fd"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0014.jsonl",
+      "records": 10000,
+      "sha256": "c285a4880a4b336bb0557ec86386b85d29a3630ebff4aab30a2380c203648d0f"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0015.jsonl",
+      "records": 10000,
+      "sha256": "33cde6fce95601da2824065a9288a0f26450555215896e51363404a34ed77902"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0016.jsonl",
+      "records": 10000,
+      "sha256": "2a9c82220c30914e4475c69b8337719da65a6f38efdce2f085b5ef1c539a32e3"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0017.jsonl",
+      "records": 10000,
+      "sha256": "4ec0c5291e1c9611bf9bcd3137fa270cad24f76fc3bce005a43d9ecd33e77222"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0018.jsonl",
+      "records": 10000,
+      "sha256": "9cfd0e157018508ad8853403e081c68674c06b049f69328d4d80832b4d217cec"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0019.jsonl",
+      "records": 10000,
+      "sha256": "4580c0032b768d3f3ab8512c021ada731b39954be02890b32784146bc649c105"
+    },
+    {
+      "path": "manifests/agentic_processing_rights/part_0020.jsonl",
+      "records": 8677,
+      "sha256": "7d6d2011f995726aa84bc480754f04d73406c37b427762febc145138a1850023"
+    }
+  ],
+  "limitation": "Automatic certification covers only closed-grammar low-information observed contexts. Other text needs entity/PII review; regex redaction is not general PII-free proof. Original rationale is withheld unless a finite safe template matches. No human verification or training approval."
+}

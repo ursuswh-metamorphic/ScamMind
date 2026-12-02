@@ -1,0 +1,13 @@
+{
+  "version": "codex-cli 0.166.0",
+  "chatgpt_login": true,
+  "structured_output_supported": true,
+  "ephemeral_supported": true,
+  "model_requested": null,
+  "model_available": true,
+  "auth_material_read_or_copied": false,
+  "external_service": true,
+  "model_ids_observed": [
+    "codex:cli-default"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "use": "Method reference only; independent implementation, no third-party source copied into public repository",
+  "files": [
+    {
+      "repository": "xixiaxibro/semantic-batch-annotation-skill",
+      "revision": "c962c44b533171ea084dd57c15f229a56cb47334",
+      "path": "SKILL.md",
+      "sha256": "82a933a5af8badd89030b23dcd31e77deed8b5af558650d008af036c19a763f1",
+      "lines": 146
+    },
+    {
+      "repository": "xixiaxibro/semantic-batch-annotation-skill",
+      "revision": "c962c44b533171ea084dd57c15f229a56cb47334",
+      "path": "references/review-rules.md",
+      "sha256": "33aca9a2ccda9dc48e931c34777c7df6720b8ad34c093c7ccd5fdacf5efea28e",
+      "lines": 66
+    },
+    {
+      "repository": "xixiaxibro/semantic-batch-annotation-skill",
+      "revision": "c962c44b533171ea084dd57c15f229a56cb47334",
+      "path": "references/worker-prompts.md",
+      "sha256": "3964c0f50b2388063d301fd0a63b661a7a93a3a7fca397afd14a5c5ebd88de75",
+      "lines": 86
+    },
+    {
+      "repository": "xixiaxibro/semantic-batch-annotation-skill",
+      "revision": "c962c44b533171ea084dd57c15f229a56cb47334",
+      "path": "scripts/prepare_annotation_run.py",
+      "sha256": "60d5ef63ba1386ace01f18bdab05ff62626f0cd527619404661b1a8ca2feb108",
+      "lines": 182
+    },
+    {
+      "repository": "xixiaxibro/semantic-batch-annotation-skill",
+      "revision": "c962c44b533171ea084dd57c15f229a56cb47334",
+      "path": "scripts/merge_annotation_run.py",
+      "sha256": "92676689c7d69c6e13ae38f002f64e878d6fca9b7aff834a7251c5f13dd34c8d",
+      "lines": 176
+    },
+    {
+      "repository": "stardustai/annotation-pipeline-skill",
+      "revision": "b5459d649ba7078cdc7e69e5134620e259a905f7",
+      "path": "SKILL.md",
+      "sha256": "4c51df6df8e1b672e612aa1c08abde1de4be974d8f14d905d97756afa66d9cb8",
+      "lines": 154
+    },
+    {
+      "repository": "stardustai/annotation-pipeline-skill",
+      "revision": "b5459d649ba7078cdc7e69e5134620e259a905f7",
+      "path": "docs/consensus-annotation.md",
+      "sha256": "5e6232ac01e891cbf5fdea550b828860adc0c4d765d134c2d6a75535ac3b7c8f",
+      "lines": 47
+    },
+    {
+      "repository": "stardustai/annotation-pipeline-skill",
+      "revision": "b5459d649ba7078cdc7e69e5134620e259a905f7",
+      "path": "annotation_pipeline_skill/llm/local_cli.py",
+      "sha256": "f5c3343adba92f5c81f9da163f87e968159aa1a209a02bfe3a78fe5aa218b5ac",
+      "lines": 558
+    },
+    {
+      "repository": "stardustai/annotation-pipeline-skill",
+      "revision": "b5459d649ba7078cdc7e69e5134620e259a905f7",
+      "path": "annotation_pipeline_skill/runtime/consensus.py",
+      "sha256": "e24fc947def9742d7c91353ac22fa01a3560405a7337499d2cc2960d78016073",
+      "lines": 181
+    },
+    {
+      "repository": "stardustai/annotation-pipeline-skill",
+      "revision": "b5459d649ba7078cdc7e69e5134620e259a905f7",
+      "path": "annotation_pipeline_skill/runtime/subagent_cycle.py",
+      "sha256": "a40405dcc1ddbfdfaa70e3916026b13190324344cfd5748eb4f23b0c92e7e986",
+      "lines": 4672
+    },
+    {
+      "repository": "stardustai/annotation-pipeline-skill",
+      "revision": "b5459d649ba7078cdc7e69e5134620e259a905f7",
+      "path": "scripts/verify_real_codex_project.sh",
+      "sha256": "d9d0b9d24473596efc49f7cac96a1dfaa0cc81487686879fdc6d336da1444e96",
+      "lines": 161
+    }
+  ],
+  "review_scope": "Requested skill/method files and preparation/merge/consensus/provider scripts reviewed; targeted ownership/retry/arbitration/checkpoint sections of large subagent_cycle.py inspected; no execution of reference code"
+}

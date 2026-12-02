@@ -1,1 +1,2 @@
 data_pipeline/manifests/candidates/*.jsonl text eol=lf
+data_pipeline/manifests/agentic_processing_rights/*.jsonl text eol=lf

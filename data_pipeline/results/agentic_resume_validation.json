@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "run_id": "53f2682633c78156af207c58537c2c2d6ea27b4f0eedb561d359ff4c9bc51ba6",
+  "records": 50,
+  "additional_provider_calls": 0,
+  "resume_seconds": 0.031,
+  "scope": "Existing live calibration, unchanged source/rubric/config/core code; inference-disabled replay"
+}

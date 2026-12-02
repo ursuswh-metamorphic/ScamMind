@@ -1,0 +1,4 @@
+﻿dataset,processed,original_accepted_proposal,ai_proposals,conflicts,needs_review,human_verified,pilot_status
+CSID,0,0,0,0,0,0,BLOCKED
+ICFD,50,0,50,0,50,0,CALIBRATION_NEEDS_HUMAN_REVIEW
+ViScamDial,0,0,0,0,0,0,BLOCKED

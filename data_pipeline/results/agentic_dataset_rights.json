@@ -1,0 +1,26 @@
+{
+  "scope": "Noncommercial defensive research review of deidentified observed snapshots in Codex; no training/deployment/output-rights approval",
+  "ICFD": {
+    "review": "PERMITTED_DEFENSIVE_RESEARCH",
+    "terms_retrieval": "VERIFIED_PINNED_PUBLIC_TERMS",
+    "external_processing": "CONDITIONAL_DEIDENTIFIED_RESEARCH",
+    "evidence_url": "https://raw.githubusercontent.com/SPELLAILab/ICFD-31k/5d02311657b2ca6454b5fb1c67bcdeb056b589c3/LICENSE-DATA.md",
+    "terms_sha256": "9d98599248b72fe34a1d3f148ff7f97001ce9aa29eb0d5f1e0534a26ca862e28",
+    "release_card_sha256": "b9cd4d7fbd7bddcc29831a9424919bb9abf55d46166dbea22af8cfeed0d6e94f",
+    "interpretation": "Published scope permits defensive research; user explicitly requested Codex review of verified eligible snapshots. No blanket grant for commercial deployment, redistribution or model training. External eligibility additionally requires the narrow payload privacy certificate."
+  },
+  "CSID": {
+    "review": "BLOCKED_ARCHIVE_RIGHTS_UNRESOLVED",
+    "external_processing": "BLOCKED",
+    "evidence": "dataset_audit/reports/LICENSE_AND_PRIVACY.md; CSID.zip has no verified data license; a related source repository cannot license this archive"
+  },
+  "ViScamDial": {
+    "review": "BLOCKED_PEER_REVIEW_ONLY",
+    "external_processing": "BLOCKED",
+    "current_public_terms": "PEER_REVIEW_ONLY",
+    "snapshot_revision": "f16af29be592ba929820d3d29cc5055a7e5fa6a2",
+    "terms_sha256": "91da3984084adf5370123c45568cafa9a0d413a577cc0d6b04a525c699fa4fc3",
+    "evidence_url": "https://github.com/Anonymous-Submission-xyz123/ViScamDial_Submission_ARR2026/blob/f16af29be592ba929820d3d29cc5055a7e5fa6a2/Readme.MD"
+  },
+  "output_training_permission": "UNCONFIRMED_DO_NOT_EXPORT"
+}

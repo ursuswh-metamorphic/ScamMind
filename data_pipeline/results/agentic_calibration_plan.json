@@ -1,0 +1,41 @@
+{
+  "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+  "sources": {
+    "CSID": {
+      "canonical_candidates": 22712,
+      "eligible": 0,
+      "selected": 0,
+      "blockers": {
+        "SOURCE_RIGHTS_BLOCKED": 22712
+      },
+      "status": "BLOCKED"
+    },
+    "ICFD": {
+      "canonical_candidates": 185195,
+      "eligible": 391,
+      "selected": 50,
+      "blockers": {
+        "HOLDOUT_NOT_FOR_CALIBRATION": 62450,
+        "REDACTED_STILL_REQUIRES_ENTITY_REVIEW": 104928,
+        "ENTITY_REVIEW_REQUIRED": 16076,
+        "TEMPORAL_CONTEXT_BLOCKED": 1350
+      },
+      "status": "READY_FOR_CALIBRATION"
+    },
+    "ViScamDial": {
+      "canonical_candidates": 770,
+      "eligible": 0,
+      "selected": 0,
+      "blockers": {
+        "SOURCE_RIGHTS_BLOCKED": 770
+      },
+      "status": "BLOCKED"
+    }
+  },
+  "selection_digest": "73e7e8fb952875fec01ef28883c939d811117bb2b8361c2c6f0437c7f8dd9963",
+  "phase": "calibration",
+  "external_provider": true,
+  "seed": 42,
+  "blocker_counting": "Completed privacy-class counts plus revalidation failures; overlapping reasons may occur",
+  "source_records_revalidated": 391
+}

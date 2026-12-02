@@ -8,8 +8,15 @@ from data_pipeline.config import ROOT,load,digest
 from data_pipeline.annotation.review_queue import redact,agreement
 from data_pipeline.quality.validators import review_allowed
 from data_pipeline.storage import unpack
+from data_pipeline.annotation.agentic import review_bridge
 def serve(config_path=None,port=8765,ready=None):
     cfg=load(config_path);private=ROOT/cfg['private_dir'];active=json.loads((private/'active_run.json').read_text());pilots=json.loads((private/'pilot.json').read_text());ids={r['sample_id'] for r in pilots};csrf=secrets.token_hex(24)
+    def current_queue():
+        merged={r['sample_id']:r for r in pilots}
+        for r in review_bridge.queue(private,active.get('fingerprint',''),cfg):
+            if r['sample_id'] in merged:r['double_annotation']=r['double_annotation'] or merged[r['sample_id']]['double_annotation']
+            merged[r['sample_id']]=r
+        return list(merged.values())
     @contextmanager
     def conn():
         db=sqlite3.connect(private/'annotations.sqlite')
@@ -20,7 +27,7 @@ def serve(config_path=None,port=8765,ready=None):
         finally:db.close()
     def get_record(sid):
         with closing(sqlite3.connect(active['database'])) as db:row=db.execute('SELECT payload FROM records WHERE id=?',(sid,)).fetchone()
-        if not row or sid not in ids:raise PermissionError('Sample not in permitted pilot')
+        if not row or sid not in {r['sample_id'] for r in current_queue()}:raise PermissionError('Sample not in permitted pilot/audit')
         r=unpack(row[0])
         if not review_allowed(r,cfg):raise PermissionError('Source review permission blocked')
         return r
@@ -33,7 +40,7 @@ def serve(config_path=None,port=8765,ready=None):
                 if self.headers.get('Host') not in ['127.0.0.1:'+str(self.server.server_port),'localhost:'+str(self.server.server_port)]:raise PermissionError('Invalid local host')
                 u=urlparse(self.path);q=parse_qs(u.query)
                 if u.path=='/':return self.reply((Path(__file__).with_name('review.html')).read_text('utf-8').replace('__CSRF__',csrf),html=True)
-                if u.path=='/queue':return self.reply(pilots)
+                if u.path=='/queue':return self.reply(current_queue())
                 sid=q.get('id',[''])[0];reviewer=q.get('reviewer',[''])[0];r=get_record(sid)
                 if reviewer not in cfg['quality_gates']['reviewer_ids']+cfg['quality_gates']['adjudicator_ids']:raise PermissionError('Unknown reviewer')
                 if u.path=='/context':return self.reply({'sample_id':sid,'conversation':[dict(t,text=redact(t['text'])) for t in r['conversation']],'observation_hash':digest(json.dumps(r['conversation'],sort_keys=True)),'warning':'Best-effort redaction. Check names/address/identifiers; use insufficient evidence if unsafe.'})
@@ -41,6 +48,11 @@ def serve(config_path=None,port=8765,ready=None):
                     with conn() as db:prior=db.execute('SELECT 1 FROM reviews WHERE sample=? AND reviewer=? AND kind=?',(sid,reviewer,'blind_label')).fetchone()
                     if not prior:raise PermissionError('Blind label must be saved first')
                     return self.reply({'rationale':redact(r['rationale'] or ''),'criteria':cfg['quality_gates']['review_criteria']})
+                if u.path=='/agentic':
+                    if reviewer not in cfg['quality_gates']['adjudicator_ids']:
+                        with conn() as db:prior=db.execute('SELECT 1 FROM reviews WHERE sample=? AND reviewer=? AND kind=?',(sid,reviewer,'blind_label')).fetchone()
+                        if not prior:raise PermissionError('Blind label must be saved before AI proposal view')
+                    return self.reply(review_bridge.proposal(private,active.get('fingerprint',''),sid))
                 if u.path=='/provenance':
                     if reviewer not in cfg['quality_gates']['adjudicator_ids']:raise PermissionError('Adjudication only')
                     with conn() as db:reviews=[json.loads(p[0]) for p in db.execute('SELECT payload FROM reviews WHERE sample=? AND kind=?',(sid,'rationale_review'))]
@@ -68,7 +80,7 @@ def serve(config_path=None,port=8765,ready=None):
                 with conn() as db:
                     if kind=='rationale_review' and not db.execute('SELECT 1 FROM reviews WHERE sample=? AND reviewer=? AND kind=?',(a['sample_id'],who,'blind_label')).fetchone():raise PermissionError('Blind label first')
                     if kind=='adjudication':
-                        required=2 if next(p['double_annotation'] for p in pilots if p['sample_id']==a['sample_id']) else 1
+                        required=2 if next(p['double_annotation'] for p in current_queue() if p['sample_id']==a['sample_id']) else 1
                         n=db.execute('SELECT COUNT(DISTINCT reviewer) FROM reviews WHERE sample=? AND kind=?',(a['sample_id'],'rationale_review')).fetchone()[0]
                         if n<required:raise PermissionError('Independent reviews missing')
                     db.execute('INSERT OR REPLACE INTO reviews VALUES (?,?,?,?)',(a['sample_id'],who,kind,json.dumps(a,ensure_ascii=False)))

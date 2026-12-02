@@ -1,0 +1,10 @@
+{
+  "cli_invocations": 25,
+  "known_actual_tokens": 407101,
+  "input_tokens": 372188,
+  "cached_input_tokens": 32128,
+  "output_tokens": 34913,
+  "unknown_usage_attempts": 0,
+  "provider_seconds": 841.078,
+  "scope": "All persisted Codex run versions in this private project ledger; includes earlier smoke before abstention-routing fix; test doubles excluded"
+}
