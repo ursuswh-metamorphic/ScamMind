@@ -1,0 +1,4 @@
+CSID: {vishing: scam, non_vishing: non_scam}
+ICFD: {'YES': scam, 'NO': non_scam}
+ViScamDial: {scam: scam, legit: non_scam}
+icfd_require_human_semantic_review: true

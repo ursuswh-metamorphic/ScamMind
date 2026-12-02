@@ -1,0 +1,22 @@
+{
+  "exact_cross_split_observation_hash_groups": 98,
+  "normalized_cross_split_observation_hash_groups": 98,
+  "source_id_cross_split_groups": 0,
+  "known_family_disjoint": true,
+  "prefix_containment": "CSID V2 12046 known edges reused; new near retrieval scoped/capped, not complete semantic audit",
+  "cross_lingual_derivatives": "NOT_CREATED; inheritance checks tested, no empirical derivative-independence claim",
+  "near_threshold": 0.8,
+  "threshold_calibration": "HUMAN_REVIEW_PENDING; not a probability",
+  "semantic_independence": "NOT_PROVEN",
+  "exact_observation_groups_by_source": {
+    "CSID": 0,
+    "ICFD": 98,
+    "ViScamDial": 0
+  },
+  "normalized_observation_groups_by_source": {
+    "CSID": 0,
+    "ICFD": 98,
+    "ViScamDial": 0
+  },
+  "evaluation_ready": false
+}

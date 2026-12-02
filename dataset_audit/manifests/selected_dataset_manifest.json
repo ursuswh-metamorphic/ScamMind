@@ -7,7 +7,7 @@
   "full_icfd_audit_complete": true,
   "current_approved_full_task_samples": 0,
   "training_authorized": false,
-  "normalization_performed": false,
+  "normalization_performed": true,
   "translation_performed": false,
   "ground_truth_generated": false,
   "task_contract": {
@@ -26,76 +26,27 @@
   },
   "recommended_single_configuration": [
     {
-      "stage": "Stage 1 / D-source",
-      "selected": "CSID",
-      "available_raw_records": "22712",
-      "structural_candidates": "22712",
-      "proposed_source_linked_train_records": "6387",
-      "approved_full_task_samples": "0",
-      "processing": "Map labels; source-family/target/license/privacy review; keep unresolved lineage quarantined",
-      "blockers": "Supplied split leaks; partial source recovery; reconstructed proposal has no approved negatives; CSID target/license provenance unresolved",
-      "priority": "P0",
-      "planned_pilot_source_families": "",
-      "source_families": "",
-      "non_scam_contract_candidates": "",
-      "scam_conversations": "",
-      "observed_next_pair_candidates": "",
-      "required_prefix_rationales_if_all_pairs_used": "",
-      "planned_budget_source_families": ""
+      "stage": "D-source",
+      "selected": [
+        "CSID",
+        "ICFD"
+      ],
+      "approved": 0
     },
     {
-      "stage": "Stage 2 / D-bridge",
-      "selected": "CSID-VN planned only",
-      "available_raw_records": "0",
-      "structural_candidates": "0",
-      "proposed_source_linked_train_records": "",
-      "approved_full_task_samples": "0",
-      "processing": "After source gates, pilot from 200 source-linked train families; translate source input AND existing outputs; verify bilingual intent/grounding",
-      "blockers": "Derivative not created; source rights and group assignment not approved; no bulk translation authorized",
-      "priority": "P1",
-      "planned_pilot_source_families": "200",
-      "source_families": "",
-      "non_scam_contract_candidates": "",
-      "scam_conversations": "",
-      "observed_next_pair_candidates": "",
-      "required_prefix_rationales_if_all_pairs_used": "",
-      "planned_budget_source_families": ""
+      "stage": "D-bridge",
+      "planned": [
+        "CSID-VN",
+        "ICFD-VN"
+      ],
+      "approved": 0
     },
     {
-      "stage": "Stage 3 / D-target",
-      "selected": "ViScamDial core only",
-      "available_raw_records": "200",
-      "structural_candidates": "",
-      "proposed_source_linked_train_records": "",
-      "approved_full_task_samples": "0",
-      "processing": "Rights + privacy first; review existing history and annotate/adjudicate each selected scam prefix; preserve label-only negative contract",
-      "blockers": "Anonymous peer-review-only release; no existing evidence-grounded prefix rationale; synthetic provenance needs policy review",
-      "priority": "P0",
-      "planned_pilot_source_families": "",
-      "source_families": "200",
-      "non_scam_contract_candidates": "98",
-      "scam_conversations": "102",
-      "observed_next_pair_candidates": "672",
-      "required_prefix_rationales_if_all_pairs_used": "672",
-      "planned_budget_source_families": ""
-    },
-    {
-      "stage": "Independent evaluation",
-      "selected": "New permissioned Vietnamese pre-payment conversations; currently unavailable",
-      "available_raw_records": "0",
-      "structural_candidates": "",
-      "proposed_source_linked_train_records": "",
-      "approved_full_task_samples": "0",
-      "processing": "Optional planning budget: 100 scam + 100 non_scam families; actual observed caller next and expert grounded rationale; sealed family holdout",
-      "blockers": "No supplied independent source/consent/lineage; 63 public claimed-real format examples are not a validated independent test",
-      "priority": "P0",
-      "planned_pilot_source_families": "",
-      "source_families": "",
-      "non_scam_contract_candidates": "",
-      "scam_conversations": "",
-      "observed_next_pair_candidates": "",
-      "required_prefix_rationales_if_all_pairs_used": "",
-      "planned_budget_source_families": "200"
+      "stage": "D-target",
+      "selected": [
+        "ViScamDial core"
+      ],
+      "approved": 0
     }
   ],
   "decisions": [
@@ -127,11 +78,11 @@
       "raw_records": 31000,
       "unique_families": "31000 conversation UIDs; 31000 generation families",
       "usable_candidates": "train-only: 25367 positive field candidates + 168126 benign negative prefixes; 0 approved",
-      "required_processing": "Review policy-to-scam label semantics and scenario/verdict QA flags; validate original timestamped rationales or annotate positive prefixes; clarify defensive T2 terms; retain UID/family split checks",
-      "technical_decision": "RESERVE",
+      "required_processing": "ETSA original timestamped detection/rationale candidate review; resolve purpose rights, semantics and privacy; no generative targets",
+      "technical_decision": "SELECTED_CORE_DEFENSIVE_TASKS",
       "training_approval": "BLOCKED",
       "approved_full_task_samples": "0",
-      "reason": "Full release measured. 3s rationale skeletons=3; generic explanations do not supply evidence-grounded criminal intent. Known UID/text/generation-family crossings are zero in the measured scope. Source original analyses remain candidates pending grounding review; full corpus is not converted merely to gain volume."
+      "reason": "User-mandated V1 defensive-task source; ETSA original-annotation preparation, evidence/label review and purpose gates; T2 remains blocked"
     },
     {
       "dataset": "DB01",
@@ -157,15 +108,15 @@
       "T1": "UNVERIFIED",
       "T2": "UNVERIFIED",
       "T3": "UNVERIFIED",
-      "compatibility_group": "E",
+      "compatibility_group": "C",
       "raw_records": "0",
       "unique_families": "0",
       "usable_candidates": "0",
-      "required_processing": "None for v1; reconsider only after full ICFD access, task-specific permission and demonstrated incremental benefit",
-      "technical_decision": "REJECTED",
+      "required_processing": "After source approval, plan 100 train families; defensive fields, split/evidence inheritance and bilingual review only",
+      "technical_decision": "SELECTED_PLANNED_DEFENSIVE_DERIVATIVE",
       "training_approval": "BLOCKED",
       "approved_full_task_samples": "0",
-      "reason": "Rejected for v1 after full ICFD file audit: translating policy-compliance labels and generic chunk rationales would preserve the supervision gap, add cost and require unresolved T2 permission."
+      "reason": "User-approved ICFD-VN architecture; no bulk translation; purpose-gated defensive fields only"
     },
     {
       "dataset": "DB03",
@@ -271,12 +222,10 @@
     }
   ],
   "frozen_v1_exclusions": [
-    "DB02",
     "DB04",
     "DT03"
   ],
   "reserved_not_in_recipe": [
-    "DS02",
     "DB03",
     "DT02"
   ],
@@ -288,7 +237,7 @@
     "CSID lineage recovery partial; target grounding/privacy/usage rights not approved",
     "ViScamDial peer-review-only restriction and missing prefix rationales",
     "No independent permissioned Vietnamese test source",
-    "ICFD remains reserve: generic chunk rationales, policy-label semantics, scenario/verdict QA flags and T2 terms unresolved; no known UID/family crossings found"
+    "ICFD selected core defensive tasks; training gates unresolved: generic chunk rationales, policy-label semantics, scenario/verdict QA flags and T2 terms unresolved; no known UID/family crossings found"
   ],
   "evidence": {
     "access": "results/icfd_access_v2.json",
@@ -297,11 +246,26 @@
     "viscam": "results/viscam_core_supervision_v2.csv",
     "icfd_full": "results/icfd_full_profile_v2.json",
     "icfd_schema": "results/icfd_full_schema_v2.json",
-    "icfd_checksums": "manifests/icfd_full_checksums_v2.csv"
+    "icfd_checksums": "manifests/icfd_full_checksums_v2.csv",
+    "etsa": "../data_pipeline/reports/FINAL_DATA_READINESS.md"
   },
   "approved_training_pool": [],
   "technical_candidates_only": true,
   "technical_selection_locked": true,
   "icfd_full_file_audit_complete": true,
-  "icfd_semantic_quality_expert_verified": false
+  "icfd_semantic_quality_expert_verified": false,
+  "etsa_architecture": {
+    "D-source": [
+      "CSID",
+      "ICFD"
+    ],
+    "D-bridge_planned": [
+      "CSID-VN",
+      "ICFD-VN"
+    ],
+    "D-target": [
+      "ViScamDial core"
+    ]
+  },
+  "normalization_scope": "PRIVATE_INTERNAL_CANONICAL_ONLY; no training targets exported"
 }

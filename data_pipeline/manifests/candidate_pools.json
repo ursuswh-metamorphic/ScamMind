@@ -1,0 +1,122 @@
+{
+  "records": 208677,
+  "shards": [
+    {
+      "path": "manifests/candidates/part_0000.jsonl",
+      "records": 10000,
+      "sha256": "6796508cb195f64afd1ef2d90d26eac854cc07f9f2b68cfceee6d100a3470c0a"
+    },
+    {
+      "path": "manifests/candidates/part_0001.jsonl",
+      "records": 10000,
+      "sha256": "f14dc6fc9338b799b37f8b219effaf8730d3a2ad2a3f0243e728fc064927893c"
+    },
+    {
+      "path": "manifests/candidates/part_0002.jsonl",
+      "records": 10000,
+      "sha256": "bd9e31446a5933dc084bc5c3cfb8f58dc4e7a8398d08cd38b200480d386fe27d"
+    },
+    {
+      "path": "manifests/candidates/part_0003.jsonl",
+      "records": 10000,
+      "sha256": "469cbf3e451e42ff172b008df53bcdf8020b743a60834b0ddb27a660e4196c7a"
+    },
+    {
+      "path": "manifests/candidates/part_0004.jsonl",
+      "records": 10000,
+      "sha256": "4b12fe1090d6e0c8a24aacfd887c77f046ba873002810d512ebe1cca510a37b0"
+    },
+    {
+      "path": "manifests/candidates/part_0005.jsonl",
+      "records": 10000,
+      "sha256": "76aea24c8d97ecaf6b4732c6fb233250f4aac9fec9047cfd2fc896f7f7904cae"
+    },
+    {
+      "path": "manifests/candidates/part_0006.jsonl",
+      "records": 10000,
+      "sha256": "29ecc650ae8b14b2220948f1dda21338d03b364faf5226bf28409bca2de1eed5"
+    },
+    {
+      "path": "manifests/candidates/part_0007.jsonl",
+      "records": 10000,
+      "sha256": "d9dda064a9232e3f7653a9d1ddbdc752222688f16625a5ade52b2287ba1e7c76"
+    },
+    {
+      "path": "manifests/candidates/part_0008.jsonl",
+      "records": 10000,
+      "sha256": "ff8a85b1fb91662d37f50d685416553d17de2511ea504bcf22471df7981a9d9d"
+    },
+    {
+      "path": "manifests/candidates/part_0009.jsonl",
+      "records": 10000,
+      "sha256": "78f2b0bb9c0e878dffcb0a0088addf5be3ae3c3a03280e050996d46f2bcf7e74"
+    },
+    {
+      "path": "manifests/candidates/part_0010.jsonl",
+      "records": 10000,
+      "sha256": "fbf8d7d89c2eafb2ad20cc6df6ec50bd5399f7b3d19d7c579270e7b502a95363"
+    },
+    {
+      "path": "manifests/candidates/part_0011.jsonl",
+      "records": 10000,
+      "sha256": "a7287c149a8c22bf3902cb40ae5ae956d98d1be574a13b402b36d78da60530a4"
+    },
+    {
+      "path": "manifests/candidates/part_0012.jsonl",
+      "records": 10000,
+      "sha256": "759818c89a3650a28d40ea10cb2eb1c2c184226eba04b29114af355cbf99c370"
+    },
+    {
+      "path": "manifests/candidates/part_0013.jsonl",
+      "records": 10000,
+      "sha256": "ac9d6a0ff5609f825992ae8cde8495f11a816e2753e44e2e4909487211b92723"
+    },
+    {
+      "path": "manifests/candidates/part_0014.jsonl",
+      "records": 10000,
+      "sha256": "0b9eb870767244049b6b2977aab4d6d1de7651c5bb7b719d13ff1e8f2fd081d8"
+    },
+    {
+      "path": "manifests/candidates/part_0015.jsonl",
+      "records": 10000,
+      "sha256": "c0ff2116a31bdb17a49414121088ae20f46e808dc1eebfd7f6a753008b1f046c"
+    },
+    {
+      "path": "manifests/candidates/part_0016.jsonl",
+      "records": 10000,
+      "sha256": "b61865f70ca3c1586ac9e93c1830a8a427222b3f1e90149a0fabe70afc518fb6"
+    },
+    {
+      "path": "manifests/candidates/part_0017.jsonl",
+      "records": 10000,
+      "sha256": "5acda18d7978f23429a3c26746d8de60ca2eb6d5ff43682bd04ef22cc5072878"
+    },
+    {
+      "path": "manifests/candidates/part_0018.jsonl",
+      "records": 10000,
+      "sha256": "7dc16d7713571a1025358f46e4d311a6a7dc94279ec56e27418989cf9a60f8a8"
+    },
+    {
+      "path": "manifests/candidates/part_0019.jsonl",
+      "records": 10000,
+      "sha256": "6d76bb8c153ffb4ffae233150e166a0757751a4bfb42758d9f991ad9d0bd74d6"
+    },
+    {
+      "path": "manifests/candidates/part_0020.jsonl",
+      "records": 8677,
+      "sha256": "e357c2d76926d2cfbd5c6b387f638339448ead5d82da859ffa8dc22496d632d4"
+    }
+  ],
+  "verified_detection": [],
+  "verified_defensive_rationale": [],
+  "csid_compatible_verified": [],
+  "memberships_nonexclusive": {
+    "annotation_review": 208677,
+    "license_blocked": 208677,
+    "privacy_blocked": 208677,
+    "quarantine": 51783,
+    "permission_blocked_T2": 208677,
+    "temporal_review": 8537,
+    "label_conflict": 5563
+  }
+}

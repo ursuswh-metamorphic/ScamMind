@@ -1,0 +1,4 @@
+﻿Dataset,Original Labels,Normalized Candidates (weak),Normalized Gold,Abstain,Conflicts,Review Required
+CSID,"{""non_vishing"": 11356, ""vishing"": 11356}",22712,0,0,0,0
+ICFD,"{""NO"": 116800, ""YES"": 68390, ""None"": 3, ""Payment details shared"": 1, ""Ongoing threats and impersonation"": 1}",148141,0,31491,5563,148141
+ViScamDial,"{""scam"": 672, ""legit"": 98}",770,0,0,0,0

@@ -1,0 +1,14 @@
+{
+  "records": 22712,
+  "file_linked_before": 7983,
+  "file_linked_after": 7983,
+  "benign_source_record_references": 11302,
+  "benign_original_calls_recovered": 0,
+  "unresolved_records": 14729,
+  "ambiguous_near_edges": 7,
+  "inherited_multi_file_families_requiring_review": 189,
+  "short_generic_candidates_not_merged": 232,
+  "retrieval_scope_cap": 1000,
+  "split_ready": false,
+  "reason": "Source row match or singleton is not proof of independent original call; no semantic-only unions"
+}

@@ -1,0 +1,28 @@
+schema_version: '1.0'
+seed: 42
+audit_dir: dataset_audit
+csid_zip: CSID.zip
+private_dir: data_pipeline/private
+sqlite_work_dir: system_temp
+sqlite_cache_kib: 8192
+sqlite_journal_mode: WAL
+datasets: [CSID, ICFD, ViScamDial]
+verify_raw_checksums: true
+label_mapping: label_mapping.yaml
+quality_gates: quality_gates.yaml
+sampling: sampling.yaml
+roles:
+  ICFD: {Agent: caller, Customer: recipient}
+  ViScamDial: {caller: caller, listener: recipient, listener_seed: recipient}
+lineage:
+  minimum_chars: 200
+  ngram_size: 5
+  minhash_permutations: 64
+  lsh_rows: 4
+  candidate_threshold: 0.8
+  max_retrieval_records: 1000
+  max_review_edges: 5000
+splits: {train: 0.8, validation: 0.1, test: 0.1}
+bridge:
+  CSID-VN: {source: CSID, pilot_families: 100}
+  ICFD-VN: {source: ICFD, pilot_families: 100}

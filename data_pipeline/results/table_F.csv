@@ -1,0 +1,10 @@
+﻿Dataset,Selected Candidates,Selection Strategy,Diversity Statistics,Processing Cost (source normalization seconds)
+CSID,0,random_stratified,N/A: no approved pool,cached
+CSID,0,quality_first,N/A: no approved pool,cached
+CSID,0,quality_diversity,N/A: no approved pool,cached
+ICFD,0,random_stratified,N/A: no approved pool,315.188
+ICFD,0,quality_first,N/A: no approved pool,315.188
+ICFD,0,quality_diversity,N/A: no approved pool,315.188
+ViScamDial,0,random_stratified,N/A: no approved pool,1.766
+ViScamDial,0,quality_first,N/A: no approved pool,1.766
+ViScamDial,0,quality_diversity,N/A: no approved pool,1.766

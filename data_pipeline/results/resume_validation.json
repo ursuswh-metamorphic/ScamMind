@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "records": 208677,
+  "unique_ids": 208677,
+  "source_checkpoints_reused": 3,
+  "candidate_shards_unchanged": 21,
+  "resume_seconds": 97.437,
+  "scope": "Same source/config/core-code fingerprint; counts and candidate shard content unchanged"
+}

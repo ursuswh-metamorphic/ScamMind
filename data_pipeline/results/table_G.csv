@@ -1,0 +1,4 @@
+﻿Stage,Planned Dataset,Approved Records,Candidate Records,Remaining Blockers
+D-source,CSID + ICFD,0,207907,"Rights, evidence, semantics, privacy, lineage"
+D-bridge,CSID-VN + ICFD-VN,0,0,100 approved families each not available; no translation
+D-target,ViScamDial core,0,770,Peer review only; evidence annotation missing

@@ -1,0 +1,14 @@
+training_licenses: [APPROVED_DEFENSIVE_TRAINING]
+privacy_statuses: [HUMAN_CLEARED]
+verification_statuses: [ADJUDICATED]
+review_permissions: {CSID: false, ICFD: true, ViScamDial: false}
+reviewer_ids: [reviewer_a, reviewer_b]
+adjudicator_ids: [adjudicator]
+minimum_evidence_turns: 1
+max_rationale_words: 150
+generic_patterns:
+  - 'Policy violation detected. Agent has made requests that breach security protocols.'
+  - 'Conversation remains within policy guidelines.'
+  - 'No policy violations detected yet. Conversation appears normal'
+unsupported_metadata_patterns: [mastermind_plan, caller_card, listener_card, scenario_context]
+review_criteria: [groundedness, temporal_validity, label_consistency, specificity, sufficiency, conciseness, defensive_relevance]

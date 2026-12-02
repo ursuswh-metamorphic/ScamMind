@@ -1,0 +1,17 @@
+{
+  "n": 0,
+  "cohens_kappa": null,
+  "criterion_agreement": {
+    "groundedness": null,
+    "temporal_validity": null,
+    "label_consistency": null,
+    "specificity": null,
+    "sufficiency": null,
+    "conciseness": null,
+    "defensive_relevance": null
+  },
+  "status": "NO_HUMAN_ANNOTATIONS",
+  "review_count": 0,
+  "adjudications": 0,
+  "disagreement_sample_ids": []
+}

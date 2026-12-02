@@ -1,0 +1,4 @@
+﻿Dataset,Train Families,Validation Families,Test Families,Leakage Findings
+CSID,417,125,125,0 cross-split exact observation groups; known families disjoint; evaluation not cleared
+ICFD,21000,4500,4500,98 cross-split exact observation groups; known families disjoint; evaluation not cleared
+ViScamDial,144,28,28,0 cross-split exact observation groups; known families disjoint; evaluation not cleared

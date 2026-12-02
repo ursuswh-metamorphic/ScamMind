@@ -1,0 +1,1 @@
+data_pipeline/manifests/candidates/*.jsonl text eol=lf

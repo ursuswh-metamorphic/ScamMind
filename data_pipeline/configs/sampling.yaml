@@ -1,0 +1,8 @@
+pilot_per_source: 50
+double_annotation_fraction: 0.2
+per_family_budget: 3
+max_selected: 10000
+diversity_ngram: 3
+diversity_threshold: 0.8
+strategies: [random_stratified, quality_first, quality_diversity]
+strata: [source_dataset, language, candidate_label, length_bucket, observation_stage, annotation_quality_tier, evidence_available]

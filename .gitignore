@@ -7,3 +7,10 @@ dataset_audit/.deps/
 dataset_audit/*peek*
 dataset_audit/*.log
 dataset_audit/.hf_cache/
+data_pipeline/private/
+data_pipeline/exports/
+data_pipeline/*.log
+data_pipeline/private/
+data_pipeline/local_runs/
+data_pipeline/.deps/
+data_pipeline/.pytest_cache/

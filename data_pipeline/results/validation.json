@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "canonical_records_checked": 208677,
+  "schema_validation": "All during ingestion; independent revalidation up to 200 per source",
+  "known_family_disjoint": true,
+  "normalized_gold_labels": 0,
+  "generative_targets": 0,
+  "approved_training": 0,
+  "limits": "No semantic correctness/rights/PII clearance inferred",
+  "public_candidate_metadata_records_checked": 208677,
+  "public_candidate_shards_hash_verified": 21
+}

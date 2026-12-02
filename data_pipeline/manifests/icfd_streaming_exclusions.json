@@ -1,0 +1,342 @@
+[
+  {
+    "path": "streaming_chunks/cross_domain-00000-of-00002.parquet",
+    "records": 22557,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/cross_domain-00001-of-00002.parquet",
+    "records": 22558,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00000-of-00008.parquet",
+    "records": 22478,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00001-of-00008.parquet",
+    "records": 22478,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00002-of-00008.parquet",
+    "records": 22479,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00003-of-00008.parquet",
+    "records": 22478,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00004-of-00008.parquet",
+    "records": 22478,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00005-of-00008.parquet",
+    "records": 22479,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00006-of-00008.parquet",
+    "records": 22478,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/test-00007-of-00008.parquet",
+    "records": 22479,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00000-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00001-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00002-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00003-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00004-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00005-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00006-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00007-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00008-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00009-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00010-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00011-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00012-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00013-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00014-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00015-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00016-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00017-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00018-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00019-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00020-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00021-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00022-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00023-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00024-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00025-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00026-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00027-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00028-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00029-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00030-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00031-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00032-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00033-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00034-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00035-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00036-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00037-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00038-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00039-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00040-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00041-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00042-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00043-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00044-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00045-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00046-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00047-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00048-of-00050.parquet",
+    "records": 14246,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/train-00049-of-00050.parquet",
+    "records": 14247,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00000-of-00008.parquet",
+    "records": 21726,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00001-of-00008.parquet",
+    "records": 21727,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00002-of-00008.parquet",
+    "records": 21726,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00003-of-00008.parquet",
+    "records": 21727,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00004-of-00008.parquet",
+    "records": 21727,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00005-of-00008.parquet",
+    "records": 21726,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00006-of-00008.parquet",
+    "records": 21727,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  },
+  {
+    "path": "streaming_chunks/validation-00007-of-00008.parquet",
+    "records": 21727,
+    "reason": "GENERIC_STREAMING_RATIONALE_REJECTED_FOR_T3; NOT_INDEPENDENT_INSTRUCTIONS"
+  }
+]
