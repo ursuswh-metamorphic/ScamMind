@@ -1,5 +1,7 @@
 # ETSA — internal defensive data preparation
 
+[Training contract P0.5](reports/TRAINING_CONTRACT.md) is the standard for all three datasets: [compatibility audit](reports/DATASET_COMPATIBILITY_REPORT.md), [deterministic cleaning](reports/DATA_CLEANING_REPORT.md), [rubric V2](annotation/rubrics/ANNOTATION_RUBRIC_V2.md), [actual Jev evaluation](reports/JEV_EVALUATION_REPORT.md) and [final readiness](reports/FINAL_PREPARATION_READINESS.md). All 208,677 observations were audited; no complete training example is currently approved. Jev reviewed the saved 200 proposals without new Codex annotation; agreement is not human accuracy.
+
 [Agentic annotation extension](annotation/agentic/README.md) dùng Codex CLI với dataset rights, synthetic provenance, calibration, independent review và checkpoint. Local selection không dùng privacy/redaction/closed-grammar gates; PII thật luôn local-only. [Benchmark thực tế 200 mẫu](reports/THROUGHPUT_BENCHMARK.md) và [eligibility recount](results/throughput_eligibility.json) là kết quả hiện tại; các pilot cũ giữ làm lịch sử, không tự mở training pool.
 
 ETSA dùng nguyên lý evidence/temporal alignment, không tuyên bố novelty hay reproduction Snorkel/ERASER/DEITA. Đã chạy inference annotation bằng Codex; chưa training, bulk translation hoặc generative scam-target export.

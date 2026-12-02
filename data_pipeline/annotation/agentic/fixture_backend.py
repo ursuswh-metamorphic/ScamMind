@@ -1,5 +1,6 @@
 """Deterministic test double. Not an inference result or dataset calibration."""
 import json
+import re
 from .fixtures import records
 from .provider import ProviderError, Result
 
@@ -23,7 +24,7 @@ class FixtureBackend:
             if annotate:
                 p = {'sample_id': r['sample_id'], 'label_assessment': 'non_scam', 'evidence_turn_ids': [0],
                      'rationale_proposal': None, 'decision': 'REVIEW_REQUIRED', 'needs_review': False,
-                     'annotator_id': 'A', 'rubric_version': '1.0', 'model_id': self.identity, 'claims': []}
+                     'annotator_id': 'A', 'rubric_version': re.search(r'Rubric version: ([^\n]+)',prompt).group(1), 'model_id': self.identity, 'claims': []}
             else:
                 p = {'sample_id': r['sample_id'], 'independent_label': 'non_scam', 'evidence_turn_ids': [0],
                      **{k: 'accept' for k in ['label_supported', 'evidence_adequacy', 'rationale_grounding',

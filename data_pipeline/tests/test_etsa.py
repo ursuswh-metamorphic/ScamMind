@@ -46,7 +46,8 @@ class ETSA(unittest.TestCase):
         with self.assertRaises(PermissionError):serialize(r,self.cfg)
         r.update(normalized_label='non_scam',label_status='NON_SCAM_CANDIDATE',license_status='APPROVED_DEFENSIVE_TRAINING',privacy_status='HUMAN_CLEARED',verification_status='ADJUDICATED')
         r['metadata']['approved_tasks']=['detection']
-        self.assertEqual(serialize(r,self.cfg,'full')['output'],{'label':'non_scam'})
+        self.assertEqual(serialize(r,self.cfg,'detection')['output'],{'label':'non_scam'})
+        with self.assertRaises(PermissionError):serialize(r,self.cfg,'full')
         r['normalized_label']='scam'
         with self.assertRaises(PermissionError):serialize(r,self.cfg,'full')
         r['split']='test';self.assertFalse(eligible(r,self.cfg))

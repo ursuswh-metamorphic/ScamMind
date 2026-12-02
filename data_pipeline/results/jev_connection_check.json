@@ -1,0 +1,17 @@
+{
+  "key_present": true,
+  "jev_enabled": false,
+  "configured_model": "jev-1.14.0",
+  "dataset_sent": false,
+  "inference_calls": 0,
+  "http_status": 200,
+  "authentication": "VERIFIED",
+  "configured_model_available": false,
+  "available_models": [
+    "jev-latest",
+    "jev-preview"
+  ],
+  "model_selected_from_returned_list": "jev-latest",
+  "selected_model_is_alias": true,
+  "key_or_account_identifiers_recorded": false
+}

@@ -2,8 +2,8 @@ version: 1
 seed: 42
 automatic_terms_review: true
 private_dir: data_pipeline/private/agentic
-rubric: data_pipeline/annotation/rubrics/ANNOTATION_RUBRIC.md
-rubric_version: '1.0'
+rubric: data_pipeline/annotation/rubrics/ANNOTATION_RUBRIC_V2.md
+rubric_version: '2.0'
 provider:
   kind: codex
   binary: codex

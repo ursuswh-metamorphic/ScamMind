@@ -1,0 +1,176 @@
+{
+  "status": "DETERMINISTIC_AUDIT_COMPLETE_NOT_HUMAN_QA",
+  "version": "observed-cleaning-1.0",
+  "training_contract_version": "scammind-csid-1.0",
+  "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+  "records": 208677,
+  "datasets": {
+    "CSID": {
+      "before": 22712,
+      "states": {
+        "REPAIRABLE": 7983,
+        "QUARANTINED": 14729
+      },
+      "automatically_repaired": 0,
+      "raw_records_changed": 0,
+      "reasons_nonexclusive": {
+        "SPEAKER_SEGMENTATION_REVIEW": 22712,
+        "UNRESOLVED_SOURCE_FAMILY": 14729,
+        "DUPLICATE_NORMALIZED_OBSERVATION": 87
+      },
+      "source_label_distribution_not_gold": {
+        "vishing": 11356,
+        "non_vishing": 11356
+      },
+      "families": 15309,
+      "cross_split_family_groups": 0,
+      "cross_split_context_groups": 0,
+      "duplicate_observations_quarantined": 87,
+      "lengths": {
+        "turns_min_median_max": [
+          1,
+          1.0,
+          1
+        ],
+        "words_min_median_max": [
+          1,
+          134.0,
+          2659
+        ]
+      },
+      "clean_by_split": {}
+    },
+    "ICFD": {
+      "before": 185195,
+      "states": {
+        "CLEAN": 177563,
+        "QUARANTINED": 5276,
+        "REPAIRABLE": 2356
+      },
+      "automatically_repaired": 0,
+      "raw_records_changed": 0,
+      "reasons_nonexclusive": {
+        "CROSS_SPLIT_CONTEXT_LEAKAGE": 2496,
+        "INVALID_OBSERVATION_OR_TEMPORAL_BOUNDARY": 3523,
+        "POST_CLOSURE_RESTART_REVIEW": 2054,
+        "EMPTY_TURN": 194,
+        "HIGH_REPEATED_TURN_RATIO_REVIEW": 351,
+        "REPEATED_BLOCK_REVIEW": 396,
+        "SYSTEM_LOG_CONTAMINATION": 49,
+        "DUPLICATE_NORMALIZED_OBSERVATION": 1510,
+        "UNKNOWN_SPEAKER_ROLE": 53,
+        "MULTI_SESSION_CONTAMINATION": 3
+      },
+      "source_label_distribution_not_gold": {
+        "YES": 68390,
+        "NO": 116800,
+        "None": 3,
+        "Payment details shared": 1,
+        "Ongoing threats and impersonation": 1
+      },
+      "families": 31000,
+      "cross_split_family_groups": 0,
+      "cross_split_context_groups": 99,
+      "duplicate_observations_quarantined": 1510,
+      "lengths": {
+        "turns_min_median_max": [
+          0,
+          6,
+          97
+        ],
+        "words_min_median_max": [
+          0,
+          115,
+          986
+        ]
+      },
+      "clean_by_split": {
+        "train": 117453,
+        "test": 27213,
+        "validation": 26266,
+        "cross_domain": 6631
+      }
+    },
+    "ViScamDial": {
+      "before": 770,
+      "states": {
+        "CLEAN": 769,
+        "QUARANTINED": 1
+      },
+      "automatically_repaired": 0,
+      "raw_records_changed": 0,
+      "reasons_nonexclusive": {
+        "EMPTY_TURN": 1
+      },
+      "source_label_distribution_not_gold": {
+        "scam": 672,
+        "legit": 98
+      },
+      "families": 200,
+      "cross_split_family_groups": 0,
+      "cross_split_context_groups": 0,
+      "duplicate_observations_quarantined": 0,
+      "lengths": {
+        "turns_min_median_max": [
+          2,
+          8.0,
+          39
+        ],
+        "words_min_median_max": [
+          41,
+          393.5,
+          2393
+        ]
+      },
+      "clean_by_split": {
+        "train": 615,
+        "validation": 77,
+        "test": 77
+      }
+    }
+  },
+  "benchmark_run": "f581989b5682ed6f88c4f02987ca0fffce5b2a2b1b2a91fcf4863b40ca435ba8",
+  "benchmark_cleaning_states": {
+    "REPAIRABLE": 20,
+    "CLEAN": 175,
+    "QUARANTINED": 5
+  },
+  "benchmark_qa_failure_cleaning": [
+    {
+      "sample_id": "299aef49fd3dad770da47bf6f667271da61341d26ea1e35fe363c5501d21c90d",
+      "qa_grounding": "unsupported",
+      "status": "CLEAN",
+      "flags": []
+    },
+    {
+      "sample_id": "67fe05be0386d554802e43757437b8ef645a1e498a3a47ef4ac9a7034585c51c",
+      "qa_grounding": "unsupported",
+      "status": "QUARANTINED",
+      "flags": [
+        "MULTI_SESSION_CONTAMINATION",
+        "POST_CLOSURE_RESTART_REVIEW",
+        "SYSTEM_LOG_CONTAMINATION"
+      ]
+    },
+    {
+      "sample_id": "e831f3800f4ecc228811142471bcdb77ac1469c62aa7cc68304fdce76fbbdd8b",
+      "qa_grounding": "uncertain",
+      "status": "CLEAN",
+      "flags": []
+    }
+  ],
+  "private_statuses": "data_pipeline/private/data_cleaning_statuses.jsonl.gz",
+  "private_statuses_sha256": "cd717728c6f104cd6718371ff545072dd0c6a6d1fe4571ac8e422e01c478e58c",
+  "repairs_performed": 0,
+  "raw_data_unchanged": true,
+  "turn_ids_unchanged": true,
+  "model_calls": 0,
+  "training_approved": 0,
+  "wall_seconds": 47.89,
+  "limits": [
+    "CLEAN means deterministic structural rules passed, not semantic truth, training rights or human verification.",
+    "REPAIRABLE requires review; repeated pressure is not automatically removed.",
+    "Internal notes, multi-session markers, temporal failures and leakage are quarantined rather than arbitrarily repaired.",
+    "No future scenario or utterance is used to repair a prefix or change a label."
+  ]
+}

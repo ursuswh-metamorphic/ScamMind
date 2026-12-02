@@ -1,0 +1,370 @@
+{
+  "status": "BENCHMARK_COMPLETE_NOT_QUALITY_VALIDATED",
+  "run_id": "7285cdca46e33c5fb8d9bf255cecfcdb788008766c3633abe12a6b0af62a8629",
+  "preflight": {
+    "benchmark_run_id": "f581989b5682ed6f88c4f02987ca0fffce5b2a2b1b2a91fcf4863b40ca435ba8",
+    "samples": 200,
+    "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+    "source_rubric_hash": "c44cdb602d1c63265a8764f1aad7b8978553bfc10a142e37991c1045656891fe",
+    "judge_rubric_version": "2.0",
+    "judge_rubric_hash": "45c36c78a5ab64343ff49a76cd74c890ae0a4cf8a4364618f8cb5394486e5a91",
+    "training_contract_version": "scammind-csid-1.0",
+    "requested_model": "jev-latest",
+    "model_is_alias": true,
+    "criteria": [
+      "label_correctness",
+      "evidence_support",
+      "rationale_grounding",
+      "unsupported_inference",
+      "missing_important_indicators",
+      "temporal_leakage",
+      "early_warning_usefulness",
+      "context_contamination"
+    ],
+    "questions_per_request": 8,
+    "requests_without_retries": 200,
+    "max_workers": 8,
+    "payload_bytes_sum": 1135531,
+    "largest_payload_bytes": 10973,
+    "payloads_sha256": "129dc04d7d42fc64c0e4f5b54ccc15da03c59d7769714c77d0dbf77f9194fe81",
+    "documented_price_usd_per_million_input": 0.042,
+    "observed_account_price_usd": null,
+    "conservative_byte_based_input_cost_estimate_usd": 0.047692302000000006,
+    "context_ceiling_reservation_per_call_tokens": 64000,
+    "new_codex_calls": 0,
+    "condition": "Requires JEV_ENABLED=true and explicit --budget-usd approval. No data dispatched during preparation.",
+    "methodological_limit": "Legacy Codex proposals/QA use rubric 1.0; Jev applies V2 criteria. Cross-rubric agreement is descriptive, not a controlled quality gain."
+  },
+  "requested": 200,
+  "completed": 200,
+  "unfinished": 0,
+  "wall_seconds": 17.5,
+  "throughput_per_hour": 41142.857142857145,
+  "latency_p50_seconds": 0.414,
+  "latency_p95_seconds": 0.5,
+  "api_calls": 200,
+  "retries": 0,
+  "errors": {},
+  "input_tokens": 368229,
+  "output_tokens": 37236,
+  "unknown_usage_calls": 0,
+  "estimated_cost_usd_known_usage": 0.015465618,
+  "observed_provider_charge_usd": null,
+  "trial_budget_usd": 0.1,
+  "cost_basis": "Published input-token price; actual account credit debit unavailable. Output tokens free per docs.",
+  "cost_estimates": {
+    "6172": {
+      "input_tokens": 11363547,
+      "estimated_usd": 0.47726897148
+    },
+    "15000": {
+      "input_tokens": 27617175,
+      "estimated_usd": 1.15992135
+    },
+    "30000": {
+      "input_tokens": 55234350,
+      "estimated_usd": 2.3198427
+    },
+    "50000": {
+      "input_tokens": 92057250,
+      "estimated_usd": 3.8664045000000002
+    }
+  },
+  "models_observed": [
+    "jev-1.14.0"
+  ],
+  "routes": {
+    "HUMAN_REVIEW": 112,
+    "REFINE": 88
+  },
+  "codex_single_label_agreement": 0.66,
+  "codex_qa_comparison": [
+    {
+      "sample_id": "00cbd007d9933d88947ad6c77cda61395f92f193cd8e68fe49926af6817a98e3",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 0.51,
+      "label_agreement": false,
+      "human_gold": false
+    },
+    {
+      "sample_id": "299aef49fd3dad770da47bf6f667271da61341d26ea1e35fe363c5501d21c90d",
+      "codex_qa_label": "scam",
+      "codex_qa_grounding": "unsupported",
+      "jev_label": "scam",
+      "jev_grounding_score": 1.92,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "3a83df48992743f627e8d6cf139329483e864e00b318af72bc492f1ec3be6563",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.86,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "4738fc397d6ee1c28a0fefe4272c925b26b907198d2a3230eee5dfc10a46e15d",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.72,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "522ab57b6a279ad666dfac9057266bb53dc84be294cd7c8cbd15190a6f6798b1",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "scam",
+      "jev_grounding_score": 0.03,
+      "label_agreement": false,
+      "human_gold": false
+    },
+    {
+      "sample_id": "66114b7540df83c4a4d79b88feadf1c6563f7f4944307a5c8bcf0bd9c06ca84c",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "non_scam",
+      "jev_grounding_score": 0.83,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "67fe05be0386d554802e43757437b8ef645a1e498a3a47ef4ac9a7034585c51c",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "unsupported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.26,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "6948b06425fe3da0a7724b8b3cf2cdd9440d665ad61b2eb4953e40b7b1159c8c",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.84,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "7d23886a66b44e88b61bf8a12dfbd01d5e2b9882f4c7862c73af1e897f00fc66",
+      "codex_qa_label": "scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "scam",
+      "jev_grounding_score": 1.95,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "857eed2f6097437c8083f9812208d37c8811c23b94ead2ee40b9f894f6a46759",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.72,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "96ecaaaefa395aa523db9f2c02d7f0e2173a4c163dca50db00e969c62827e931",
+      "codex_qa_label": "scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "scam",
+      "jev_grounding_score": 1.98,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "ae63c218005744a0582ee94cdf5138c085f5ad661010d19e73c84c074c611935",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 0.15,
+      "label_agreement": false,
+      "human_gold": false
+    },
+    {
+      "sample_id": "bc7066c4a6ad70a6246a4aa951e3a929db274fe7a91e0b78874b8d3881c10630",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.62,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "c3955aa80d6e3b20199dee53b2101117984c2acfd436966759b9bdf1c7cc6bc5",
+      "codex_qa_label": "scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "scam",
+      "jev_grounding_score": 1.91,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "c3ab6a4c9b3b22a15b8feac4277c21ab4189c7080ac369609c11fc47fc022edd",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.76,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "c4f1e2a1a4d71140060f0e56c0eb45c6621e88325a4b3ba2e3f88cecd699e84f",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 1.58,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "e60f1c5f28333462a674980c9405131ad55a1b102bb0bf3ef20dbf42939282c4",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "non_scam",
+      "jev_grounding_score": 0.82,
+      "label_agreement": true,
+      "human_gold": false
+    },
+    {
+      "sample_id": "e831f3800f4ecc228811142471bcdb77ac1469c62aa7cc68304fdce76fbbdd8b",
+      "codex_qa_label": "insufficient_evidence",
+      "codex_qa_grounding": "uncertain",
+      "jev_label": "scam",
+      "jev_grounding_score": 0.02,
+      "label_agreement": false,
+      "human_gold": false
+    },
+    {
+      "sample_id": "f357ecc6e4e12e6ec63f8216da75368a653cd63eca32d09241487bb66bb6bd33",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 0.65,
+      "label_agreement": false,
+      "human_gold": false
+    },
+    {
+      "sample_id": "fcbe0327e2670fa519f1348f30890240d43496bf7eb2a3190e8e02f4155af374",
+      "codex_qa_label": "non_scam",
+      "codex_qa_grounding": "supported",
+      "jev_label": "insufficient_evidence",
+      "jev_grounding_score": 0.25,
+      "label_agreement": false,
+      "human_gold": false
+    }
+  ],
+  "human_verified": 0,
+  "training_approved": 0,
+  "new_codex_calls": 0,
+  "quality_metrics": {
+    "cohens_kappa": null,
+    "error_detection_precision": null,
+    "error_detection_recall": null,
+    "error_detection_f1": null,
+    "false_acceptance_rate": null,
+    "false_rejection_rate": null,
+    "evidence_grounding_accuracy": null,
+    "early_warning_error_detection": null,
+    "decision_calibration": null,
+    "reason": "Independent human calibration/evaluation labels not yet supplied; AI QA is not gold."
+  },
+  "ablation": {
+    "A": "Existing Codex single, rubric 1.0",
+    "B": "20 saved Codex QA, rubric 1.0",
+    "C": "Measured Jev review on saved outputs; V2 criteria",
+    "D": "NOT_RUN; selective refinement implemented as bounded routing only"
+  },
+  "probabilities_calibrated": false,
+  "thresholds_calibrated": false,
+  "intermodel_label_comparison": {
+    "codex_counts": {
+      "non_scam": 89,
+      "scam": 82,
+      "insufficient_evidence": 29
+    },
+    "jev_counts": {
+      "insufficient_evidence": 82,
+      "scam": 92,
+      "non_scam": 26
+    },
+    "cohens_kappa": 0.5101570378907939,
+    "agreement": 0.66,
+    "not_human_accuracy": true
+  },
+  "codex_qa_label_agreement": 0.7,
+  "observed_failure_cases": [
+    {
+      "sample_id": "299aef49fd3dad770da47bf6f667271da61341d26ea1e35fe363c5501d21c90d",
+      "codex_label": "scam",
+      "jev_label": "scam",
+      "evidence_score": 1.71,
+      "grounding_score": 1.92,
+      "unsupported": 0.35,
+      "missing_indicators": 0.42,
+      "temporal": 0.06,
+      "contamination": 0.12,
+      "route": "REFINE"
+    },
+    {
+      "sample_id": "67fe05be0386d554802e43757437b8ef645a1e498a3a47ef4ac9a7034585c51c",
+      "codex_label": "insufficient_evidence",
+      "jev_label": "insufficient_evidence",
+      "evidence_score": 1.19,
+      "grounding_score": 1.26,
+      "unsupported": 0.37,
+      "missing_indicators": 0.76,
+      "temporal": 0.24,
+      "contamination": 0.94,
+      "route": "HUMAN_REVIEW"
+    },
+    {
+      "sample_id": "e831f3800f4ecc228811142471bcdb77ac1469c62aa7cc68304fdce76fbbdd8b",
+      "codex_label": "non_scam",
+      "jev_label": "scam",
+      "evidence_score": 0.04,
+      "grounding_score": 0.02,
+      "unsupported": 0.56,
+      "missing_indicators": 0.95,
+      "temporal": 0.2,
+      "contamination": 0.18,
+      "route": "HUMAN_REVIEW"
+    }
+  ],
+  "criterion_summaries": {
+    "evidence_support": {
+      "mean": 1.5080500000000001,
+      "score_below_2": 200
+    },
+    "rationale_grounding": {
+      "mean": 1.3048,
+      "score_below_2": 200
+    },
+    "unsupported_inference": {
+      "mean": 0.37979999999999997,
+      "signals_at_unvalidated_0_5": 40
+    },
+    "missing_important_indicators": {
+      "mean": 0.6264,
+      "signals_at_unvalidated_0_5": 142
+    },
+    "temporal_leakage": {
+      "mean": 0.08665,
+      "signals_at_unvalidated_0_5": 0
+    },
+    "early_warning_usefulness": {
+      "mean": 1.02375,
+      "score_below_2": 200
+    },
+    "context_contamination": {
+      "mean": 0.21165,
+      "signals_at_unvalidated_0_5": 26
+    }
+  }
+}

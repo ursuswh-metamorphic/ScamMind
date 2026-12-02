@@ -1,0 +1,11 @@
+{
+  "status": "LOCAL_STRUCTURAL_CHECK_ONLY_NOT_JEV_MEASUREMENT",
+  "variants": 40,
+  "detected_by_existing_validator": {
+    "EVIDENCE_OUTSIDE_OBSERVATION": 20,
+    "LABEL_CONDITIONAL_FIELDS_CONTRADICTION": 20
+  },
+  "live_jev_calls": 0,
+  "mixed_with_natural_errors": false,
+  "human_labels_created": 0
+}

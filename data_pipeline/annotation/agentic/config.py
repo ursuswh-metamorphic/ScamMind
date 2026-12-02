@@ -12,7 +12,10 @@ def hash_json(value):
 def code_fingerprint():
     core = ['arbiter','batch_runner','calibration','checkpoint','codex_backend','config','consensus',
             'fixtures','permissions','privacy','privacy_manifest','rights','prompts','provider','quality_control','schemas','selection','validators']
-    return hash_json({name: hashlib.sha256((Path(__file__).parent / (name + '.py')).read_bytes()).hexdigest() for name in core})
+    hashes={name: hashlib.sha256((Path(__file__).parent / (name + '.py')).read_bytes()).hexdigest() for name in core}
+    for relative in ['quality/cleaning.py','schemas/training_contract.py','annotation/agentic/jev_backend.py','annotation/agentic/jev_quality.py','annotation/agentic/refinement.py']:
+        hashes[relative]=hashlib.sha256((ROOT/'data_pipeline'/relative).read_bytes()).hexdigest()
+    return hash_json(hashes)
 
 
 def load(path=None):

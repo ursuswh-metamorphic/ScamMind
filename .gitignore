@@ -14,3 +14,6 @@ data_pipeline/private/
 data_pipeline/local_runs/
 data_pipeline/.deps/
 data_pipeline/.pytest_cache/
+.env
+.env.*
+!.env.example

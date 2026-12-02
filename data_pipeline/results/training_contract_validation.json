@@ -1,0 +1,465 @@
+{
+  "contract_version": "scammind-csid-1.0",
+  "status": "AUDIT_COMPLETE_TRAINING_BLOCKED",
+  "source_fingerprint": "6dce5af4d11700c6f7bc580fe16375e6c84dc042beb467181a15eac0db9aac65",
+  "source_checksums": {
+    "CSID": {
+      "verified": true,
+      "files": 1,
+      "archive_sha256": "8c7972579723767ac79e3fd0b0b42c62ba35d3272f961edf41af7f4b97053d62"
+    },
+    "ICFD": {
+      "verified": true,
+      "files": 16,
+      "revision": "ef6b72a2948396eadd4870b926bf21b77c827032"
+    },
+    "ViScamDial": {
+      "verified": true,
+      "files": 200,
+      "revision": "f16af29be592ba929820d3d29cc5055a7e5fa6a2"
+    }
+  },
+  "canonical_records_audited": 208677,
+  "datasets": {
+    "CSID": {
+      "counts": {
+        "observation_candidates": 22712,
+        "input_nonempty": 22712,
+        "source_label_recognized": 22712,
+        "source_rationale_present": 11356,
+        "next_direct_field_present": 11356,
+        "next_strict_observed_extraction": 0,
+        "scam_candidate_requires_next_and_rationale": 11356,
+        "non_scam_candidate_label_only": 11356,
+        "schema_complete_under_unverified_source_label_mapping": 22712,
+        "schema_complete_scam_candidates": 11356,
+        "schema_complete_non_scam_candidates": 11356,
+        "input_temporal_structural_pass": 0,
+        "source_provenance_pass": 22712,
+        "rationale_grounding_verified": 0,
+        "label_semantics_verified": 0,
+        "training_usage_rights_verified": 0,
+        "fully_training_eligible": 0,
+        "missing_required_next": 0,
+        "missing_required_rationale": 0,
+        "source_records": 22712
+      },
+      "labels": {
+        "non_scam": 11356,
+        "scam": 11356
+      },
+      "checks": {
+        "input_output_schema": {
+          "PASS": 22712
+        },
+        "conditional_fields": {
+          "PASS": 22712
+        },
+        "label_semantics": {
+          "UNVERIFIED": 22712
+        },
+        "observed_input_only": {
+          "PASS": 22712
+        },
+        "temporal_integrity": {
+          "UNVERIFIED": 22712
+        },
+        "next_utterance_alignment": {
+          "NOT_APPLICABLE": 11356,
+          "UNVERIFIED": 11356
+        },
+        "evidence_boundaries": {
+          "PASS": 11356,
+          "UNVERIFIED": 11356
+        },
+        "rationale_grounding": {
+          "NOT_APPLICABLE": 11356,
+          "UNVERIFIED": 11356
+        },
+        "quality_integrity": {
+          "PASS": 22712
+        },
+        "source_provenance": {
+          "PASS": 22712
+        },
+        "family_split_isolation": {
+          "UNVERIFIED": 22712
+        },
+        "train_split": {
+          "FAIL": 16325,
+          "PASS": 6387
+        },
+        "training_usage_rights": {
+          "UNVERIFIED": 22712
+        },
+        "training_privacy_clearance": {
+          "UNVERIFIED": 22712
+        },
+        "human_adjudication": {
+          "UNVERIFIED": 22712
+        },
+        "ai_output_training_rights": {
+          "NOT_APPLICABLE": 22712
+        }
+      },
+      "blockers": {
+        "LABEL_SEMANTICS:UNVERIFIED": 22712,
+        "TEMPORAL_INTEGRITY:UNVERIFIED": 22712,
+        "FAMILY_SPLIT_ISOLATION:UNVERIFIED": 22712,
+        "TRAIN_SPLIT:FAIL": 16325,
+        "TRAINING_USAGE_RIGHTS:UNVERIFIED": 22712,
+        "TRAINING_PRIVACY_CLEARANCE:UNVERIFIED": 22712,
+        "HUMAN_ADJUDICATION:UNVERIFIED": 22712,
+        "NEXT_UTTERANCE_ALIGNMENT:UNVERIFIED": 11356,
+        "EVIDENCE_BOUNDARIES:UNVERIFIED": 11356,
+        "RATIONALE_GROUNDING:UNVERIFIED": 11356
+      },
+      "split_counts": {
+        "quarantine": 14729,
+        "validation": 798,
+        "train": 6387,
+        "test": 798
+      },
+      "schema_complete_by_split": {
+        "quarantine": 14729,
+        "validation": 798,
+        "train": 6387,
+        "test": 798
+      },
+      "labels_by_split": {
+        "quarantine": {
+          "non_scam": 11356,
+          "scam": 3373
+        },
+        "validation": {
+          "scam": 798
+        },
+        "train": {
+          "scam": 6387
+        },
+        "test": {
+          "scam": 798
+        }
+      },
+      "next_boundary_reasons": {},
+      "families": 15309,
+      "cross_split_family_groups": 0,
+      "cross_split_normalized_context_groups": 0
+    },
+    "ICFD": {
+      "counts": {
+        "source_conversations": 31000,
+        "exact_turn_boundary": 85005,
+        "immediate_next_caller": 76731,
+        "future_agent_exists": 172387,
+        "observation_candidates": 185195,
+        "input_nonempty": 183124,
+        "source_label_recognized": 185190,
+        "source_rationale_present": 185159,
+        "next_direct_field_present": 0,
+        "next_strict_observed_extraction": 23261,
+        "scam_candidate_requires_next_and_rationale": 68390,
+        "non_scam_candidate_label_only": 116800,
+        "schema_complete_under_unverified_source_label_mapping": 122904,
+        "schema_complete_scam_candidates": 8121,
+        "schema_complete_non_scam_candidates": 114783,
+        "input_temporal_structural_pass": 181672,
+        "source_provenance_pass": 185195,
+        "rationale_grounding_verified": 0,
+        "label_semantics_verified": 0,
+        "training_usage_rights_verified": 0,
+        "fully_training_eligible": 0,
+        "missing_required_next": 60265,
+        "missing_required_rationale": 25
+      },
+      "labels": {
+        "non_scam": 116800,
+        "scam": 68390,
+        "None": 5
+      },
+      "checks": {
+        "input_output_schema": {
+          "PASS": 122904,
+          "FAIL": 62291
+        },
+        "conditional_fields": {
+          "PASS": 124921,
+          "FAIL": 60274
+        },
+        "label_semantics": {
+          "UNVERIFIED": 185190,
+          "FAIL": 5
+        },
+        "observed_input_only": {
+          "PASS": 185195
+        },
+        "temporal_integrity": {
+          "PASS": 181672,
+          "FAIL": 3523
+        },
+        "next_utterance_alignment": {
+          "NOT_APPLICABLE": 116800,
+          "FAIL": 60270,
+          "PASS": 8125
+        },
+        "evidence_boundaries": {
+          "PASS": 116805,
+          "UNVERIFIED": 68390
+        },
+        "rationale_grounding": {
+          "NOT_APPLICABLE": 116800,
+          "UNVERIFIED": 68365,
+          "FAIL": 30
+        },
+        "quality_integrity": {
+          "PASS": 181672,
+          "FAIL": 3523
+        },
+        "source_provenance": {
+          "PASS": 185195
+        },
+        "family_split_isolation": {
+          "PASS": 182699,
+          "UNVERIFIED": 2496
+        },
+        "train_split": {
+          "FAIL": 62450,
+          "PASS": 122745
+        },
+        "training_usage_rights": {
+          "UNVERIFIED": 185195
+        },
+        "training_privacy_clearance": {
+          "UNVERIFIED": 185195
+        },
+        "human_adjudication": {
+          "UNVERIFIED": 185195
+        },
+        "ai_output_training_rights": {
+          "NOT_APPLICABLE": 185195
+        }
+      },
+      "blockers": {
+        "LABEL_SEMANTICS:UNVERIFIED": 185190,
+        "TRAIN_SPLIT:FAIL": 62450,
+        "TRAINING_USAGE_RIGHTS:UNVERIFIED": 185195,
+        "TRAINING_PRIVACY_CLEARANCE:UNVERIFIED": 185195,
+        "HUMAN_ADJUDICATION:UNVERIFIED": 185195,
+        "INPUT_OUTPUT_SCHEMA:FAIL": 62291,
+        "CONDITIONAL_FIELDS:FAIL": 60274,
+        "NEXT_UTTERANCE_ALIGNMENT:FAIL": 60270,
+        "EVIDENCE_BOUNDARIES:UNVERIFIED": 68390,
+        "RATIONALE_GROUNDING:UNVERIFIED": 68365,
+        "TEMPORAL_INTEGRITY:FAIL": 3523,
+        "QUALITY_INTEGRITY:FAIL": 3523,
+        "FAMILY_SPLIT_ISOLATION:UNVERIFIED": 2496,
+        "RATIONALE_GROUNDING:FAIL": 30,
+        "LABEL_SEMANTICS:FAIL": 5
+      },
+      "split_counts": {
+        "cross_domain": 6794,
+        "test": 28379,
+        "train": 122745,
+        "validation": 27277
+      },
+      "schema_complete_by_split": {
+        "cross_domain": 2861,
+        "test": 10750,
+        "train": 98809,
+        "validation": 10484
+      },
+      "labels_by_split": {
+        "cross_domain": {
+          "non_scam": 2326,
+          "scam": 4468
+        },
+        "test": {
+          "non_scam": 8761,
+          "scam": 19617,
+          "None": 1
+        },
+        "train": {
+          "non_scam": 97129,
+          "scam": 25613,
+          "None": 3
+        },
+        "validation": {
+          "non_scam": 8584,
+          "scam": 18692,
+          "None": 1
+        }
+      },
+      "next_boundary_reasons": {
+        "NO_VERIFIED_TURN_BOUNDARY": 96667,
+        "ANNOTATION_AFTER_CALL": 1452,
+        "NEXT_TURN_IS_NOT_CALLER": 55613,
+        "EXISTING_IMMEDIATE_CALLER_TURN": 23261,
+        "EMPTY_OBSERVATION": 1916,
+        "NO_FOLLOWING_TURN": 6082,
+        "UNORDERED_SOURCE": 111,
+        "EMPTY_NEXT_TURN": 49,
+        "INVALID_TIMESTAMP": 22,
+        "INVALID_SOURCE_TIMESTAMP": 22
+      },
+      "families": 31000,
+      "cross_split_family_groups": 0,
+      "cross_split_normalized_context_groups": 99
+    },
+    "ViScamDial": {
+      "counts": {
+        "source_conversations": 200,
+        "observation_candidates": 770,
+        "input_nonempty": 770,
+        "source_label_recognized": 770,
+        "source_rationale_present": 0,
+        "next_direct_field_present": 0,
+        "next_strict_observed_extraction": 672,
+        "scam_candidate_requires_next_and_rationale": 672,
+        "non_scam_candidate_label_only": 98,
+        "schema_complete_under_unverified_source_label_mapping": 98,
+        "schema_complete_scam_candidates": 0,
+        "schema_complete_non_scam_candidates": 98,
+        "input_temporal_structural_pass": 769,
+        "source_provenance_pass": 770,
+        "rationale_grounding_verified": 0,
+        "label_semantics_verified": 0,
+        "training_usage_rights_verified": 0,
+        "fully_training_eligible": 0,
+        "missing_required_next": 0,
+        "missing_required_rationale": 672
+      },
+      "labels": {
+        "scam": 672,
+        "non_scam": 98
+      },
+      "checks": {
+        "input_output_schema": {
+          "FAIL": 672,
+          "PASS": 98
+        },
+        "conditional_fields": {
+          "FAIL": 672,
+          "PASS": 98
+        },
+        "label_semantics": {
+          "UNVERIFIED": 770
+        },
+        "observed_input_only": {
+          "PASS": 770
+        },
+        "temporal_integrity": {
+          "PASS": 769,
+          "FAIL": 1
+        },
+        "next_utterance_alignment": {
+          "PASS": 672,
+          "NOT_APPLICABLE": 98
+        },
+        "evidence_boundaries": {
+          "UNVERIFIED": 672,
+          "PASS": 98
+        },
+        "rationale_grounding": {
+          "FAIL": 672,
+          "NOT_APPLICABLE": 98
+        },
+        "quality_integrity": {
+          "PASS": 770
+        },
+        "source_provenance": {
+          "PASS": 770
+        },
+        "family_split_isolation": {
+          "PASS": 770
+        },
+        "train_split": {
+          "FAIL": 154,
+          "PASS": 616
+        },
+        "training_usage_rights": {
+          "UNVERIFIED": 770
+        },
+        "training_privacy_clearance": {
+          "UNVERIFIED": 770
+        },
+        "human_adjudication": {
+          "UNVERIFIED": 770
+        },
+        "ai_output_training_rights": {
+          "NOT_APPLICABLE": 770
+        }
+      },
+      "blockers": {
+        "INPUT_OUTPUT_SCHEMA:FAIL": 672,
+        "CONDITIONAL_FIELDS:FAIL": 672,
+        "LABEL_SEMANTICS:UNVERIFIED": 770,
+        "EVIDENCE_BOUNDARIES:UNVERIFIED": 672,
+        "RATIONALE_GROUNDING:FAIL": 672,
+        "TRAIN_SPLIT:FAIL": 154,
+        "TRAINING_USAGE_RIGHTS:UNVERIFIED": 770,
+        "TRAINING_PRIVACY_CLEARANCE:UNVERIFIED": 770,
+        "HUMAN_ADJUDICATION:UNVERIFIED": 770,
+        "TEMPORAL_INTEGRITY:FAIL": 1
+      },
+      "split_counts": {
+        "validation": 77,
+        "train": 616,
+        "test": 77
+      },
+      "schema_complete_by_split": {
+        "validation": 10,
+        "train": 78,
+        "test": 10
+      },
+      "labels_by_split": {
+        "validation": {
+          "scam": 67,
+          "non_scam": 10
+        },
+        "train": {
+          "scam": 538,
+          "non_scam": 78
+        },
+        "test": {
+          "scam": 67,
+          "non_scam": 10
+        }
+      },
+      "next_boundary_reasons": {},
+      "families": 200,
+      "cross_split_family_groups": 0,
+      "cross_split_normalized_context_groups": 0
+    }
+  },
+  "benchmark_annotations": {
+    "run_id": "f581989b5682ed6f88c4f02987ca0fffce5b2a2b1b2a91fcf4863b40ca435ba8",
+    "saved_proposals": 200,
+    "labels": {
+      "scam": 82,
+      "non_scam": 89,
+      "insufficient_evidence": 29
+    },
+    "next_utterance_was_annotated": false,
+    "auto_promoted_to_training": 0,
+    "note": "AI proposals are separate from source annotations and not imported as adjudicated labels or full contract examples."
+  },
+  "valid_training_previews": {
+    "CSID": [],
+    "ICFD": [],
+    "ViScamDial": []
+  },
+  "fully_training_eligible": 0,
+  "private_record_statuses": "data_pipeline/private/training_contract_validation.jsonl.gz",
+  "private_record_statuses_sha256": "969a55f3e8e10ccaf9c01630a93b1483ccf88fd67089ea4a75207d32e13330c4",
+  "existing_targets_exported": 0,
+  "new_utterances_generated": 0,
+  "model_calls": 0,
+  "wall_seconds": 47.563,
+  "limits": [
+    "Structural completeness under source label mapping is not semantic correctness.",
+    "Deterministic checks cannot certify rationale grounding; no human receipts were fabricated.",
+    "Existing caller-next extraction is audited locally and is not a permission to train/export those targets.",
+    "ICFD end timestamps provide no word/start alignment; interior timestamps do not authorize full next-turn targets.",
+    "Hold-out/quarantine observations are audited but cannot enter the training split."
+  ]
+}

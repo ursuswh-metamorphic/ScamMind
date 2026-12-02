@@ -68,6 +68,13 @@ def blockers(r, cfg, external, clearances, phase):
         reasons.append('EMPTY_OBSERVATION')
     if any(x in r['quality_flags'] for x in ['INVALID_TIMESTAMP', 'INVALID_SOURCE_TIMESTAMP', 'UNORDERED_SOURCE']):
         reasons.append('INVALID_TEMPORAL_CONTEXT')
+    # Structural quality applies locally too; no privacy/closed-grammar gate.
+    # Synthetic diagnostics may still inspect contaminated inputs explicitly.
+    if phase not in ['smoke', 'quality_diagnostics']:
+        from data_pipeline.quality.cleaning import assess
+        cleaning = assess(r)
+        if cleaning['status'] != 'CLEAN':
+            reasons.extend('QUALITY_'+flag for flag in cleaning['flags'])
     if external:
         if real_personal_data(r):
             return reasons + ['REAL_PERSONAL_DATA_LOCAL_ONLY']

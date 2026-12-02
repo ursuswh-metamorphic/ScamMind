@@ -1,0 +1,13 @@
+{
+  "status": "PENDING_REAL_HUMAN_ADJUDICATION",
+  "completed_human_rows": 0,
+  "counts": {
+    "calibration": 0,
+    "evaluation": 0
+  },
+  "metrics": null,
+  "thresholds_human_calibrated": false,
+  "quality_goals_achieved": false,
+  "controlled_corruptions_mixed_with_natural_errors": false,
+  "limits": "CSV completion is a real human workflow; this script never fills answers. Require >=20 calibration and >=20 evaluation judgments with both errors and non-errors before calibration. AI agreement is not human accuracy."
+}

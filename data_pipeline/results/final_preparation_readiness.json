@@ -1,0 +1,34 @@
+{
+  "P0": "AUTHENTICATION_AND_LIVE_TRIAL_COMPLETE",
+  "P0.5": "FULL_CONTRACT_AUDIT_COMPLETE_TRAINING_BLOCKED",
+  "P1": "DETERMINISTIC_CLEANING_AUDIT_COMPLETE_NO_AUTOMATIC_REPAIRS",
+  "P2": "RUBRIC_V2_IMPLEMENTED_NOT_HUMAN_CALIBRATED",
+  "P3": "PROVIDER_JUDGE_ROUTING_REFINEMENT_IMPLEMENTED_MOCK_TESTED_LIVE_JUDGE_BENCHMARK_COMPLETE",
+  "P4": "JEV_200_COMPLETE_HUMAN_CALIBRATION_AND_HELDOUT_EVALUATION_PENDING",
+  "large_scale_annotation_authorized": false,
+  "training_approved": 0,
+  "human_verified": 0,
+  "clean_observations": {
+    "CSID": 0,
+    "ICFD": 177563,
+    "ViScamDial": 769
+  },
+  "full_contract_eligible": {
+    "CSID": 0,
+    "ICFD": 0,
+    "ViScamDial": 0
+  },
+  "actual_jev_samples": 200,
+  "actual_jev_wall_seconds": 17.5,
+  "quality_validated": false,
+  "provider_cost_is_estimate_not_invoice": true,
+  "blockers": [
+    "Independent human labels and adjudication for family-isolated calibration/evaluation",
+    "Empirically calibrated quality thresholds and analysis of false acceptance/rejection",
+    "CSID original-call/target provenance and training-purpose rights",
+    "ICFD prefix semantics/grounding, strict next-target scope and AI-output training rights",
+    "ViScamDial project/training permission and 672 missing prefix rationales"
+  ],
+  "review_app": "http://127.0.0.1:8765",
+  "private_human_review_csv": "data_pipeline/private/agentic/human_quality_review.csv"
+}

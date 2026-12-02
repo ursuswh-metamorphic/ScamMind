@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "public_files_checked": 42,
+  "env_ignored": true,
+  "private_raw_files_in_commit": 0,
+  "original_200_proposals_unchanged": true,
+  "codex_calls_before_and_after": 34,
+  "actual_jev_calls": 200,
+  "estimated_jev_usd": 0.015465618,
+  "calibration_and_evaluation_families": [
+    100,
+    100
+  ],
+  "family_disjoint": true,
+  "ledger_coverage_each": 208677,
+  "human_labels_fabricated": 0,
+  "training_approved": 0,
+  "tests_run": 77
+}

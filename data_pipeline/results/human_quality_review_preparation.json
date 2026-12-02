@@ -1,0 +1,24 @@
+{
+  "status": "PREPARED_PENDING_REAL_HUMAN_REVIEW",
+  "benchmark_run_id": "f581989b5682ed6f88c4f02987ca0fffce5b2a2b1b2a91fcf4863b40ca435ba8",
+  "calibration_samples": 100,
+  "evaluation_samples": 100,
+  "family_disjoint": true,
+  "controlled_variants": 40,
+  "controlled_variants_by_partition": {
+    "calibration": 20,
+    "evaluation": 20
+  },
+  "controlled_variants_are_separate_from_natural_errors": true,
+  "human_labels_available": 0,
+  "private_review_csv": "data_pipeline/private/agentic/human_quality_review.csv",
+  "private_review_manifest": "data_pipeline/private/agentic/human_quality_review.json",
+  "review_set_sha256": "18547244c8104f2acafbecdb170a5c3b26a749b55a4c727c7c64a2fdd7dd8b8c",
+  "training_approved": 0,
+  "model_calls": 0,
+  "targets_not_results": {
+    "label_agreement": 0.9,
+    "error_detection_recall": 0.9,
+    "false_acceptance_rate": 0.05
+  }
+}
