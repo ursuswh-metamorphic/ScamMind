@@ -1,0 +1,9 @@
+﻿corpus,component,records,unique_ids,duplicate_ids,ids_present_in_raw,unmatched_ids,same_turn_count_as_raw,link_basis,raw_records,exact_original_text_matches,ambiguous_duplicate_raw_matches,translation_id_matches_zero_based_raw_row,unique_source_keys
+TeleAntiFraud:scam,translate/tele28k_scam_translate.json,3353,3353,0,3353,0,3353,"ID preserved by source scripts; structural association, translation semantics unverified",,,,,
+TeleAntiFraud:scam,localization/tele28k_scam.json,1934,1934,0,1934,0,1926,"ID preserved by source scripts; structural association, translation semantics unverified",,,,,
+TeleAntiFraud:scam,raw/TeleAntiFraud-28k/scam.json,3353,3353,0,,,,Local raw source IDs; upstream original release identity not yet proven,,,,,
+TeleAntiFraud:harmless,translate/tele28k_harmless_translate.json,11011,11011,0,11011,0,11011,"ID preserved by source scripts; structural association, translation semantics unverified",,,,,
+TeleAntiFraud:harmless,localization/tele28k_harmless.json,4700,4700,0,4700,0,4657,"ID preserved by source scripts; structural association, translation semantics unverified",,,,,
+TeleAntiFraud:harmless,raw/TeleAntiFraud-28k/harmless.json,11011,11011,0,,,,Local raw source IDs; upstream original release identity not yet proven,,,,,
+BothBosu,translate/bothbosu_translate.json,1600,,,,0,,"Exact normalized dialogue_original equality, not id-only assumption",1600,1600,0,0,
+ConvLab/DailyDialog,translate/convlab_translate.json,13118,,,13118,0,,dataset + data_split + dialogue_id + original_id,,,,,13118

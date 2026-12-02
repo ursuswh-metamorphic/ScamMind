@@ -1,0 +1,29 @@
+{
+  "identical_file_pairs": 33,
+  "different_file_pairs": 1,
+  "identical_data_file_pairs": 16,
+  "shared_normalized_text_hashes_v1": 54984,
+  "unique_local_source_families_by_corpus": {
+    "TeleAntiFraud:scam": 3353,
+    "TeleAntiFraud:harmless": 11011,
+    "BothBosu": 1600,
+    "ConvLab/DailyDialog": 13118,
+    "DB03/gendata/Lừa đảo đầu tư tiền ảo": 3,
+    "DB03/gendata/Lừa đảo đặt phòng khách sạn": 10,
+    "DB03/gendata/Lừa đảo từ thiện": 5,
+    "DB03/gendata/Lừa đảo đặt bàn ăn": 10,
+    "DB03/gendata/Lừa đảo định danh cccd": 10
+  },
+  "local_source_families_total": 29120,
+  "db03_gendata_records": 38,
+  "independent_incremental_families_from_mirrored_DT01_components": 0,
+  "viscam_core_unique_conversation_ids": 200,
+  "viscam_core_scam": 102,
+  "viscam_core_non_scam": 98,
+  "viscam_core_scam_with_candidate_next": 102,
+  "viscam_core_candidate_next_pairs": 672,
+  "viscam_core_prefix_rationales_existing": 0,
+  "viscam_core_proposed_rationales_to_annotate_if_all_candidate_prefixes_used": 672,
+  "viscam_real_subset_claimed_records": 63,
+  "all_counts": "Exact local structural/source-family counts; not verified independent real calls"
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "path": "Law&Order Dataset/Fradulent Intention Interpretation/Fradulent_Intention_Interpretation_v4_dev.json",
+    "records": 4298,
+    "field_names": [
+      "case",
+      "conversation",
+      "file",
+      "intention",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "intention": "list",
+      "file": "str",
+      "case": "str",
+      "time": "str"
+    },
+    "nonempty_file": 4298,
+    "nonempty_case": 3880,
+    "unique_file_ids": 878,
+    "unique_case_ids": 507
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Intention Interpretation/Fradulent_Intention_Interpretation_v4_test.json",
+    "records": 2280,
+    "field_names": [
+      "case",
+      "conversation",
+      "file",
+      "intention",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "intention": "list",
+      "file": "str",
+      "case": "float",
+      "time": "str"
+    },
+    "nonempty_file": 2280,
+    "nonempty_case": 1774,
+    "unique_file_ids": 101,
+    "unique_case_ids": 42
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Intention Interpretation/Fradulent_Intention_Interpretation_v4_train.json",
+    "records": 17188,
+    "field_names": [
+      "case",
+      "conversation",
+      "file",
+      "intention",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "intention": "list",
+      "file": "str",
+      "case": "str",
+      "time": "str"
+    },
+    "nonempty_file": 17188,
+    "nonempty_case": 15418,
+    "unique_file_ids": 954,
+    "unique_case_ids": 534
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Scenario Completion/Fradulent_Scenario_Completion_v1_dev.json",
+    "records": 4106,
+    "field_names": [
+      "case",
+      "conversation",
+      "file",
+      "output",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "output": "str",
+      "file": "str",
+      "case": "str",
+      "time": "str"
+    },
+    "nonempty_file": 4106,
+    "nonempty_case": 3680,
+    "unique_file_ids": 834,
+    "unique_case_ids": 487
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Scenario Completion/Fradulent_Scenario_Completion_v1_test.json",
+    "records": 2183,
+    "field_names": [
+      "case",
+      "conversation",
+      "file",
+      "output",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "output": "str",
+      "file": "str",
+      "case": "str",
+      "time": "str"
+    },
+    "nonempty_file": 2183,
+    "nonempty_case": 1700,
+    "unique_file_ids": 102,
+    "unique_case_ids": 42
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Scenario Completion/Fradulent_Scenario_Completion_v1_train.json",
+    "records": 16423,
+    "field_names": [
+      "case",
+      "conversation",
+      "file",
+      "output",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "output": "str",
+      "file": "str",
+      "case": "str",
+      "time": "str"
+    },
+    "nonempty_file": 16423,
+    "nonempty_case": 14749,
+    "unique_file_ids": 943,
+    "unique_case_ids": 528
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Scenario Detection/Fradulent_Scenario_Detection_dev.json",
+    "records": 5546,
+    "field_names": [
+      "conversation",
+      "output",
+      "source",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "time": "str",
+      "source": "str",
+      "output": "str"
+    },
+    "nonempty_file": 0,
+    "nonempty_case": 0,
+    "unique_file_ids": 0,
+    "unique_case_ids": 0
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Scenario Detection/Fradulent_Scenario_Detection_test.json",
+    "records": 2856,
+    "field_names": [
+      "conversation",
+      "output",
+      "source",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "time": "str",
+      "source": "str",
+      "output": "str"
+    },
+    "nonempty_file": 0,
+    "nonempty_case": 0,
+    "unique_file_ids": 0,
+    "unique_case_ids": 0
+  },
+  {
+    "path": "Law&Order Dataset/Fradulent Scenario Detection/Fradulent_Scenario_Detection_train.json",
+    "records": 19658,
+    "field_names": [
+      "conversation",
+      "output",
+      "source",
+      "time"
+    ],
+    "types_first": {
+      "conversation": "str",
+      "time": "str",
+      "source": "str",
+      "output": "str"
+    },
+    "nonempty_file": 0,
+    "nonempty_case": 0,
+    "unique_file_ids": 0,
+    "unique_case_ids": 0
+  }
+]

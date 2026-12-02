@@ -1,0 +1,11 @@
+﻿dataset,name,stage,compatibility_group,technical_decision,training_approval,approved_full_task_samples,reason
+DS01,CSID,D-source,B,SELECTED_CORE,BLOCKED,0,Only existing source with full CSID shape. 7983 records file-linked; 14729 lack file-level lineage. Supplied splits leak; proposal does not prove full independence.
+DS02,ICFD-31k,D-source,E,RESERVE,BLOCKED,0,"Exclude from v1 full-task pool until full evidence; E is current evidence-based ineligibility, not a claim of intrinsic task mismatch."
+DB01,CSID-VN (planned),D-bridge,C,SELECTED_CORE,BLOCKED,0,"Choose one bridge derivative to preserve the task. Planned, not yet a B dataset; source-family holdouts excluded."
+DB02,ICFD-VN (planned),D-bridge,E,REJECTED,BLOCKED,0,Do not translate a second source with unresolved compatibility/terms merely to increase volume.
+DB03,Vietnamese Scam Scenario,D-bridge,C,RESERVE,PENDING_VERIFICATION,0,Available parallel/localized components do not preserve full CSID supervision. Mirrored DT01 copies add zero incremental families; DailyDialog NC restriction also matters.
+DB04,shaw/scambench-training,Excluded,E,REJECTED,BLOCKED,0,Agent defense/action objective mismatches CSID; source-license chain and cross-split collisions add costs without needed supervision.
+DT01,ViScamDial core only,D-target,C,SELECTED_CORE,BLOCKED,0,Priority technical target for local caller/history/phase metadata; peer-review-only restriction blocks training. 200 synthetic source IDs are not 12886 released dialogues or verified independent real calls.
+DT02,adamtc/scam_dialogues,D-target reserve,D,RESERVE,PENDING_VERIFICATION,0,"Foreign-context synthetic data and full-dialogue explanation do not fill the prefix-rationale gap; retaining it is optional, not an SFT volume boost."
+DT03,PhoFraudDetect,Excluded,D,REJECTED,BLOCKED,0,1037 base families expanded/augmented; no direct rationale and unresolved data license. Low incremental value for strict full-task recipe; no blanket claim all augmentation is bad.
+REF01,Shouninger/ScamBench,Reference,E,REFERENCE_ONLY,BLOCKED,0,Different corpus from DB04. Not an independent Vietnamese multi-turn test; E means no full-task eligibility with available evidence.

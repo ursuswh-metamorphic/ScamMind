@@ -1,0 +1,212 @@
+{
+  "public_url": "https://drive.google.com/file/d/16RTs00zWr1H8vFOU0Wgt0IklXAoDyXNN/view",
+  "archive_bytes": 206742348,
+  "sha256": "a4f3f4f53a9dffcadfca04ec3a5d911a253063b4e3eed9b425459b2bb7f601b9",
+  "files": [
+    {
+      "path": "Law&Order Dataset/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Case Analysis NER/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Case Analysis NER/Case_Analysis_NER_v2_dev.json",
+      "bytes": 21946145
+    },
+    {
+      "path": "Law&Order Dataset/Case Analysis NER/Case_Analysis_NER_v2_test.json",
+      "bytes": 11033797
+    },
+    {
+      "path": "Law&Order Dataset/Case Analysis NER/Case_Analysis_NER_v2_train.json",
+      "bytes": 76702835
+    },
+    {
+      "path": "Law&Order Dataset/Case Analysis NER/unique_ner_tokens.txt",
+      "bytes": 745
+    },
+    {
+      "path": "Law&Order Dataset/Criminal Hypothesis Evaluation/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Criminal Hypothesis Evaluation/CI_hypothesis_v1.json",
+      "bytes": 61837000
+    },
+    {
+      "path": "Law&Order Dataset/Deceptive Message Analysis/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Deceptive Message Analysis/Deceptive_Message_Analysis_v1_dev.json",
+      "bytes": 1262556
+    },
+    {
+      "path": "Law&Order Dataset/Deceptive Message Analysis/Deceptive_Message_Analysis_v1_test.json",
+      "bytes": 1282720
+    },
+    {
+      "path": "Law&Order Dataset/Deceptive Message Analysis/Deceptive_Message_Analysis_v1_train.json",
+      "bytes": 5830129
+    },
+    {
+      "path": "Law&Order Dataset/Element Analysis/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Element Analysis/components.txt",
+      "bytes": 9646
+    },
+    {
+      "path": "Law&Order Dataset/Element Analysis/component_prompt.txt",
+      "bytes": 10337
+    },
+    {
+      "path": "Law&Order Dataset/Element Analysis/Element_Analysis_v3_dev.json",
+      "bytes": 67123939
+    },
+    {
+      "path": "Law&Order Dataset/Element Analysis/Element_Analysis_v3_test.json",
+      "bytes": 5010426
+    },
+    {
+      "path": "Law&Order Dataset/Element Analysis/Element_Analysis_v3_train.json",
+      "bytes": 167735636
+    },
+    {
+      "path": "Law&Order Dataset/Emergency Report Summarization/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Emergency Report Summarization/Emergency_Report_Summarization_dev_v2.json",
+      "bytes": 1719046
+    },
+    {
+      "path": "Law&Order Dataset/Emergency Report Summarization/Emergency_Report_Summarization_test_v2.json",
+      "bytes": 1689083
+    },
+    {
+      "path": "Law&Order Dataset/Emergency Report Summarization/Emergency_Report_Summarization_train_v2.json",
+      "bytes": 7844464
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Intention Interpretation/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Intention Interpretation/Fradulent_Intention_Interpretation_v4_dev.json",
+      "bytes": 21344975
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Intention Interpretation/Fradulent_Intention_Interpretation_v4_test.json",
+      "bytes": 8472095
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Intention Interpretation/Fradulent_Intention_Interpretation_v4_train.json",
+      "bytes": 85004093
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Intention Interpretation/intention_labels.txt",
+      "bytes": 5115
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Completion/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Completion/Fradulent_Scenario_Completion_v1_dev.json",
+      "bytes": 17894183
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Completion/Fradulent_Scenario_Completion_v1_test.json",
+      "bytes": 6915151
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Completion/Fradulent_Scenario_Completion_v1_train.json",
+      "bytes": 69764189
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Detection/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Detection/Fradulent_Scenario_Detection_dev.json",
+      "bytes": 26479411
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Detection/Fradulent_Scenario_Detection_test.json",
+      "bytes": 13468113
+    },
+    {
+      "path": "Law&Order Dataset/Fradulent Scenario Detection/Fradulent_Scenario_Detection_train.json",
+      "bytes": 94145295
+    },
+    {
+      "path": "Law&Order Dataset/Offense Detection/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Offense Detection/crimename_prompt.txt",
+      "bytes": 4448
+    },
+    {
+      "path": "Law&Order Dataset/Offense Detection/crime_names.txt",
+      "bytes": 3870
+    },
+    {
+      "path": "Law&Order Dataset/Offense Detection/Offense_Detection_v3_dev.json",
+      "bytes": 67123939
+    },
+    {
+      "path": "Law&Order Dataset/Offense Detection/Offense_Detection_v3_test.json",
+      "bytes": 5010426
+    },
+    {
+      "path": "Law&Order Dataset/Offense Detection/Offense_Detection_v3_train.json",
+      "bytes": 167735636
+    },
+    {
+      "path": "Law&Order Dataset/Operational QA/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Operational QA/Operational_QA_dev_v1.json",
+      "bytes": 968655
+    },
+    {
+      "path": "Law&Order Dataset/Operational QA/Operational_QA_test_v1.json",
+      "bytes": 1035088
+    },
+    {
+      "path": "Law&Order Dataset/Operational QA/Operational_QA_train_v1.json",
+      "bytes": 7795580
+    },
+    {
+      "path": "Law&Order Dataset/Statute Mapping/",
+      "bytes": 0
+    },
+    {
+      "path": "Law&Order Dataset/Statute Mapping/laws.txt",
+      "bytes": 5812
+    },
+    {
+      "path": "Law&Order Dataset/Statute Mapping/law_prompt.txt",
+      "bytes": 6491
+    },
+    {
+      "path": "Law&Order Dataset/Statute Mapping/Statute_Mapping_v3_dev.json",
+      "bytes": 67123939
+    },
+    {
+      "path": "Law&Order Dataset/Statute Mapping/Statute_Mapping_v3_test.json",
+      "bytes": 5010426
+    },
+    {
+      "path": "Law&Order Dataset/Statute Mapping/Statute_Mapping_v3_train.json",
+      "bytes": 167735636
+    }
+  ],
+  "safety": "Data inspected via zipfile; archive contents never executed"
+}

@@ -1,0 +1,71 @@
+{
+  "method_version": "csid-lineage-v2",
+  "raw_sha256": "8c7972579723767ac79e3fd0b0b42c62ba35d3272f961edf41af7f4b97053d62",
+  "records": 22712,
+  "families": 15309,
+  "groups_with_recovered_source_file": 667,
+  "unique_recovered_source_file_ids": 1013,
+  "unique_recovered_source_case_ids": 559,
+  "source_linked_records": 19285,
+  "records_with_source_file_link": 7983,
+  "records_without_source_link": 3427,
+  "records_without_source_file_link": 14729,
+  "unresolved_singleton_records": 14601,
+  "records_under_200_normalized_chars": 3427,
+  "families_spanning_original_splits": 567,
+  "largest_family_records": 70,
+  "mixed_label_families": 0,
+  "source_match_evidence_counts": {
+    "EXACT_NORMALIZED_LONG_INPUT": 27308
+  },
+  "grouping_edges": {
+    "NORMALIZED_EQUALITY": 87,
+    "PREFIX_CONTAINMENT_MIN200": 6979,
+    "PUBLIC_SOURCE_FILE": 14950,
+    "PUBLIC_SOURCE_CASE_CONSERVATIVE": 13686
+  },
+  "proposed_split_counts": {
+    "train": {
+      "scam": 6387
+    },
+    "validation": {
+      "scam": 798
+    },
+    "test": {
+      "scam": 798
+    },
+    "quarantine": {
+      "non_scam": 11356,
+      "scam": 3373
+    }
+  },
+  "proposed_family_counts": {
+    "train": 417,
+    "quarantine": 14642,
+    "test": 125,
+    "validation": 125
+  },
+  "normalized_hash_cross_split_after_proposal": 0,
+  "known_containment_cross_split_after_proposal": 0,
+  "source_file_cross_split_after_proposal": 0,
+  "full_semantic_independence": "UNVERIFIED",
+  "training_approval": "BLOCKED",
+  "limitations": [
+    "Source links prove identical public records/metadata, not complete original-call recovery",
+    "Text-only singletons and short/non-prefix fragments can share unknown callers",
+    "Case grouping can overmerge related files; broad cases >20 files not used",
+    "No cross-lingual semantic independence claim",
+    "Split manifest is a proposal only; raw train/dev/test unchanged"
+  ],
+  "source_linked_by_label": {
+    "non_scam": 11302,
+    "scam": 7983
+  },
+  "file_linked_by_label": {
+    "scam": 7983
+  },
+  "unresolved_by_label": {
+    "non_scam": 11356,
+    "scam": 3373
+  }
+}

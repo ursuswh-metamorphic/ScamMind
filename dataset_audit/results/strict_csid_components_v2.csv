@@ -1,0 +1,4 @@
+﻿component,technical_contract_group,source_conversations,instruction_candidates,missing_rationales_required_by_contract,training_approval,note,source_records
+DT01/core_non_scam,B_SHAPE_ONLY,98,98,0,BLOCKED,Non-scam contract requires only label; not auto-approved or pooled,
+DT01/core_scam_next_prefixes,C,102,672,672,BLOCKED,Observed next targets exist; plans/tactics are not prefix-grounded rationales,
+DT02/non_scam,B_SHAPE_ONLY,UNVERIFIED,1920,0,PENDING_VERIFICATION,"Excluded from v1 full-task pool; source provenance, quality and independence unresolved",1920

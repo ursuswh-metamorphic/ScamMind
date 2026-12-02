@@ -1,0 +1,17 @@
+{
+  "repository": "Heedou/policingai",
+  "revision": "3177abaa39d624227c01720134ba7fe57ce63d82",
+  "checked_paths": [
+    "laworder/dataset.py",
+    "laworder/train_test_split.py",
+    "English Sample Data/FRAUDULENT_SCENARIO_COMPLETION.json",
+    "English Sample Data/FRAUDULENT_INTENTION_INTERPRETATION.json"
+  ],
+  "repository_license_statement": "README: CC BY-NC 4.0; not proof of CSID archive derivation",
+  "original_archive_id": "16RTs00zWr1H8vFOU0Wgt0IklXAoDyXNN",
+  "public_drive_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_length": "2473",
+  "content_range": null,
+  "is_zip": false
+}

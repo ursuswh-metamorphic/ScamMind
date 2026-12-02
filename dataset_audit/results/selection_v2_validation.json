@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "covered_csid_records": 22712,
+  "family_count": 15309,
+  "prior_prefix_pairs_same_family_verified": 12046,
+  "prior_normalized_duplicate_groups_same_family_verified": 41,
+  "source_file_ids_split_disjoint_verified": 1013,
+  "source_case_ids_cross_partition_candidates": 0,
+  "raw_csid_hash_unchanged": true,
+  "required_v2_artifacts": 9,
+  "strict_decisions": 10,
+  "approved_training_samples": 0,
+  "scope": "Known evidence invariants only; not complete semantic independence, license approval or full ICFD audit"
+}

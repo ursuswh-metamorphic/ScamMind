@@ -6,3 +6,4 @@ CSID.zip
 dataset_audit/.deps/
 dataset_audit/*peek*
 dataset_audit/*.log
+dataset_audit/.hf_cache/

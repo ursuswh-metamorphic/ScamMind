@@ -2,6 +2,10 @@
 
 Ngày audit: 02/12/2026. Báo cáo tiếng Việt; chỉ audit/selection, chưa normalization/training.
 
+**V2:** đọc [FINAL_DATASET_SELECTION_V2.md](reports/FINAL_DATASET_SELECTION_V2.md). Cấu hình đề xuất duy nhất: CSID → CSID-VN planned → ViScamDial core, đều chưa được phê duyệt training. ICFD full access, CSID source/target/rights review, ViScamDial permission/rationales và independent Vietnamese test còn thiếu; không tuyên bố audit/selection đã hoàn tất.
+
+V2 không chạy lại toàn bộ V1. Để tái lập phần bổ sung: `icfd_access_v2.py` (không in token), `csid_source_probe_v2.py`, `download_laworder_v2.py`, `inspect_laworder_schema_v2.py`, `csid_lineage_v2.py`, `bridge_lineage_v2.py`, `selection_v2.py`, `validate_selection_v2.py`. Chỉ chạy `download_icfd_full_v2.py` sau khi người dùng tự login/chấp thuận terms; acquisition không đồng nghĩa đã full-profiled. HF SDK cần `huggingface_hub` (môi trường đã có 0.32.3). `paper_provenance_v2.py` là kiểm tra tùy chọn bằng `pypdf` từ bundled runtime; text extract giữ private. `v2_checksums.py` ghi hash raw mới mà không commit raw. V1 scripts/reports/results vẫn giữ để truy vết.
+
 Đọc [FINAL_DATASET_SELECTION.md](reports/FINAL_DATASET_SELECTION.md) để xem quyết định, sáu bảng tổng hợp và ba phương án dữ liệu. Phương pháp, hạn chế và nguồn ở [DATASET_AUDIT_REPORT.md](reports/DATASET_AUDIT_REPORT.md).
 
 ## Chạy lại

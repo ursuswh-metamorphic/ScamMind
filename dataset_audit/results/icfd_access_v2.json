@@ -1,0 +1,15 @@
+{
+  "dataset": "rishia2220/icfd-31k",
+  "checked_utc": "2026-12-02T10:45:41.137110+00:00",
+  "credential_handling": "SDK-managed cached session only; no credential values recorded",
+  "terms_acceptance": "USER_ONLY",
+  "full_audit_status": "UNVERIFIED",
+  "whoami_command": "huggingface-cli whoami (installed legacy equivalent)",
+  "whoami_cli_status": "BLOCKED_BY_OS_POLICY",
+  "whoami_cli_winerror": 4551,
+  "authentication": "NOT_LOGGED_IN_OR_INVALID_SESSION",
+  "authentication_error_type": "HTTPError",
+  "release_summary_access": "DENIED_OR_UNAVAILABLE",
+  "access_error_type": "RepositoryNotFoundError",
+  "http_status": 401
+}
