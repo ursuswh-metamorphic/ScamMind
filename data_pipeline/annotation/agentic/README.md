@@ -2,6 +2,8 @@
 
 Module tạo **proposal phòng vệ**, giữ nguyên nguồn và external CSID contract. Không có training export, scam utterance generation hoặc API fallback. Codex CLI dùng dịch vụ ngoài qua login hiện tại, không là local inference.
 
+[Throughput benchmark 200 / 240 seconds](../../reports/THROUGHPUT_BENCHMARK.md) ghi kết quả preflight thực tế. Script `python data_pipeline/scripts/benchmark_annotation_throughput.py` chỉ kiểm dữ liệu và ghi báo cáo; không gọi model. Khi chưa đủ 200 unique non-greeting inputs đã được clearance, nó ghi `BLOCKED_BEFORE_DISPATCH` và exit nonzero, không thay bằng input lặp hoặc suy ra throughput giả.
+
 ```powershell
 python -m data_pipeline.annotation.agentic doctor
 python -m data_pipeline.annotation.agentic privacy-prepare

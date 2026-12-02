@@ -1,0 +1,251 @@
+{
+  "status": "BLOCKED_BEFORE_DISPATCH",
+  "benchmark_executed": false,
+  "requested_profile": {
+    "samples": 200,
+    "deadline_seconds": 240,
+    "batch_size": 25,
+    "batches": 8,
+    "max_workers": 8,
+    "annotators": 1,
+    "reviewer": "flagged_only",
+    "reasoning_effort": "low_if_supported",
+    "language": "preserve_source",
+    "structured_output": true,
+    "applied": false
+  },
+  "existing_general_runner_limits": {
+    "workers": 2,
+    "batch_size": 15,
+    "note": "Observed validation limits; not widened because the data gate fails. No framework rebuilt."
+  },
+  "data_preflight": {
+    "privacy_permission_eligible_train_records": 391,
+    "unique_redacted_contexts": 11,
+    "duplicate_records_removed": 380,
+    "greeting_only_records": 391,
+    "unique_non_greeting_candidates": 0,
+    "representative_candidate_upper_bound": 0,
+    "requested_representative_samples": 200,
+    "shortfall": 200,
+    "original_label_counts_not_gold": {
+      "NO": 391
+    },
+    "verified_gold_labels_available": 0,
+    "turn_count_distribution": {
+      "1": 389,
+      "2": 2
+    },
+    "word_counts": {
+      "minimum": 1,
+      "median": 4,
+      "maximum": 13
+    },
+    "data_gate_passed": false
+  },
+  "failed_clearance_checks": {},
+  "blockers": [
+    "FEWER_THAN_200_UNIQUE_REDACTED_INPUTS",
+    "NO_SUBSTANTIVE_PRIVACY_CLEARED_INPUTS",
+    "SOURCE_LABEL_DISTRIBUTION_DEGENERATE"
+  ],
+  "timing": {
+    "preparation_wall_seconds": 0.154244,
+    "preflight_qa_wall_seconds": 0.000257,
+    "annotation_wall_seconds": null,
+    "annotation_qa_wall_seconds": null,
+    "dispatch_started": false,
+    "deadline_240s_reached": false
+  },
+  "at_240_seconds": {
+    "status": "NOT_APPLICABLE_NO_DISPATCH",
+    "completed": null,
+    "valid": null,
+    "unfinished": null,
+    "samples_per_second": null,
+    "samples_per_hour": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "tokens_per_sample": null,
+    "json_validity": null,
+    "insufficient_evidence_rate": null,
+    "error_rate": null,
+    "retry_rate": null,
+    "evidence_grounding_flags": null
+  },
+  "actual_activity": {
+    "annotation_samples_dispatched": 0,
+    "annotation_samples_completed": 0,
+    "annotation_samples_validated": 0,
+    "requested_samples_not_dispatched": 200,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "annotation_qa_samples": 0,
+    "preflight_unique_inputs_audited": 11,
+    "private_ledger_calls_before": 25,
+    "private_ledger_calls_after": 25
+  },
+  "qa": {
+    "requested_annotation_qa_samples": 20,
+    "annotation_qa_status": "NOT_RUN_NO_BENCHMARK_OUTPUT",
+    "preflight_audit_type": "AUTOMATED_STRUCTURE_AND_GREETING_CHECK_NOT_HUMAN_OR_MODEL_QA",
+    "preflight_audit": [
+      {
+        "sample_id": "002588f5f2ac05f831b838ac57aa6bf43730b9c3343026d623519a6e51991878",
+        "observed_context_sha256": "d61f4fef268733552d9a76d2742d6e96d08db1367cd8939b557a720b4162708f",
+        "turns": 1,
+        "words": 4,
+        "source_rows_sharing_context": 269,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "00ea6fdc9c6200981e1b8c5bc576b63e804474ccb7b557948cbe944f52e704ef",
+        "observed_context_sha256": "743011d4804ac496624917a7a910ad20d09643dbc96c6116bd8150f4cbb690f4",
+        "turns": 1,
+        "words": 4,
+        "source_rows_sharing_context": 19,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "41ae6350f3e26c1ea7f4e124c8174c133f026923f72f550c643ece8da8a4f70e",
+        "observed_context_sha256": "4533a73d8355afa807cf973a9cb69c0540130f1735409dc92cdc93a7935e750d",
+        "turns": 1,
+        "words": 7,
+        "source_rows_sharing_context": 5,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "84e43199e7e559bb3293197ac1e95a2481da58be517681c7fee8933a93c0fd9c",
+        "observed_context_sha256": "f286b10271ab2f64d38d45727aa341e28c6e818495d9adf9921fd6f016d6518d",
+        "turns": 2,
+        "words": 13,
+        "source_rows_sharing_context": 1,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "c0622bd4ee9929ea7809822a3c328263506be5f4c140e9585bc01bc734d39824",
+        "observed_context_sha256": "9ef069d6f930f1ae12d1f3377e8fa8383d4cd7a9191b3f324eccedd9735f518b",
+        "turns": 1,
+        "words": 5,
+        "source_rows_sharing_context": 1,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "188a13fb01d95f5f8fc34fba1776871a48bb2ea31f7cf4431b91920207130dec",
+        "observed_context_sha256": "a8ea83c28add0119cd9d97bdb7f80515c45a61ff51ac082b9cb6449dd039ea90",
+        "turns": 1,
+        "words": 5,
+        "source_rows_sharing_context": 1,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "01c485248007cb981abd46c2780a5f9f915a4fa2ade4db206cb382f0d75a14de",
+        "observed_context_sha256": "fbc8d4b20355fb7f98af94ba9a4508b2a62f4e1d6c5572e0e21d8ac4a8d41968",
+        "turns": 1,
+        "words": 1,
+        "source_rows_sharing_context": 85,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "0cbbd5ec006db672a349886543998e171d50a9629c8bd131a717f77e9b3b9442",
+        "observed_context_sha256": "8b7dda70d2b0dbe0715b6e3757d48d79434f5d0f69b5cbec791f7c4032a252d2",
+        "turns": 1,
+        "words": 5,
+        "source_rows_sharing_context": 1,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "0cf545230171523cc45fda8966eb020c0dfd42904d261b47450245849daeba74",
+        "observed_context_sha256": "058b7b3a40671a556662abdd681a928638a7988a2ee0140f36e20c3799826b9c",
+        "turns": 1,
+        "words": 6,
+        "source_rows_sharing_context": 7,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "45e242bb17bd75359aa86e08cbd51b6c554a892869da2fc48cc12ba0aa378b95",
+        "observed_context_sha256": "3b903bacd9dce165258c828e4e735b4c571f8aa27a42ae172820c57dd7104623",
+        "turns": 1,
+        "words": 5,
+        "source_rows_sharing_context": 1,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      },
+      {
+        "sample_id": "31b1123d76adf8a38b6a1564e941446f39c91289fd25901be3bdfc96c3b0f8d5",
+        "observed_context_sha256": "fe7d797f13b06ccb03691da9def9c376af5d696c2361da744bc84158c31fcdc1",
+        "turns": 2,
+        "words": 8,
+        "source_rows_sharing_context": 1,
+        "original_label_not_gold": "NO",
+        "flags": [
+          "GREETING_ONLY_NO_SUBSTANTIVE_TASK_SIGNAL"
+        ],
+        "human_verified": false
+      }
+    ]
+  },
+  "historical_pilot": {
+    "samples": 50,
+    "codex_calls": 15,
+    "provider_runtime_sum_seconds": 650.062,
+    "tokens": 259837,
+    "tokens_per_sample": 5196.74,
+    "wall_clock_seconds": null,
+    "note": "Total provider runtime is a sum across calls, not wall-clock throughput. Old greeting pilot is not a new representative benchmark."
+  },
+  "projection_6172": {
+    "samples": 6172,
+    "annotation_wall_seconds": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "status": "UNAVAILABLE_NO_NEW_MEASURED_REPRESENTATIVE_THROUGHPUT"
+  },
+  "checkpoint": {
+    "phase": "PREFLIGHT_BLOCKED",
+    "new_annotation_tasks_created": 0,
+    "resume_requires": "At least 200 unique, substantive train inputs with payload-bound privacy and permission clearance"
+  },
+  "training_approved": 0
+}
