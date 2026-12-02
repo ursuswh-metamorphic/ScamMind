@@ -1,0 +1,9 @@
+{
+  "scope": "927_PUBLIC_CHUNKS_SEPARATE_FROM_MAIN_CONVERSATION_HASH_AUDIT",
+  "records": 927,
+  "unique_normalized_chunk_texts": 505,
+  "normalized_duplicate_excess": 422,
+  "shared_hashes_across_session_ids": 0,
+  "full_hf_split_leakage": "UNVERIFIED",
+  "note": "Repeated cumulative prefixes at different timestamps in same session are expected; never split them independently"
+}

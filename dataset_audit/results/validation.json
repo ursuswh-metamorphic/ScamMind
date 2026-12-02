@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "checks": "artifact completeness, script syntax, exact class arithmetic, CSID split counts/hash, seeded sample cap, final table/plan coverage",
+  "limitations": "Does not verify labels, expert scores, licenses or independent conversations"
+}

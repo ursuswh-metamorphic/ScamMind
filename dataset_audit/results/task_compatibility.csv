@@ -1,0 +1,11 @@
+﻿dataset,name,detection,next_utterance,rationale,complete_source_shape_records,human_verified_full_samples,evidence,scope
+DS01,CSID,DERIVABLE,DIRECT,DIRECT,22712,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+DS02,ICFD-31k,UNVERIFIED,UNVERIFIED,UNVERIFIED,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,Full release UNVERIFIED; examples separate
+DB01,CSID-VN (planned),UNVERIFIED,UNVERIFIED,UNVERIFIED,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+DB02,ICFD-VN (planned),UNVERIFIED,UNVERIFIED,UNVERIFIED,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+DB03,Vietnamese Scam Scenario,PARTIAL,PARTIAL,PARTIAL,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+DB04,shaw/scambench-training,NEEDS_ANNOTATION,UNAVAILABLE,PARTIAL,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+DT01,ViScamDial,DERIVABLE,DERIVABLE,PARTIAL,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,DT01 core only; borrowed components separate
+DT02,adamtc/scam_dialogues,DIRECT,PARTIAL,PARTIAL,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+DT03,PhoFraudDetect,DERIVABLE,PARTIAL,NEEDS_ANNOTATION,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files
+REF01,Shouninger/ScamBench,UNVERIFIED,UNVERIFIED,UNVERIFIED,0,UNVERIFIED,results/dataset_statistics.csv + reports/SCHEMA_ANALYSIS.md,local files

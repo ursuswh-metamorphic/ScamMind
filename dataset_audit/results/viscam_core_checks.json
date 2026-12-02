@@ -1,0 +1,23 @@
+{
+  "actual_files": 200,
+  "manifest_count": 200,
+  "manifest_entries": 200,
+  "unique_conversation_ids": 200,
+  "outcomes": {
+    "scam": 102,
+    "legit": 98
+  },
+  "outcome_caller_card_disagreement": 0,
+  "explicit_phase_turns": 1319,
+  "explicit_tactic_turns": 1319,
+  "generation_model_metadata": [
+    "anthropic/claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-v4-pro",
+    "deepseek/deepseek-v3.2",
+    "google/gemini-2.5-flash",
+    "google/gemini-2.5-flash-lite-preview-09-2025",
+    "openai/gpt-4o-mini"
+  ],
+  "real_subset_records": 63
+}

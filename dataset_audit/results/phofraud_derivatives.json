@@ -1,0 +1,12 @@
+{
+  "base_records": 1037,
+  "expanded_records": 5174,
+  "augmented_file_records": 15522,
+  "new_augmented_variant_rows": 10348,
+  "retained_nonaugmented_variant_rows": 5174,
+  "expanded_base_families": 1037,
+  "index_chain_unresolved": 0,
+  "augmented_text_under_80_chars": 2328,
+  "augmented_text_under_80_chars_new_only": 2314,
+  "note": "short length is a review signal, not proof of invalid label"
+}

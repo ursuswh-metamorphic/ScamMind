@@ -1,0 +1,11 @@
+{
+  "local_records_across_all_versions": 215661,
+  "sampled_records": 1220,
+  "duplication": {
+    "hash_duplicate_groups": 60945,
+    "split_hash_collisions": 118,
+    "near_sample_candidates": 0,
+    "csid_cross_split_prefix_candidates": 12046
+  },
+  "all_counts": "exact local counts; NOT independent conversation totals"
+}

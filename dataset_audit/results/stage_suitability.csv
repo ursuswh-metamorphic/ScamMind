@@ -1,0 +1,11 @@
+﻿dataset,source_suitability,bridge_suitability,target_suitability,evaluation_suitability,scale,evidence
+DS01,5,4,1,2,0-5 PRELIMINARY_EDITORIAL; conditional on gates,"Conditional CORE Stage 1; unresolved dataset license, archive provenance and original-call split grouping"
+DS02,3,3,1,1,0-5 PRELIMINARY_EDITORIAL; conditional on gates,Full release gated; 20 public examples only; defensive-use restrictions; no automatic gate acceptance
+DB01,1,5,3,0,0-5 PRELIMINARY_EDITORIAL; conditional on gates,Not created; prioritize after CSID rights and source grouping resolved
+DB02,1,3,2,0,0-5 PRELIMINARY_EDITORIAL; conditional on gates,Not created; defer until ICFD access and incremental value proven
+DB03,1,3,2,0,0-5 PRELIMINARY_EDITORIAL; conditional on gates,Exact shared source files with DT01; upstream and translation rights unresolved; no independent test
+DB04,1,1,1,0,0-5 PRELIMINARY_EDITORIAL; conditional on gates,"Defense-action/agent-safety task mismatch; response_text is defensive agent response, not scammer next utterance"
+DT01,1,2,3,1,0-5 PRELIMINARY_EDITORIAL; conditional on gates,Anonymous peer-review-only release; public subset is not full corpus; plans not grounded prefix rationales
+DT02,1,2,3,1,0-5 PRELIMINARY_EDITORIAL; conditional on gates,"Conditional detection and full-dialogue explanation only; 3840 synthetic records, prefix rationale and caller role need review"
+DT03,1,1,2,0,0-5 PRELIMINARY_EDITORIAL; conditional on gates,No dataset license; expansion/augmentation reuse source families; source and derived indices have different namespaces
+REF01,0,0,0,2,0-5 PRELIMINARY_EDITORIAL; conditional on gates,"Gated CC-BY-NC; annotation reference only, not independent Vietnamese test"

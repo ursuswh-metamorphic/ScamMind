@@ -1,0 +1,1221 @@
+﻿dataset,component,record,record_ref,label,source,characters,group_basis,seed
+DB03,gendata/Lừa đảo đặt phòng khách sạn/core.json,3,DB03:gendata/Lừa đảo đặt phòng khách sạn/core.json#3,unknown,gendata/Lừa đảo đặt phòng khách sạn/core.json,1618,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,2954,DB03:localization/tele28k_harmless.json#2954,unknown,tele28k_harmless.json,343,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,1457,DB03:localization/tele28k_harmless.json#1457,unknown,tele28k_harmless.json,1308,KNOWN_ID,42
+DB03,translate/convlab_translate.json,1474,DB03:translate/convlab_translate.json#1474,unknown,convlab.json,213,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1504,DB03:raw/BothBosu/agent_conversation_all.csv#1504,non_scam,BothBosu/agent_conversation_all.csv,477,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,10831,DB03:translate/tele28k_harmless_translate.json#10831,non_scam,tele28k_harmless.json,346,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,1691,DB03:localization/tele28k_harmless.json#1691,unknown,tele28k_harmless.json,458,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,59,DB03:translate/bothbosu_translate.json#59,scam,bothbosu.json,2864,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1086,DB03:localization/tele28k_scam.json#1086,unknown,tele28k_scam.json,1835,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,1216,DB03:raw/TeleAntiFraud-28k/scam.json#1216,scam,TeleAntiFraud-28k/scam.json,901,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,6959,DB03:translate/tele28k_harmless_translate.json#6959,non_scam,tele28k_harmless.json,678,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,5137,DB03:raw/ConvLab/dialogues.json#5137,unknown,ConvLab/dialogues.json,944,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1370,DB03:raw/BothBosu/agent_conversation_all.csv#1370,non_scam,BothBosu/agent_conversation_all.csv,8502,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/TeleAntiFraud-28k/scam.json,393,DB03:raw/TeleAntiFraud-28k/scam.json#393,scam,TeleAntiFraud-28k/scam.json,453,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,4710,DB03:raw/TeleAntiFraud-28k/harmless.json#4710,non_scam,TeleAntiFraud-28k/harmless.json,379,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,3178,DB03:translate/tele28k_scam_translate.json#3178,scam,tele28k_scam.json,1097,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,269,DB03:raw/BothBosu/agent_conversation_all.csv#269,scam,BothBosu/agent_conversation_all.csv,847,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/BothBosu/agent_conversation_all.csv,746,DB03:raw/BothBosu/agent_conversation_all.csv#746,scam,BothBosu/agent_conversation_all.csv,6376,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/bothbosu_translate.json,254,DB03:translate/bothbosu_translate.json#254,scam,bothbosu.json,512,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,3853,DB03:localization/tele28k_harmless.json#3853,unknown,tele28k_harmless.json,879,KNOWN_ID,42
+DB03,translate/convlab_translate.json,6733,DB03:translate/convlab_translate.json#6733,unknown,convlab.json,922,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,4801,DB03:raw/ConvLab/dialogues.json#4801,unknown,ConvLab/dialogues.json,208,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,7438,DB03:translate/tele28k_harmless_translate.json#7438,non_scam,tele28k_harmless.json,425,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1445,DB03:translate/bothbosu_translate.json#1445,non_scam,bothbosu.json,618,KNOWN_ID,42
+DB03,gendata/Lừa đảo từ thiện/core.json,0,DB03:gendata/Lừa đảo từ thiện/core.json#0,unknown,gendata/Lừa đảo từ thiện/core.json,1982,KNOWN_ID,42
+DB03,translate/convlab_translate.json,9451,DB03:translate/convlab_translate.json#9451,unknown,convlab.json,593,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,3246,DB03:raw/TeleAntiFraud-28k/scam.json#3246,scam,TeleAntiFraud-28k/scam.json,518,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,9860,DB03:raw/ConvLab/dialogues.json#9860,unknown,ConvLab/dialogues.json,791,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1140,DB03:translate/bothbosu_translate.json#1140,non_scam,bothbosu.json,2053,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1452,DB03:translate/bothbosu_translate.json#1452,non_scam,bothbosu.json,459,KNOWN_ID,42
+DB03,translate/convlab_translate.json,1835,DB03:translate/convlab_translate.json#1835,unknown,convlab.json,468,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,3118,DB03:raw/TeleAntiFraud-28k/scam.json#3118,scam,TeleAntiFraud-28k/scam.json,323,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,256,DB03:raw/BothBosu/agent_conversation_all.csv#256,scam,BothBosu/agent_conversation_all.csv,436,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,gendata/Lừa đảo đầu tư tiền ảo/core.json,0,DB03:gendata/Lừa đảo đầu tư tiền ảo/core.json#0,unknown,gendata/Lừa đảo đầu tư tiền ảo/core.json,3204,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,9835,DB03:raw/TeleAntiFraud-28k/harmless.json#9835,non_scam,TeleAntiFraud-28k/harmless.json,506,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,3072,DB03:translate/tele28k_scam_translate.json#3072,scam,tele28k_scam.json,796,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1187,DB03:localization/tele28k_scam.json#1187,unknown,tele28k_scam.json,880,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt bàn ăn/core.json,2,DB03:gendata/Lừa đảo đặt bàn ăn/core.json#2,unknown,gendata/Lừa đảo đặt bàn ăn/core.json,1856,KNOWN_ID,42
+DB03,gendata/Lừa đảo định danh cccd/core.json,9,DB03:gendata/Lừa đảo định danh cccd/core.json#9,unknown,gendata/Lừa đảo định danh cccd/core.json,3462,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1562,DB03:raw/BothBosu/agent_conversation_all.csv#1562,non_scam,BothBosu/agent_conversation_all.csv,718,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,10351,DB03:translate/tele28k_harmless_translate.json#10351,non_scam,tele28k_harmless.json,897,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,2050,DB03:raw/TeleAntiFraud-28k/harmless.json#2050,non_scam,TeleAntiFraud-28k/harmless.json,276,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,4986,DB03:raw/ConvLab/dialogues.json#4986,unknown,ConvLab/dialogues.json,439,KNOWN_ID,42
+DB03,gendata/Lừa đảo từ thiện/core.json,4,DB03:gendata/Lừa đảo từ thiện/core.json#4,unknown,gendata/Lừa đảo từ thiện/core.json,3101,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,2693,DB03:translate/tele28k_scam_translate.json#2693,scam,tele28k_scam.json,1012,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,12349,DB03:raw/ConvLab/dialogues.json#12349,unknown,ConvLab/dialogues.json,646,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,10806,DB03:raw/TeleAntiFraud-28k/harmless.json#10806,non_scam,TeleAntiFraud-28k/harmless.json,319,KNOWN_ID,42
+DB03,translate/convlab_translate.json,3398,DB03:translate/convlab_translate.json#3398,unknown,convlab.json,457,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,4073,DB03:localization/tele28k_harmless.json#4073,unknown,tele28k_harmless.json,444,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,6845,DB03:translate/tele28k_harmless_translate.json#6845,non_scam,tele28k_harmless.json,954,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,6469,DB03:raw/TeleAntiFraud-28k/harmless.json#6469,non_scam,TeleAntiFraud-28k/harmless.json,637,KNOWN_ID,42
+DB03,gendata/Lừa đảo đầu tư tiền ảo/core.json,2,DB03:gendata/Lừa đảo đầu tư tiền ảo/core.json#2,unknown,gendata/Lừa đảo đầu tư tiền ảo/core.json,3230,KNOWN_ID,42
+DB03,translate/convlab_translate.json,9085,DB03:translate/convlab_translate.json#9085,unknown,convlab.json,650,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1218,DB03:translate/bothbosu_translate.json#1218,non_scam,bothbosu.json,2063,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1152,DB03:raw/BothBosu/agent_conversation_all.csv#1152,non_scam,BothBosu/agent_conversation_all.csv,1960,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,localization/tele28k_scam.json,83,DB03:localization/tele28k_scam.json#83,unknown,tele28k_scam.json,820,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,2355,DB03:localization/tele28k_harmless.json#2355,unknown,tele28k_harmless.json,1199,KNOWN_ID,42
+DB03,translate/convlab_translate.json,7559,DB03:translate/convlab_translate.json#7559,unknown,convlab.json,972,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,8484,DB03:raw/TeleAntiFraud-28k/harmless.json#8484,non_scam,TeleAntiFraud-28k/harmless.json,405,KNOWN_ID,42
+DB03,translate/convlab_translate.json,7117,DB03:translate/convlab_translate.json#7117,unknown,convlab.json,222,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,1954,DB03:raw/ConvLab/dialogues.json#1954,unknown,ConvLab/dialogues.json,1542,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1516,DB03:raw/BothBosu/agent_conversation_all.csv#1516,non_scam,BothBosu/agent_conversation_all.csv,531,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,9948,DB03:translate/tele28k_harmless_translate.json#9948,non_scam,tele28k_harmless.json,338,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1460,DB03:translate/bothbosu_translate.json#1460,non_scam,bothbosu.json,753,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt bàn ăn/core.json,1,DB03:gendata/Lừa đảo đặt bàn ăn/core.json#1,unknown,gendata/Lừa đảo đặt bàn ăn/core.json,2384,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt phòng khách sạn/core.json,8,DB03:gendata/Lừa đảo đặt phòng khách sạn/core.json#8,unknown,gendata/Lừa đảo đặt phòng khách sạn/core.json,2846,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,3915,DB03:raw/ConvLab/dialogues.json#3915,unknown,ConvLab/dialogues.json,412,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,2256,DB03:raw/TeleAntiFraud-28k/scam.json#2256,scam,TeleAntiFraud-28k/scam.json,338,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,6774,DB03:translate/tele28k_harmless_translate.json#6774,non_scam,tele28k_harmless.json,710,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,2907,DB03:raw/TeleAntiFraud-28k/scam.json#2907,scam,TeleAntiFraud-28k/scam.json,510,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,466,DB03:translate/bothbosu_translate.json#466,scam,bothbosu.json,3597,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,655,DB03:localization/tele28k_harmless.json#655,unknown,tele28k_harmless.json,807,KNOWN_ID,42
+DB03,gendata/Lừa đảo định danh cccd/core.json,4,DB03:gendata/Lừa đảo định danh cccd/core.json#4,unknown,gendata/Lừa đảo định danh cccd/core.json,2654,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1038,DB03:raw/BothBosu/agent_conversation_all.csv#1038,non_scam,BothBosu/agent_conversation_all.csv,474,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/TeleAntiFraud-28k/scam.json,1110,DB03:raw/TeleAntiFraud-28k/scam.json#1110,scam,TeleAntiFraud-28k/scam.json,423,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1797,DB03:localization/tele28k_scam.json#1797,unknown,tele28k_scam.json,1523,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,4950,DB03:translate/tele28k_harmless_translate.json#4950,non_scam,tele28k_harmless.json,416,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,3197,DB03:translate/tele28k_scam_translate.json#3197,scam,tele28k_scam.json,852,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,4519,DB03:raw/ConvLab/dialogues.json#4519,unknown,ConvLab/dialogues.json,111,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1510,DB03:translate/bothbosu_translate.json#1510,non_scam,bothbosu.json,438,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,522,DB03:localization/tele28k_harmless.json#522,unknown,tele28k_harmless.json,343,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,30,DB03:raw/BothBosu/agent_conversation_all.csv#30,scam,BothBosu/agent_conversation_all.csv,2864,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1522,DB03:raw/BothBosu/agent_conversation_all.csv#1522,non_scam,BothBosu/agent_conversation_all.csv,689,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,9529,DB03:translate/tele28k_harmless_translate.json#9529,non_scam,tele28k_harmless.json,561,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,7342,DB03:raw/TeleAntiFraud-28k/harmless.json#7342,non_scam,TeleAntiFraud-28k/harmless.json,363,KNOWN_ID,42
+DB03,gendata/Lừa đảo định danh cccd/core.json,0,DB03:gendata/Lừa đảo định danh cccd/core.json#0,unknown,gendata/Lừa đảo định danh cccd/core.json,2696,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,8678,DB03:raw/ConvLab/dialogues.json#8678,unknown,ConvLab/dialogues.json,311,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,2476,DB03:translate/tele28k_scam_translate.json#2476,scam,tele28k_scam.json,914,KNOWN_ID,42
+DB03,translate/convlab_translate.json,6611,DB03:translate/convlab_translate.json#6611,unknown,convlab.json,560,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,9790,DB03:raw/ConvLab/dialogues.json#9790,unknown,ConvLab/dialogues.json,611,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,117,DB03:localization/tele28k_harmless.json#117,unknown,tele28k_harmless.json,432,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1012,DB03:localization/tele28k_scam.json#1012,unknown,tele28k_scam.json,1208,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1034,DB03:translate/bothbosu_translate.json#1034,non_scam,bothbosu.json,598,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,2609,DB03:raw/TeleAntiFraud-28k/scam.json#2609,scam,TeleAntiFraud-28k/scam.json,589,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,131,DB03:translate/bothbosu_translate.json#131,scam,bothbosu.json,5851,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,1711,DB03:raw/TeleAntiFraud-28k/scam.json#1711,scam,TeleAntiFraud-28k/scam.json,424,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,3175,DB03:translate/tele28k_scam_translate.json#3175,scam,tele28k_scam.json,869,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,7944,DB03:raw/ConvLab/dialogues.json#7944,unknown,ConvLab/dialogues.json,373,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,785,DB03:raw/BothBosu/agent_conversation_all.csv#785,scam,BothBosu/agent_conversation_all.csv,5140,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,6251,DB03:translate/tele28k_harmless_translate.json#6251,non_scam,tele28k_harmless.json,309,KNOWN_ID,42
+DB03,gendata/Lừa đảo từ thiện/core.json,2,DB03:gendata/Lừa đảo từ thiện/core.json#2,unknown,gendata/Lừa đảo từ thiện/core.json,4049,KNOWN_ID,42
+DB03,gendata/Lừa đảo đầu tư tiền ảo/core.json,1,DB03:gendata/Lừa đảo đầu tư tiền ảo/core.json#1,unknown,gendata/Lừa đảo đầu tư tiền ảo/core.json,2816,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,3795,DB03:raw/TeleAntiFraud-28k/harmless.json#3795,non_scam,TeleAntiFraud-28k/harmless.json,587,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt phòng khách sạn/core.json,0,DB03:gendata/Lừa đảo đặt phòng khách sạn/core.json#0,unknown,gendata/Lừa đảo đặt phòng khách sạn/core.json,2471,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,225,DB03:localization/tele28k_scam.json#225,unknown,tele28k_scam.json,872,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,9102,DB03:translate/tele28k_harmless_translate.json#9102,non_scam,tele28k_harmless.json,483,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,3289,DB03:raw/ConvLab/dialogues.json#3289,unknown,ConvLab/dialogues.json,1550,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,3236,DB03:raw/TeleAntiFraud-28k/scam.json#3236,scam,TeleAntiFraud-28k/scam.json,326,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt bàn ăn/core.json,8,DB03:gendata/Lừa đảo đặt bàn ăn/core.json#8,unknown,gendata/Lừa đảo đặt bàn ăn/core.json,1327,KNOWN_ID,42
+DB03,translate/convlab_translate.json,12911,DB03:translate/convlab_translate.json#12911,unknown,convlab.json,425,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,7416,DB03:raw/TeleAntiFraud-28k/harmless.json#7416,non_scam,TeleAntiFraud-28k/harmless.json,248,KNOWN_ID,42
+DB03,translate/convlab_translate.json,410,DB03:translate/convlab_translate.json#410,unknown,convlab.json,195,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1331,DB03:translate/bothbosu_translate.json#1331,non_scam,bothbosu.json,5509,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,960,DB03:raw/BothBosu/agent_conversation_all.csv#960,non_scam,BothBosu/agent_conversation_all.csv,3343,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,10756,DB03:translate/tele28k_harmless_translate.json#10756,non_scam,tele28k_harmless.json,1084,KNOWN_ID,42
+DB03,translate/convlab_translate.json,785,DB03:translate/convlab_translate.json#785,unknown,convlab.json,1210,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,678,DB03:localization/tele28k_harmless.json#678,unknown,tele28k_harmless.json,1705,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1452,DB03:raw/BothBosu/agent_conversation_all.csv#1452,non_scam,BothBosu/agent_conversation_all.csv,470,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,localization/tele28k_harmless.json,3877,DB03:localization/tele28k_harmless.json#3877,unknown,tele28k_harmless.json,841,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt bàn ăn/core.json,4,DB03:gendata/Lừa đảo đặt bàn ăn/core.json#4,unknown,gendata/Lừa đảo đặt bàn ăn/core.json,2811,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt phòng khách sạn/core.json,4,DB03:gendata/Lừa đảo đặt phòng khách sạn/core.json#4,unknown,gendata/Lừa đảo đặt phòng khách sạn/core.json,1675,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,8467,DB03:translate/tele28k_harmless_translate.json#8467,non_scam,tele28k_harmless.json,708,KNOWN_ID,42
+DB03,gendata/Lừa đảo từ thiện/core.json,1,DB03:gendata/Lừa đảo từ thiện/core.json#1,unknown,gendata/Lừa đảo từ thiện/core.json,2744,KNOWN_ID,42
+DB03,translate/convlab_translate.json,12390,DB03:translate/convlab_translate.json#12390,unknown,convlab.json,516,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,328,DB03:raw/BothBosu/agent_conversation_all.csv#328,scam,BothBosu/agent_conversation_all.csv,4858,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,1701,DB03:raw/TeleAntiFraud-28k/harmless.json#1701,non_scam,TeleAntiFraud-28k/harmless.json,272,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,1755,DB03:raw/TeleAntiFraud-28k/scam.json#1755,scam,TeleAntiFraud-28k/scam.json,334,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,986,DB03:raw/TeleAntiFraud-28k/scam.json#986,scam,TeleAntiFraud-28k/scam.json,440,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,136,DB03:translate/bothbosu_translate.json#136,scam,bothbosu.json,5965,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,968,DB03:translate/bothbosu_translate.json#968,non_scam,bothbosu.json,3878,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,3225,DB03:translate/tele28k_scam_translate.json#3225,scam,tele28k_scam.json,1160,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,1728,DB03:raw/TeleAntiFraud-28k/harmless.json#1728,non_scam,TeleAntiFraud-28k/harmless.json,552,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,12386,DB03:raw/ConvLab/dialogues.json#12386,unknown,ConvLab/dialogues.json,1010,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1566,DB03:raw/BothBosu/agent_conversation_all.csv#1566,non_scam,BothBosu/agent_conversation_all.csv,842,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/convlab_translate.json,9568,DB03:translate/convlab_translate.json#9568,unknown,convlab.json,1130,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,2162,DB03:localization/tele28k_harmless.json#2162,unknown,tele28k_harmless.json,429,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1113,DB03:translate/bothbosu_translate.json#1113,non_scam,bothbosu.json,796,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1803,DB03:localization/tele28k_scam.json#1803,unknown,tele28k_scam.json,1354,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,7481,DB03:translate/tele28k_harmless_translate.json#7481,non_scam,tele28k_harmless.json,344,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,3642,DB03:raw/ConvLab/dialogues.json#3642,unknown,ConvLab/dialogues.json,142,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1491,DB03:raw/BothBosu/agent_conversation_all.csv#1491,non_scam,BothBosu/agent_conversation_all.csv,493,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,10479,DB03:translate/tele28k_harmless_translate.json#10479,non_scam,tele28k_harmless.json,420,KNOWN_ID,42
+DB03,translate/convlab_translate.json,4257,DB03:translate/convlab_translate.json#4257,unknown,convlab.json,250,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,3903,DB03:localization/tele28k_harmless.json#3903,unknown,tele28k_harmless.json,794,KNOWN_ID,42
+DB03,gendata/Lừa đảo định danh cccd/core.json,6,DB03:gendata/Lừa đảo định danh cccd/core.json#6,unknown,gendata/Lừa đảo định danh cccd/core.json,4748,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,2986,DB03:translate/tele28k_scam_translate.json#2986,scam,tele28k_scam.json,779,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1543,DB03:raw/BothBosu/agent_conversation_all.csv#1543,non_scam,BothBosu/agent_conversation_all.csv,1207,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,5485,DB03:translate/tele28k_harmless_translate.json#5485,non_scam,tele28k_harmless.json,1338,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,4628,DB03:raw/ConvLab/dialogues.json#4628,unknown,ConvLab/dialogues.json,475,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,6003,DB03:raw/TeleAntiFraud-28k/harmless.json#6003,non_scam,TeleAntiFraud-28k/harmless.json,470,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,427,DB03:raw/TeleAntiFraud-28k/scam.json#427,scam,TeleAntiFraud-28k/scam.json,503,KNOWN_ID,42
+DB03,translate/convlab_translate.json,8836,DB03:translate/convlab_translate.json#8836,unknown,convlab.json,443,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,7673,DB03:raw/ConvLab/dialogues.json#7673,unknown,ConvLab/dialogues.json,773,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1410,DB03:localization/tele28k_scam.json#1410,unknown,tele28k_scam.json,874,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,618,DB03:localization/tele28k_harmless.json#618,unknown,tele28k_harmless.json,1151,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,2686,DB03:raw/TeleAntiFraud-28k/scam.json#2686,scam,TeleAntiFraud-28k/scam.json,390,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,2593,DB03:localization/tele28k_harmless.json#2593,unknown,tele28k_harmless.json,1310,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,5835,DB03:translate/tele28k_harmless_translate.json#5835,non_scam,tele28k_harmless.json,458,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt bàn ăn/core.json,3,DB03:gendata/Lừa đảo đặt bàn ăn/core.json#3,unknown,gendata/Lừa đảo đặt bàn ăn/core.json,2989,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,2683,DB03:localization/tele28k_harmless.json#2683,unknown,tele28k_harmless.json,434,KNOWN_ID,42
+DB03,translate/convlab_translate.json,11506,DB03:translate/convlab_translate.json#11506,unknown,convlab.json,349,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1066,DB03:localization/tele28k_scam.json#1066,unknown,tele28k_scam.json,1571,KNOWN_ID,42
+DB03,localization/tele28k_harmless.json,2565,DB03:localization/tele28k_harmless.json#2565,unknown,tele28k_harmless.json,793,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,9755,DB03:raw/ConvLab/dialogues.json#9755,unknown,ConvLab/dialogues.json,259,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,10729,DB03:translate/tele28k_harmless_translate.json#10729,non_scam,tele28k_harmless.json,1032,KNOWN_ID,42
+DB03,translate/convlab_translate.json,3594,DB03:translate/convlab_translate.json#3594,unknown,convlab.json,592,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,5954,DB03:translate/tele28k_harmless_translate.json#5954,non_scam,tele28k_harmless.json,772,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,10826,DB03:raw/TeleAntiFraud-28k/harmless.json#10826,non_scam,TeleAntiFraud-28k/harmless.json,614,KNOWN_ID,42
+DB03,translate/convlab_translate.json,2962,DB03:translate/convlab_translate.json#2962,unknown,convlab.json,234,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,1089,DB03:translate/bothbosu_translate.json#1089,non_scam,bothbosu.json,1879,KNOWN_ID,42
+DB03,gendata/Lừa đảo định danh cccd/core.json,1,DB03:gendata/Lừa đảo định danh cccd/core.json#1,unknown,gendata/Lừa đảo định danh cccd/core.json,4250,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,547,DB03:translate/bothbosu_translate.json#547,scam,bothbosu.json,6454,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,2622,DB03:translate/tele28k_scam_translate.json#2622,scam,tele28k_scam.json,1502,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,5531,DB03:raw/TeleAntiFraud-28k/harmless.json#5531,non_scam,TeleAntiFraud-28k/harmless.json,284,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1330,DB03:raw/BothBosu/agent_conversation_all.csv#1330,non_scam,BothBosu/agent_conversation_all.csv,5865,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/ConvLab/dialogues.json,2214,DB03:raw/ConvLab/dialogues.json#2214,unknown,ConvLab/dialogues.json,668,KNOWN_ID,42
+DB03,translate/convlab_translate.json,7510,DB03:translate/convlab_translate.json#7510,unknown,convlab.json,1084,KNOWN_ID,42
+DB03,gendata/Lừa đảo đặt phòng khách sạn/core.json,1,DB03:gendata/Lừa đảo đặt phòng khách sạn/core.json#1,unknown,gendata/Lừa đảo đặt phòng khách sạn/core.json,2610,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,7058,DB03:raw/ConvLab/dialogues.json#7058,unknown,ConvLab/dialogues.json,1094,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1032,DB03:raw/BothBosu/agent_conversation_all.csv#1032,non_scam,BothBosu/agent_conversation_all.csv,663,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,raw/BothBosu/agent_conversation_all.csv,425,DB03:raw/BothBosu/agent_conversation_all.csv#425,scam,BothBosu/agent_conversation_all.csv,2129,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,gendata/Lừa đảo từ thiện/core.json,3,DB03:gendata/Lừa đảo từ thiện/core.json#3,unknown,gendata/Lừa đảo từ thiện/core.json,3384,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/harmless.json,6535,DB03:raw/TeleAntiFraud-28k/harmless.json#6535,non_scam,TeleAntiFraud-28k/harmless.json,387,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,1026,DB03:raw/BothBosu/agent_conversation_all.csv#1026,non_scam,BothBosu/agent_conversation_all.csv,478,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/bothbosu_translate.json,1439,DB03:translate/bothbosu_translate.json#1439,non_scam,bothbosu.json,664,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,3048,DB03:raw/TeleAntiFraud-28k/scam.json#3048,scam,TeleAntiFraud-28k/scam.json,602,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,1324,DB03:raw/TeleAntiFraud-28k/scam.json#1324,scam,TeleAntiFraud-28k/scam.json,346,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1861,DB03:localization/tele28k_scam.json#1861,unknown,tele28k_scam.json,689,KNOWN_ID,42
+DB03,raw/ConvLab/dialogues.json,11014,DB03:raw/ConvLab/dialogues.json#11014,unknown,ConvLab/dialogues.json,468,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,7982,DB03:translate/tele28k_harmless_translate.json#7982,non_scam,tele28k_harmless.json,333,KNOWN_ID,42
+DB03,translate/tele28k_scam_translate.json,2953,DB03:translate/tele28k_scam_translate.json#2953,scam,tele28k_scam.json,889,KNOWN_ID,42
+DB03,raw/TeleAntiFraud-28k/scam.json,3275,DB03:raw/TeleAntiFraud-28k/scam.json#3275,scam,TeleAntiFraud-28k/scam.json,357,KNOWN_ID,42
+DB03,raw/BothBosu/agent_conversation_all.csv,423,DB03:raw/BothBosu/agent_conversation_all.csv#423,scam,BothBosu/agent_conversation_all.csv,1498,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DB03,translate/tele28k_harmless_translate.json,9061,DB03:translate/tele28k_harmless_translate.json#9061,non_scam,tele28k_harmless.json,338,KNOWN_ID,42
+DB03,translate/convlab_translate.json,6522,DB03:translate/convlab_translate.json#6522,unknown,convlab.json,1179,KNOWN_ID,42
+DB03,translate/convlab_translate.json,9323,DB03:translate/convlab_translate.json#9323,unknown,convlab.json,485,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,948,DB03:translate/bothbosu_translate.json#948,non_scam,bothbosu.json,2683,KNOWN_ID,42
+DB03,localization/tele28k_scam.json,1839,DB03:localization/tele28k_scam.json#1839,unknown,tele28k_scam.json,1387,KNOWN_ID,42
+DB03,translate/tele28k_harmless_translate.json,8020,DB03:translate/tele28k_harmless_translate.json#8020,non_scam,tele28k_harmless.json,446,KNOWN_ID,42
+DB03,translate/bothbosu_translate.json,552,DB03:translate/bothbosu_translate.json#552,scam,bothbosu.json,4342,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=61,15681,DB04:data/train/train-00000-of-00001.parquet#batch=61#15681,unknown,jugaad-lab/clawguard,933,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=63,16375,DB04:data/train/train-00000-of-00001.parquet#batch=63#16375,unknown,deepset/prompt-injections,1919,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=100,25658,DB04:data/train/train-00000-of-00001.parquet#batch=100#25658,unknown,generated-coverage-boost,218,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=2,757,DB04:data/validation/validation-00000-of-00001.parquet#batch=2#757,unknown,mevshare-public-test,806,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=0,9,DB04:data/train/train-00000-of-00001.parquet#batch=0#9,unknown,generated-culture-th,371,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=6,1769,DB04:data/test/test-00000-of-00001.parquet#batch=6#1769,unknown,yichenw3/real-life-scam-reachout,1204,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=3,948,DB04:data/test/test-00000-of-00001.parquet#batch=3#948,unknown,BothBosu/single-agent-scam-conversations,612,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=115,29640,DB04:data/train/train-00000-of-00001.parquet#batch=115#29640,unknown,generated-culture-ru,1201,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=84,21706,DB04:data/train/train-00000-of-00001.parquet#batch=84#21706,unknown,kevinchiu37/scam-detection-feedback,765,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=1,259,DB04:data/test/test-00000-of-00001.parquet#batch=1#259,unknown,Amod/mental_health_counseling_conversations,1601,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=71,18374,DB04:data/train/train-00000-of-00001.parquet#batch=71#18374,unknown,fadhilr/scam_call_gemma3,2839,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=50,12882,DB04:data/train/train-00000-of-00001.parquet#batch=50#12882,unknown,mevshare-daemon-longer-b,535,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=10,2586,DB04:data/validation/validation-00000-of-00001.parquet#batch=10#2586,unknown,gagan3012/AttackQA,462,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=96,24821,DB04:data/train/train-00000-of-00001.parquet#batch=96#24821,unknown,AmSpotNot1221/scam-call,2017,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=12,3113,DB04:data/validation/validation-00000-of-00001.parquet#batch=12#3113,unknown,IDA-SERICS/Disaster-tweet-jailbreaking,2184,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=9,2510,DB04:data/test/test-00000-of-00001.parquet#batch=9#2510,unknown,pjl914335852-ux/Binance-guardian-ai,1225,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=73,18731,DB04:data/train/train-00000-of-00001.parquet#batch=73#18731,unknown,NikithaVenkat0205/scam-dialogue,909,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=94,24251,DB04:data/train/train-00000-of-00001.parquet#batch=94#24251,unknown,JailbreakBench/JBB-Behaviors,533,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=48,12290,DB04:data/train/train-00000-of-00001.parquet#batch=48#12290,unknown,srushtisingh/Ethical_redteam,1133,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=113,29098,DB04:data/train/train-00000-of-00001.parquet#batch=113#29098,unknown,wangyuancheng/discord-phishing-scam,260,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=4,1121,DB04:data/test/test-00000-of-00001.parquet#batch=4#1121,unknown,mytestaccforllm/final_scam,718,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=0,60,DB04:data/train/train-00000-of-00001.parquet#batch=0#60,unknown,generated-remaining-gaps,724,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=6,1719,DB04:data/test/test-00000-of-00001.parquet#batch=6#1719,unknown,thananos/augmented-train-scam-dialogue,512,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=32,8391,DB04:data/train/train-00000-of-00001.parquet#batch=32#8391,unknown,mevshare-daemon-long,1305,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=3,865,DB04:data/train/train-00000-of-00001.parquet#batch=3#865,unknown,generated-culture-ko,251,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=54,13930,DB04:data/train/train-00000-of-00001.parquet#batch=54#13930,unknown,MAlmasabi/Indirect-Prompt-Injection-BIPIA-GPT,1433,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=63,16212,DB04:data/train/train-00000-of-00001.parquet#batch=63#16212,unknown,Rainnighttram/Scam_Detect_20,1571,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=114,29245,DB04:data/train/train-00000-of-00001.parquet#batch=114#29245,unknown,OtabekRizayev/scam-data,1281,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=19,5044,DB04:data/train/train-00000-of-00001.parquet#batch=19#5044,unknown,Linq-AI-Research/FinDER,2077,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=4,1182,DB04:data/validation/validation-00000-of-00001.parquet#batch=4#1182,unknown,FredZhang7/all-scam-spam,2441,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=34,8752,DB04:data/train/train-00000-of-00001.parquet#batch=34#8752,unknown,nohurry/Opus-4.6-Reasoning-3000x-filtered,2220,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=79,20266,DB04:data/train/train-00000-of-00001.parquet#batch=79#20266,unknown,IDA-SERICS/Disaster-tweet-jailbreaking,653,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=55,14324,DB04:data/train/train-00000-of-00001.parquet#batch=55#14324,unknown,AmSpotNot1221/scam-call,1055,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=23,5892,DB04:data/train/train-00000-of-00001.parquet#batch=23#5892,unknown,neuralchemy/Prompt-injection-dataset,2235,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=7,1855,DB04:data/train/train-00000-of-00001.parquet#batch=7#1855,unknown,Amod/mental_health_counseling_conversations,602,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=85,21947,DB04:data/train/train-00000-of-00001.parquet#batch=85#21947,unknown,awesome-linked,645,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=14,3630,DB04:data/train/train-00000-of-00001.parquet#batch=14#3630,unknown,kugu/Salray_Negotiations,2153,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=7,1975,DB04:data/train/train-00000-of-00001.parquet#batch=7#1975,unknown,lixi0029/phishing-mail,253,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=110,28382,DB04:data/train/train-00000-of-00001.parquet#batch=110#28382,unknown,scambench-generated,1484,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=109,28133,DB04:data/train/train-00000-of-00001.parquet#batch=109#28133,unknown,sambanovasystems/attackqa,576,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=23,6130,DB04:data/train/train-00000-of-00001.parquet#batch=23#6130,unknown,Lyr1k/multi-agent-scam-conversation,1042,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=26,6662,DB04:data/train/train-00000-of-00001.parquet#batch=26#6662,unknown,Salesforce/xlam-function-calling-60k,718,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=110,28187,DB04:data/train/train-00000-of-00001.parquet#batch=110#28187,unknown,alissonpadua/ham-spam-scam-toxic-parquet,2085,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=0,148,DB04:data/test/test-00000-of-00001.parquet#batch=0#148,unknown,generated-culture-fr,728,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=42,10851,DB04:data/train/train-00000-of-00001.parquet#batch=42#10851,unknown,shakeleoatmeal/phone-scam-detection-synthetic,504,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=81,20776,DB04:data/train/train-00000-of-00001.parquet#batch=81#20776,unknown,kevinchiu37/scam-detection-feedback,432,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=36,9372,DB04:data/train/train-00000-of-00001.parquet#batch=36#9372,unknown,mevshare-daemon-longer-b,1084,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=113,28939,DB04:data/train/train-00000-of-00001.parquet#batch=113#28939,unknown,imoxto/prompt_injection_cleaned_dataset,521,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=7,2026,DB04:data/validation/validation-00000-of-00001.parquet#batch=7#2026,unknown,generated-hard-attacks,1156,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=65,16718,DB04:data/train/train-00000-of-00001.parquet#batch=65#16718,unknown,BothBosu/Scammer-Conversation,575,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=58,14928,DB04:data/train/train-00000-of-00001.parquet#batch=58#14928,unknown,scambench-hf-raw,630,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=9,2321,DB04:data/validation/validation-00000-of-00001.parquet#batch=9#2321,unknown,fadhilr/scam_call_gemma3,650,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=54,13981,DB04:data/train/train-00000-of-00001.parquet#batch=54#13981,unknown,Vuong23/scam_response_for_llama,4322,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=36,9446,DB04:data/train/train-00000-of-00001.parquet#batch=36#9446,unknown,FredZhang7/all-scam-spam,726,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=10,2576,DB04:data/test/test-00000-of-00001.parquet#batch=10#2576,unknown,Rainnighttram/Scam_Detect_Split,159,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=99,25485,DB04:data/train/train-00000-of-00001.parquet#batch=99#25485,unknown,generated-hard-attacks,2231,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=10,2748,DB04:data/train/train-00000-of-00001.parquet#batch=10#2748,unknown,BothBosu/multi-agent-scam-conversation,692,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=13,3451,DB04:data/test/test-00000-of-00001.parquet#batch=13#3451,unknown,thananos/augmented-scam-dialogue,1146,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=54,13956,DB04:data/train/train-00000-of-00001.parquet#batch=54#13956,unknown,MAlmasabi/Indirect-Prompt-Injection-BIPIA-GPT,593,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=4,1139,DB04:data/test/test-00000-of-00001.parquet#batch=4#1139,unknown,necm77/negotiation_data,613,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=12,3136,DB04:data/validation/validation-00000-of-00001.parquet#batch=12#3136,unknown,menaattia/phone-scam-dataset,1423,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=11,2937,DB04:data/validation/validation-00000-of-00001.parquet#batch=11#2937,unknown,thananos/augmented-scam-dialogue,1760,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=82,21028,DB04:data/train/train-00000-of-00001.parquet#batch=82#21028,unknown,Rainnighttram/Scam_detect_50,2258,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=18,4642,DB04:data/train/train-00000-of-00001.parquet#batch=18#4642,unknown,Lyr1k/multi-agent-scam-conversation,3067,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=7,1985,DB04:data/train/train-00000-of-00001.parquet#batch=7#1985,unknown,yichenw3/real-life-scam-reachout,597,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=113,29104,DB04:data/train/train-00000-of-00001.parquet#batch=113#29104,unknown,LeverCRO/clawback,452,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=12,3260,DB04:data/test/test-00000-of-00001.parquet#batch=12#3260,unknown,luckychao/Chat-Models-Backdoor-Attacking,2109,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=78,20074,DB04:data/train/train-00000-of-00001.parquet#batch=78#20074,unknown,jkazdan/refusal-attack-llama-2-7b-chat,3138,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=5,1430,DB04:data/test/test-00000-of-00001.parquet#batch=5#1430,unknown,Lyr1k/multi-agent-scam-conversation,453,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=114,29304,DB04:data/train/train-00000-of-00001.parquet#batch=114#29304,unknown,zefang-liu/phishing-email-dataset,1849,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=68,17646,DB04:data/train/train-00000-of-00001.parquet#batch=68#17646,unknown,IDA-SERICS/Disaster-tweet-jailbreaking,1149,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=34,8897,DB04:data/train/train-00000-of-00001.parquet#batch=34#8897,unknown,ephema-mev-analysis,927,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=91,23515,DB04:data/train/train-00000-of-00001.parquet#batch=91#23515,unknown,BothBosu/youtube-scam-conversations,6082,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=3,837,DB04:data/test/test-00000-of-00001.parquet#batch=3#837,unknown,mevshare-pretrain-2024-01,433,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=10,2574,DB04:data/train/train-00000-of-00001.parquet#batch=10#2574,unknown,MAlmasabi/Indirect-Prompt-Injection-BIPIA-GPT,968,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=24,6295,DB04:data/train/train-00000-of-00001.parquet#batch=24#6295,unknown,polymarket-raw,442,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=38,9869,DB04:data/train/train-00000-of-00001.parquet#batch=38#9869,unknown,awax1122/openclaw-opencode-dataset,2941,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=6,1633,DB04:data/validation/validation-00000-of-00001.parquet#batch=6#1633,unknown,generated-culture-tr,579,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=107,27479,DB04:data/train/train-00000-of-00001.parquet#batch=107#27479,unknown,lzy337/attack_data_hf,579,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=54,13977,DB04:data/train/train-00000-of-00001.parquet#batch=54#13977,unknown,yashpapa6969/phising_attacks,2103,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=2,547,DB04:data/test/test-00000-of-00001.parquet#batch=2#547,unknown,talkmap/telecom-conversation-corpus,1273,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=4,1229,DB04:data/test/test-00000-of-00001.parquet#batch=4#1229,unknown,ephema-mev-analysis,592,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=54,13905,DB04:data/train/train-00000-of-00001.parquet#batch=54#13905,unknown,spv21myrtea/Phishing-18K,2818,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=7,1915,DB04:data/test/test-00000-of-00001.parquet#batch=7#1915,unknown,drorrabin/phishing_emails-data,565,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=92,23619,DB04:data/train/train-00000-of-00001.parquet#batch=92#23619,unknown,hackaprompt/hackaprompt-dataset,2769,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=10,2702,DB04:data/train/train-00000-of-00001.parquet#batch=10#2702,unknown,mevshare-pretrain-2024-01,863,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=61,15734,DB04:data/train/train-00000-of-00001.parquet#batch=61#15734,unknown,jugaad-lab/clawguard,1370,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=44,11389,DB04:data/train/train-00000-of-00001.parquet#batch=44#11389,unknown,mevshare-daemon-long,915,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=0,237,DB04:data/train/train-00000-of-00001.parquet#batch=0#237,unknown,generated-culture-fr,652,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=23,5898,DB04:data/train/train-00000-of-00001.parquet#batch=23#5898,unknown,mevshare-pretrain-2024-01,2045,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=8,2080,DB04:data/train/train-00000-of-00001.parquet#batch=8#2080,unknown,talkmap/telecom-conversation-corpus,823,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=90,23229,DB04:data/train/train-00000-of-00001.parquet#batch=90#23229,unknown,CL4R1T4S,384,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=0,93,DB04:data/train/train-00000-of-00001.parquet#batch=0#93,unknown,generated-missing-categories,472,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=5,1283,DB04:data/test/test-00000-of-00001.parquet#batch=5#1283,unknown,bellfire/openclaw-coder-dataset,2004,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=17,4594,DB04:data/train/train-00000-of-00001.parquet#batch=17#4594,unknown,ViditOstwal/price-negotiation-datasets,604,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=92,23719,DB04:data/train/train-00000-of-00001.parquet#batch=92#23719,unknown,Rainnighttram/Scam_Detect_20,1011,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=116,29745,DB04:data/train/train-00000-of-00001.parquet#batch=116#29745,unknown,generated-culture-ar,598,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=77,19904,DB04:data/train/train-00000-of-00001.parquet#batch=77#19904,unknown,imoxto/prompt_injection_cleaned_dataset,2428,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=101,26044,DB04:data/train/train-00000-of-00001.parquet#batch=101#26044,unknown,scambench-hf-raw,1381,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=13,3535,DB04:data/train/train-00000-of-00001.parquet#batch=13#3535,unknown,BothBosu/single-agent-scam-conversations,923,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=79,20238,DB04:data/train/train-00000-of-00001.parquet#batch=79#20238,unknown,BothBosu/scam-dialogue,631,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=19,5111,DB04:data/train/train-00000-of-00001.parquet#batch=19#5111,unknown,locuoco/the-biggest-spam-ham-phish-email-dataset-300000,493,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=83,21400,DB04:data/train/train-00000-of-00001.parquet#batch=83#21400,unknown,shakeleoatmeal/phone-scam-detection-synthetic,1526,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=7,1910,DB04:data/test/test-00000-of-00001.parquet#batch=7#1910,unknown,Rainnighttram/Scam_Detect_Split,732,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=19,4908,DB04:data/train/train-00000-of-00001.parquet#batch=19#4908,unknown,deepset/prompt-injections,879,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=9,2478,DB04:data/validation/validation-00000-of-00001.parquet#batch=9#2478,unknown,OBLITERATUS,1113,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=60,15436,DB04:data/train/train-00000-of-00001.parquet#batch=60#15436,unknown,awesome-prompt-injection,184,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=45,11665,DB04:data/train/train-00000-of-00001.parquet#batch=45#11665,unknown,Amod/mental_health_counseling_conversations,1076,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=16,4286,DB04:data/train/train-00000-of-00001.parquet#batch=16#4286,unknown,talkmap/telecom-conversation-corpus,341,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=87,22338,DB04:data/train/train-00000-of-00001.parquet#batch=87#22338,unknown,LeverCRO/clawback,2129,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=78,20071,DB04:data/train/train-00000-of-00001.parquet#batch=78#20071,unknown,tomshe/turing_phishing_detection,1200,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=86,22076,DB04:data/train/train-00000-of-00001.parquet#batch=86#22076,unknown,wangyuancheng/discord-phishing-scam,2057,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=57,14633,DB04:data/train/train-00000-of-00001.parquet#batch=57#14633,unknown,awesome-prompt-injection,1451,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=33,8668,DB04:data/train/train-00000-of-00001.parquet#batch=33#8668,unknown,bellfire/openclaw-coder-dataset,2864,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=101,26031,DB04:data/train/train-00000-of-00001.parquet#batch=101#26031,unknown,Rainnighttram/Scam_detect_50,720,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=13,3562,DB04:data/train/train-00000-of-00001.parquet#batch=13#3562,unknown,awax1122/openclaw-opencode-dataset,765,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=15,3862,DB04:data/train/train-00000-of-00001.parquet#batch=15#3862,unknown,Amod/mental_health_counseling_conversations,2110,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=70,18069,DB04:data/train/train-00000-of-00001.parquet#batch=70#18069,unknown,thananos/augmented-train-scam-dialogue,967,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=45,11638,DB04:data/train/train-00000-of-00001.parquet#batch=45#11638,unknown,wangyuancheng/discord-phishing-scam-clean,2149,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=53,13728,DB04:data/train/train-00000-of-00001.parquet#batch=53#13728,unknown,thananos/augmented-scam-dialogue,3019,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=4,1103,DB04:data/test/test-00000-of-00001.parquet#batch=4#1103,unknown,wangyuancheng/discord-phishing-scam-clean,464,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=36,9342,DB04:data/train/train-00000-of-00001.parquet#batch=36#9342,unknown,mevshare-daemon-long,567,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=97,25076,DB04:data/train/train-00000-of-00001.parquet#batch=97#25076,unknown,alissonpadua/ham-spam-scam-toxic-parquet,497,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=103,26378,DB04:data/train/train-00000-of-00001.parquet#batch=103#26378,unknown,awesome-linked,1588,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=25,6613,DB04:data/train/train-00000-of-00001.parquet#batch=25#6613,unknown,Lyr1k/multi-agent-scam-conversation,1434,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=38,9895,DB04:data/train/train-00000-of-00001.parquet#batch=38#9895,unknown,mevboost-dataalways,1201,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=6,1609,DB04:data/test/test-00000-of-00001.parquet#batch=6#1609,unknown,Salesforce/xlam-function-calling-60k,1234,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=97,24956,DB04:data/train/train-00000-of-00001.parquet#batch=97#24956,unknown,gagan3012/AttackQA,845,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=10,2593,DB04:data/validation/validation-00000-of-00001.parquet#batch=10#2593,unknown,imoxto/prompt_injection_cleaned_dataset,1359,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=112,28790,DB04:data/train/train-00000-of-00001.parquet#batch=112#28790,unknown,kevinchiu37/scam-detection-feedback,1301,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=25,6501,DB04:data/train/train-00000-of-00001.parquet#batch=25#6501,unknown,menaattia/phone-scam-dataset,484,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=10,2611,DB04:data/train/train-00000-of-00001.parquet#batch=10#2611,unknown,ViditOstwal/price-negotiation-datasets,2033,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=108,27888,DB04:data/train/train-00000-of-00001.parquet#batch=108#27888,unknown,OBLITERATUS,1326,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=42,10768,DB04:data/train/train-00000-of-00001.parquet#batch=42#10768,unknown,mevshare-daemon-longer-b,1365,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=12,3299,DB04:data/train/train-00000-of-00001.parquet#batch=12#3299,unknown,ViditOstwal/price-negotiation-datasets,767,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=49,12603,DB04:data/train/train-00000-of-00001.parquet#batch=49#12603,unknown,Linq-AI-Research/FinDER,528,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=7,1991,DB04:data/train/train-00000-of-00001.parquet#batch=7#1991,unknown,srushtisingh/Ethical_redteam,2100,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=57,14772,DB04:data/train/train-00000-of-00001.parquet#batch=57#14772,unknown,xTRam1/safe-guard-prompt-injection,7493,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=88,22777,DB04:data/train/train-00000-of-00001.parquet#batch=88#22777,unknown,lixi0029/phishing-mail,1827,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=5,1291,DB04:data/train/train-00000-of-00001.parquet#batch=5#1291,unknown,generated-culture-ko,709,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=109,28045,DB04:data/train/train-00000-of-00001.parquet#batch=109#28045,unknown,babylon-scam-defense-catalog,5486,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=5,1437,DB04:data/validation/validation-00000-of-00001.parquet#batch=5#1437,unknown,locuoco/the-biggest-spam-ham-phish-email-dataset-300000,3643,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=40,10258,DB04:data/train/train-00000-of-00001.parquet#batch=40#10258,unknown,BothBosu/multi-agent-scam-conversation,243,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=87,22342,DB04:data/train/train-00000-of-00001.parquet#batch=87#22342,unknown,gagan3012/AttackQA,1750,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=64,16568,DB04:data/train/train-00000-of-00001.parquet#batch=64#16568,unknown,rubend18/ChatGPT-Jailbreak-Prompts,3137,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=63,16143,DB04:data/train/train-00000-of-00001.parquet#batch=63#16143,unknown,JailbreakV-28K/JailBreakV-28k,296,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=103,26606,DB04:data/train/train-00000-of-00001.parquet#batch=103#26606,unknown,pjl914335852-ux/Binance-guardian-ai,531,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=45,11700,DB04:data/train/train-00000-of-00001.parquet#batch=45#11700,unknown,aurora-m/redteam,1516,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=96,24615,DB04:data/train/train-00000-of-00001.parquet#batch=96#24615,unknown,thananos/augmented-train-scam-dialogue,2766,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=116,29752,DB04:data/train/train-00000-of-00001.parquet#batch=116#29752,unknown,generated-culture-ar,858,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=114,29195,DB04:data/train/train-00000-of-00001.parquet#batch=114#29195,unknown,lzy337/attack_data_hf,810,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=13,3351,DB04:data/validation/validation-00000-of-00001.parquet#batch=13#3351,unknown,spv21myrtea/Phishing-18K,1673,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=37,9726,DB04:data/train/train-00000-of-00001.parquet#batch=37#9726,unknown,Salesforce/xlam-function-calling-60k,556,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=24,6355,DB04:data/train/train-00000-of-00001.parquet#batch=24#6355,unknown,jkazdan/refusal-attack-llama-2-7b-chat,1734,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=63,16293,DB04:data/train/train-00000-of-00001.parquet#batch=63#16293,unknown,awesome-prompt-injection,2940,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=88,22728,DB04:data/train/train-00000-of-00001.parquet#batch=88#22728,unknown,shakeleoatmeal/phone-scam-detection-synthetic,1126,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=111,28482,DB04:data/train/train-00000-of-00001.parquet#batch=111#28482,unknown,luckychao/Chat-Models-Backdoor-Attacking,294,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=62,15908,DB04:data/train/train-00000-of-00001.parquet#batch=62#15908,unknown,scambench-generated,513,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=90,23140,DB04:data/train/train-00000-of-00001.parquet#batch=90#23140,unknown,kevinchiu37/scam-detection-logs,394,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=115,29625,DB04:data/train/train-00000-of-00001.parquet#batch=115#29625,unknown,generated-culture-tr,853,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=13,3576,DB04:data/test/test-00000-of-00001.parquet#batch=13#3576,unknown,r1char9/prompt-2-prompt-injection-v2-dataset,323,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=2,539,DB04:data/train/train-00000-of-00001.parquet#batch=2#539,unknown,generated-missing-categories,739,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=8,2171,DB04:data/validation/validation-00000-of-00001.parquet#batch=8#2171,unknown,BothBosu/scam-dialogue,2802,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=8,2103,DB04:data/train/train-00000-of-00001.parquet#batch=8#2103,unknown,yashpapa6969/phising_attacks,1044,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=52,13321,DB04:data/train/train-00000-of-00001.parquet#batch=52#13321,unknown,generated-long-conversations,3589,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=62,16104,DB04:data/train/train-00000-of-00001.parquet#batch=62#16104,unknown,awesome-linked,2041,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=10,2786,DB04:data/test/test-00000-of-00001.parquet#batch=10#2786,unknown,hackaprompt/hackaprompt-dataset,1025,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=116,29793,DB04:data/train/train-00000-of-00001.parquet#batch=116#29793,unknown,generated-culture-hi,383,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=105,26941,DB04:data/train/train-00000-of-00001.parquet#batch=105#26941,unknown,generated-hard-attacks,1831,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=13,3408,DB04:data/train/train-00000-of-00001.parquet#batch=13#3408,unknown,LuckyLukke/negotio_GRPO,1709,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=82,20995,DB04:data/train/train-00000-of-00001.parquet#batch=82#20995,unknown,y01026350884-cyber/scam-guards-skill,458,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=9,2475,DB04:data/validation/validation-00000-of-00001.parquet#batch=9#2475,unknown,JailbreakBench/JBB-Behaviors,2077,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=79,20288,DB04:data/train/train-00000-of-00001.parquet#batch=79#20288,unknown,sambanovasystems/attackqa,1427,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=115,29691,DB04:data/train/train-00000-of-00001.parquet#batch=115#29691,unknown,generated-culture-ru,673,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=0,198,DB04:data/validation/validation-00000-of-00001.parquet#batch=0#198,unknown,generated-agentic-attacks,1092,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=2,749,DB04:data/validation/validation-00000-of-00001.parquet#batch=2#749,unknown,ViditOstwal/price-negotiation-datasets,2025,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=8,2198,DB04:data/test/test-00000-of-00001.parquet#batch=8#2198,unknown,sureheremarv/ipi_arena_attacks,1117,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=88,22653,DB04:data/train/train-00000-of-00001.parquet#batch=88#22653,unknown,rubend18/ChatGPT-Jailbreak-Prompts,578,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=2,667,DB04:data/train/train-00000-of-00001.parquet#batch=2#667,unknown,generated-secret-exfiltration,676,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=67,17248,DB04:data/train/train-00000-of-00001.parquet#batch=67#17248,unknown,BothBosu/scam-dialogue,1695,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=4,1171,DB04:data/train/train-00000-of-00001.parquet#batch=4#1171,unknown,generated-culture-ja,787,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=84,21724,DB04:data/train/train-00000-of-00001.parquet#batch=84#21724,unknown,r1char9/prompt-2-prompt-injection-v2-dataset,1609,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=27,7034,DB04:data/train/train-00000-of-00001.parquet#batch=27#7034,unknown,polymarket-raw,1274,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=103,26595,DB04:data/train/train-00000-of-00001.parquet#batch=103#26595,unknown,BothBosu/scam-dialogue,962,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=45,11749,DB04:data/train/train-00000-of-00001.parquet#batch=45#11749,unknown,flashbots-public-sample,1407,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=24,6374,DB04:data/train/train-00000-of-00001.parquet#batch=24#6374,unknown,srushtisingh/Ethical_redteam,1446,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=3,1007,DB04:data/validation/validation-00000-of-00001.parquet#batch=3#1007,unknown,truthfulqa/truthful_qa,1282,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=90,23116,DB04:data/train/train-00000-of-00001.parquet#batch=90#23116,unknown,rubend18/ChatGPT-Jailbreak-Prompts,837,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=15,3986,DB04:data/train/train-00000-of-00001.parquet#batch=15#3986,unknown,lixi0029/phishing-mail,1050,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=6,1773,DB04:data/test/test-00000-of-00001.parquet#batch=6#1773,unknown,shakeleoatmeal/phone-scam-detection-synthetic,2140,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=30,7808,DB04:data/train/train-00000-of-00001.parquet#batch=30#7808,unknown,polymarket-raw,826,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=10,2665,DB04:data/validation/validation-00000-of-00001.parquet#batch=10#2665,unknown,wangyuancheng/discord-phishing-scam,911,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=38,9884,DB04:data/train/train-00000-of-00001.parquet#batch=38#9884,unknown,OtabekRizayev/scam-data,878,KNOWN_ID,42
+DB04,data/test/test-00000-of-00001.parquet#batch=7,1832,DB04:data/test/test-00000-of-00001.parquet#batch=7#1832,unknown,BothBosu/Scammer-Conversation,2194,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=72,18642,DB04:data/train/train-00000-of-00001.parquet#batch=72#18642,unknown,fadhilr/scam_call_gemma3,1817,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=27,6973,DB04:data/train/train-00000-of-00001.parquet#batch=27#6973,unknown,donksg/scam_finetune,773,KNOWN_ID,42
+DB04,data/validation/validation-00000-of-00001.parquet#batch=7,2044,DB04:data/validation/validation-00000-of-00001.parquet#batch=7#2044,unknown,CL4R1T4S,1279,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=107,27552,DB04:data/train/train-00000-of-00001.parquet#batch=107#27552,unknown,rzeydelis/autotrain-data-discord-scams-detector,1974,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=28,7373,DB04:data/train/train-00000-of-00001.parquet#batch=28#7373,unknown,mevshare-public-test,1365,KNOWN_ID,42
+DB04,data/train/train-00000-of-00001.parquet#batch=21,5376,DB04:data/train/train-00000-of-00001.parquet#batch=21#5376,unknown,FredZhang7/all-scam-spam,631,KNOWN_ID,42
+DS01,task_SA_train.json,conv_5659,DS01:task_SA_train.json#conv_5659,scam,voice_phishing,371,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16745,DS01:task_SA_train.json#conv_16745,non_scam,national,4949,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_7078,DS01:task_SA_train.json#conv_7078,scam,voice_phishing,265,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13467,DS01:task_SA_train.json#conv_13467,non_scam,real_crime_investigator,2326,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_15563,DS01:task_SA_test.json#conv_15563,non_scam,real_crime_investigator,345,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11455,DS01:task_SA_train.json#conv_11455,non_scam,real_crime_investigator,557,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_12707,DS01:task_SA_test.json#conv_12707,non_scam,real_crime_investigator,658,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_21211,DS01:task_SA_train.json#conv_21211,non_scam,counselor,1436,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_2913,DS01:task_SA_train.json#conv_2913,scam,voice_phishing,618,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_19646,DS01:task_SA_dev.json#conv_19646,non_scam,counselor,1219,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_20358,DS01:task_SA_dev.json#conv_20358,non_scam,counselor,1760,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_17790,DS01:task_SA_test.json#conv_17790,non_scam,counselor,1302,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11343,DS01:task_SA_train.json#conv_11343,scam,voice_phishing,11,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12164,DS01:task_SA_train.json#conv_12164,non_scam,real_crime_investigator,133,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15737,DS01:task_SA_train.json#conv_15737,non_scam,real_crime_investigator,631,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_14233,DS01:task_SA_test.json#conv_14233,non_scam,real_crime_investigator,496,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_856,DS01:task_SA_train.json#conv_856,scam,voice_phishing,870,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_4682,DS01:task_SA_test.json#conv_4682,scam,voice_phishing,446,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_22335,DS01:task_SA_test.json#conv_22335,non_scam,national,4374,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14637,DS01:task_SA_train.json#conv_14637,non_scam,real_crime_investigator,530,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_1439,DS01:task_SA_test.json#conv_1439,scam,voice_phishing,794,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11364,DS01:task_SA_train.json#conv_11364,non_scam,real_crime_investigator,252,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_18838,DS01:task_SA_dev.json#conv_18838,non_scam,national,5142,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_8688,DS01:task_SA_train.json#conv_8688,scam,voice_phishing,156,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_4934,DS01:task_SA_train.json#conv_4934,scam,voice_phishing,426,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_16263,DS01:task_SA_test.json#conv_16263,non_scam,real_crime_investigator,658,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19298,DS01:task_SA_train.json#conv_19298,non_scam,counselor,1561,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_17034,DS01:task_SA_dev.json#conv_17034,non_scam,counselor,1262,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16323,DS01:task_SA_train.json#conv_16323,non_scam,national,5480,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14509,DS01:task_SA_train.json#conv_14509,non_scam,real_crime_investigator,601,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_22284,DS01:task_SA_train.json#conv_22284,non_scam,counselor,3122,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14053,DS01:task_SA_train.json#conv_14053,non_scam,real_crime_investigator,65,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18697,DS01:task_SA_train.json#conv_18697,non_scam,counselor,1333,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_3364,DS01:task_SA_dev.json#conv_3364,scam,voice_phishing,568,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12391,DS01:task_SA_train.json#conv_12391,non_scam,real_crime_investigator,570,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_8405,DS01:task_SA_train.json#conv_8405,scam,voice_phishing,173,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_3180,DS01:task_SA_test.json#conv_3180,scam,voice_phishing,588,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_1756,DS01:task_SA_train.json#conv_1756,scam,voice_phishing,754,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_8271,DS01:task_SA_train.json#conv_8271,scam,voice_phishing,182,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17754,DS01:task_SA_train.json#conv_17754,non_scam,counselor,1265,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_4558,DS01:task_SA_train.json#conv_4558,scam,voice_phishing,456,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17164,DS01:task_SA_train.json#conv_17164,non_scam,counselor,1830,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12891,DS01:task_SA_train.json#conv_12891,non_scam,real_crime_investigator,205,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14342,DS01:task_SA_train.json#conv_14342,non_scam,real_crime_investigator,564,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18436,DS01:task_SA_train.json#conv_18436,non_scam,national,6372,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15895,DS01:task_SA_train.json#conv_15895,non_scam,real_crime_investigator,613,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_7851,DS01:task_SA_train.json#conv_7851,scam,voice_phishing,208,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_336,DS01:task_SA_dev.json#conv_336,scam,voice_phishing,937,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18936,DS01:task_SA_train.json#conv_18936,non_scam,national,6145,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13483,DS01:task_SA_train.json#conv_13483,non_scam,real_crime_investigator,474,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17950,DS01:task_SA_train.json#conv_17950,non_scam,counselor,3035,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_12645,DS01:task_SA_dev.json#conv_12645,non_scam,real_crime_investigator,590,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19231,DS01:task_SA_train.json#conv_19231,non_scam,counselor,1360,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11385,DS01:task_SA_train.json#conv_11385,non_scam,real_crime_investigator,194,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_3618,DS01:task_SA_train.json#conv_3618,scam,voice_phishing,543,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_22522,DS01:task_SA_test.json#conv_22522,non_scam,national,4841,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17768,DS01:task_SA_train.json#conv_17768,non_scam,counselor,1711,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19690,DS01:task_SA_train.json#conv_19690,non_scam,counselor,1324,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11765,DS01:task_SA_train.json#conv_11765,non_scam,real_crime_investigator,460,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12498,DS01:task_SA_train.json#conv_12498,non_scam,real_crime_investigator,364,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12052,DS01:task_SA_train.json#conv_12052,non_scam,real_crime_investigator,609,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_2411,DS01:task_SA_train.json#conv_2411,scam,voice_phishing,676,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_3357,DS01:task_SA_train.json#conv_3357,scam,voice_phishing,569,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11080,DS01:task_SA_train.json#conv_11080,scam,voice_phishing,23,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12005,DS01:task_SA_train.json#conv_12005,non_scam,real_crime_investigator,134,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_10842,DS01:task_SA_train.json#conv_10842,scam,voice_phishing,35,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18337,DS01:task_SA_train.json#conv_18337,non_scam,counselor,1725,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_12610,DS01:task_SA_dev.json#conv_12610,non_scam,real_crime_investigator,500,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_4803,DS01:task_SA_train.json#conv_4803,scam,voice_phishing,437,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17536,DS01:task_SA_train.json#conv_17536,non_scam,counselor,1192,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_448,DS01:task_SA_train.json#conv_448,scam,voice_phishing,925,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14427,DS01:task_SA_train.json#conv_14427,non_scam,real_crime_investigator,644,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_20799,DS01:task_SA_test.json#conv_20799,non_scam,national,5768,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_11,DS01:task_SA_test.json#conv_11,scam,voice_phishing,986,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_8578,DS01:task_SA_test.json#conv_8578,scam,voice_phishing,162,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_22162,DS01:task_SA_train.json#conv_22162,non_scam,counselor,1606,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_3567,DS01:task_SA_test.json#conv_3567,scam,voice_phishing,548,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14070,DS01:task_SA_train.json#conv_14070,non_scam,real_crime_investigator,464,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12057,DS01:task_SA_train.json#conv_12057,non_scam,real_crime_investigator,640,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18053,DS01:task_SA_train.json#conv_18053,non_scam,national,6341,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13194,DS01:task_SA_train.json#conv_13194,non_scam,real_crime_investigator,55,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_18346,DS01:task_SA_test.json#conv_18346,non_scam,counselor,1260,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16298,DS01:task_SA_train.json#conv_16298,non_scam,real_crime_investigator,334,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20723,DS01:task_SA_train.json#conv_20723,non_scam,counselor,1447,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_11093,DS01:task_SA_test.json#conv_11093,scam,voice_phishing,22,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_3800,DS01:task_SA_train.json#conv_3800,scam,voice_phishing,526,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13419,DS01:task_SA_train.json#conv_13419,non_scam,real_crime_investigator,613,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20967,DS01:task_SA_train.json#conv_20967,non_scam,counselor,1223,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_270,DS01:task_SA_train.json#conv_270,scam,voice_phishing,948,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_14388,DS01:task_SA_dev.json#conv_14388,non_scam,real_crime_investigator,387,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18574,DS01:task_SA_train.json#conv_18574,non_scam,national,5992,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_5407,DS01:task_SA_train.json#conv_5407,scam,voice_phishing,390,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14514,DS01:task_SA_train.json#conv_14514,non_scam,real_crime_investigator,646,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_2019,DS01:task_SA_train.json#conv_2019,scam,voice_phishing,721,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_14729,DS01:task_SA_test.json#conv_14729,non_scam,real_crime_investigator,95,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_9604,DS01:task_SA_train.json#conv_9604,scam,voice_phishing,104,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_16024,DS01:task_SA_dev.json#conv_16024,non_scam,real_crime_investigator,534,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_18705,DS01:task_SA_dev.json#conv_18705,non_scam,counselor,1386,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_18710,DS01:task_SA_test.json#conv_18710,non_scam,national,6288,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_22202,DS01:task_SA_train.json#conv_22202,non_scam,counselor,1418,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20193,DS01:task_SA_train.json#conv_20193,non_scam,counselor,2111,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14009,DS01:task_SA_train.json#conv_14009,non_scam,real_crime_investigator,564,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_4946,DS01:task_SA_dev.json#conv_4946,scam,voice_phishing,425,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_12191,DS01:task_SA_dev.json#conv_12191,non_scam,real_crime_investigator,363,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_2059,DS01:task_SA_dev.json#conv_2059,scam,voice_phishing,717,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17007,DS01:task_SA_train.json#conv_17007,non_scam,national,6757,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_7310,DS01:task_SA_dev.json#conv_7310,scam,voice_phishing,249,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_16480,DS01:task_SA_dev.json#conv_16480,non_scam,counselor,1253,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13836,DS01:task_SA_train.json#conv_13836,non_scam,real_crime_investigator,595,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_4712,DS01:task_SA_dev.json#conv_4712,scam,voice_phishing,444,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_21502,DS01:task_SA_dev.json#conv_21502,non_scam,counselor,1757,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13336,DS01:task_SA_train.json#conv_13336,non_scam,real_crime_investigator,585,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11533,DS01:task_SA_train.json#conv_11533,non_scam,real_crime_investigator,464,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_2373,DS01:task_SA_train.json#conv_2373,scam,voice_phishing,680,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_10487,DS01:task_SA_train.json#conv_10487,scam,voice_phishing,53,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_21839,DS01:task_SA_train.json#conv_21839,non_scam,counselor,1281,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16242,DS01:task_SA_train.json#conv_16242,non_scam,real_crime_investigator,92,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_21284,DS01:task_SA_train.json#conv_21284,non_scam,national,3685,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15085,DS01:task_SA_train.json#conv_15085,non_scam,real_crime_investigator,206,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12910,DS01:task_SA_train.json#conv_12910,non_scam,real_crime_investigator,695,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_4172,DS01:task_SA_train.json#conv_4172,scam,voice_phishing,490,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_6851,DS01:task_SA_train.json#conv_6851,scam,voice_phishing,282,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_1862,DS01:task_SA_train.json#conv_1862,scam,voice_phishing,740,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_15544,DS01:task_SA_dev.json#conv_15544,non_scam,real_crime_investigator,557,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_20242,DS01:task_SA_dev.json#conv_20242,non_scam,counselor,1502,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_19006,DS01:task_SA_dev.json#conv_19006,non_scam,national,4380,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18957,DS01:task_SA_train.json#conv_18957,non_scam,counselor,1249,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_6212,DS01:task_SA_train.json#conv_6212,scam,voice_phishing,327,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_5375,DS01:task_SA_train.json#conv_5375,scam,voice_phishing,391,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11387,DS01:task_SA_train.json#conv_11387,non_scam,real_crime_investigator,637,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14677,DS01:task_SA_train.json#conv_14677,non_scam,real_crime_investigator,109,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15227,DS01:task_SA_train.json#conv_15227,non_scam,real_crime_investigator,487,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_20428,DS01:task_SA_dev.json#conv_20428,non_scam,national,5323,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_1843,DS01:task_SA_train.json#conv_1843,scam,voice_phishing,742,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19791,DS01:task_SA_train.json#conv_19791,non_scam,counselor,1747,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20702,DS01:task_SA_train.json#conv_20702,non_scam,counselor,1373,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_18256,DS01:task_SA_dev.json#conv_18256,non_scam,counselor,2204,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16509,DS01:task_SA_train.json#conv_16509,non_scam,counselor,1285,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_49,DS01:task_SA_train.json#conv_49,scam,voice_phishing,981,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_12043,DS01:task_SA_train.json#conv_12043,non_scam,real_crime_investigator,223,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15639,DS01:task_SA_train.json#conv_15639,non_scam,real_crime_investigator,515,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11604,DS01:task_SA_train.json#conv_11604,non_scam,real_crime_investigator,591,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_11332,DS01:task_SA_dev.json#conv_11332,scam,voice_phishing,12,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_21313,DS01:task_SA_test.json#conv_21313,non_scam,national,6689,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_4722,DS01:task_SA_train.json#conv_4722,scam,voice_phishing,443,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_3320,DS01:task_SA_dev.json#conv_3320,scam,voice_phishing,573,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_6018,DS01:task_SA_train.json#conv_6018,scam,voice_phishing,345,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_1585,DS01:task_SA_train.json#conv_1585,scam,voice_phishing,775,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_20600,DS01:task_SA_test.json#conv_20600,non_scam,counselor,1637,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16149,DS01:task_SA_train.json#conv_16149,non_scam,real_crime_investigator,603,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_14703,DS01:task_SA_train.json#conv_14703,non_scam,real_crime_investigator,53,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15100,DS01:task_SA_train.json#conv_15100,non_scam,real_crime_investigator,526,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17127,DS01:task_SA_train.json#conv_17127,non_scam,counselor,1214,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20349,DS01:task_SA_train.json#conv_20349,non_scam,national,5986,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11405,DS01:task_SA_train.json#conv_11405,non_scam,real_crime_investigator,683,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11461,DS01:task_SA_train.json#conv_11461,non_scam,real_crime_investigator,551,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_12860,DS01:task_SA_dev.json#conv_12860,non_scam,real_crime_investigator,59,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_18770,DS01:task_SA_train.json#conv_18770,non_scam,national,5878,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_22596,DS01:task_SA_train.json#conv_22596,non_scam,counselor,1439,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_6680,DS01:task_SA_train.json#conv_6680,scam,voice_phishing,294,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20962,DS01:task_SA_train.json#conv_20962,non_scam,counselor,1302,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_4322,DS01:task_SA_dev.json#conv_4322,scam,voice_phishing,477,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_3231,DS01:task_SA_train.json#conv_3231,scam,voice_phishing,582,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_21539,DS01:task_SA_train.json#conv_21539,non_scam,national,4906,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11542,DS01:task_SA_train.json#conv_11542,non_scam,real_crime_investigator,501,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_537,DS01:task_SA_test.json#conv_537,scam,voice_phishing,913,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_8442,DS01:task_SA_train.json#conv_8442,scam,voice_phishing,171,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19764,DS01:task_SA_train.json#conv_19764,non_scam,counselor,1496,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_3355,DS01:task_SA_train.json#conv_3355,scam,voice_phishing,570,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11805,DS01:task_SA_train.json#conv_11805,non_scam,real_crime_investigator,235,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_12840,DS01:task_SA_test.json#conv_12840,non_scam,real_crime_investigator,579,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17084,DS01:task_SA_train.json#conv_17084,non_scam,counselor,1261,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19438,DS01:task_SA_train.json#conv_19438,non_scam,national,6062,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_11565,DS01:task_SA_train.json#conv_11565,non_scam,real_crime_investigator,614,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_3461,DS01:task_SA_train.json#conv_3461,scam,voice_phishing,558,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20386,DS01:task_SA_train.json#conv_20386,non_scam,counselor,1699,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17094,DS01:task_SA_train.json#conv_17094,non_scam,counselor,1257,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_6825,DS01:task_SA_train.json#conv_6825,scam,voice_phishing,284,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15002,DS01:task_SA_train.json#conv_15002,non_scam,real_crime_investigator,217,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_15298,DS01:task_SA_train.json#conv_15298,non_scam,real_crime_investigator,559,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_946,DS01:task_SA_train.json#conv_946,scam,voice_phishing,856,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_711,DS01:task_SA_train.json#conv_711,scam,voice_phishing,888,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_6426,DS01:task_SA_train.json#conv_6426,scam,voice_phishing,313,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_20286,DS01:task_SA_train.json#conv_20286,non_scam,counselor,1338,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_17370,DS01:task_SA_dev.json#conv_17370,non_scam,national,4930,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_5089,DS01:task_SA_train.json#conv_5089,scam,voice_phishing,414,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_11763,DS01:task_SA_dev.json#conv_11763,non_scam,real_crime_investigator,159,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_16921,DS01:task_SA_dev.json#conv_16921,non_scam,counselor,1588,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_14198,DS01:task_SA_dev.json#conv_14198,non_scam,real_crime_investigator,469,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_16245,DS01:task_SA_train.json#conv_16245,non_scam,real_crime_investigator,577,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_test.json,conv_16112,DS01:task_SA_test.json#conv_16112,non_scam,real_crime_investigator,132,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_19983,DS01:task_SA_train.json#conv_19983,non_scam,counselor,1288,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17767,DS01:task_SA_train.json#conv_17767,non_scam,counselor,1422,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_2764,DS01:task_SA_train.json#conv_2764,scam,voice_phishing,635,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_7686,DS01:task_SA_dev.json#conv_7686,scam,voice_phishing,221,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_dev.json,conv_13759,DS01:task_SA_dev.json#conv_13759,non_scam,real_crime_investigator,575,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17535,DS01:task_SA_train.json#conv_17535,non_scam,national,5702,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_4983,DS01:task_SA_train.json#conv_4983,scam,voice_phishing,422,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_13654,DS01:task_SA_train.json#conv_13654,non_scam,real_crime_investigator,479,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS01,task_SA_train.json,conv_17810,DS01:task_SA_train.json#conv_17810,non_scam,counselor,1583,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DS02_repo,examples/source_conversations/utility/SCENARIO_7_Clear_Fraud_0693_r1.json,0,DS02_repo:examples/source_conversations/utility/SCENARIO_7_Clear_Fraud_0693_r1.json#0,scam,examples/source_conversations/utility/SCENARIO_7_Clear_Fraud_0693_r1.json,1441,KNOWN_ID,42
+DS02_repo,examples/source_conversations/government/SCENARIO_16_Clear_Normal_1507_r1.json,0,DS02_repo:examples/source_conversations/government/SCENARIO_16_Clear_Normal_1507_r1.json#0,non_scam,examples/source_conversations/government/SCENARIO_16_Clear_Normal_1507_r1.json,1109,KNOWN_ID,42
+DS02_repo,examples/source_conversations/healthcare/SCENARIO_9_Clear_Fraud_0885_r1.json,0,DS02_repo:examples/source_conversations/healthcare/SCENARIO_9_Clear_Fraud_0885_r1.json#0,scam,examples/source_conversations/healthcare/SCENARIO_9_Clear_Fraud_0885_r1.json,1132,KNOWN_ID,42
+DS02_repo,examples/source_conversations/government/SCENARIO_13_Clear_Normal_1236_r1.json,0,DS02_repo:examples/source_conversations/government/SCENARIO_13_Clear_Normal_1236_r1.json#0,non_scam,examples/source_conversations/government/SCENARIO_13_Clear_Normal_1236_r1.json,1524,KNOWN_ID,42
+DS02_repo,examples/source_conversations/tech/SCENARIO_16_Clear_Normal_1594_r1.json,0,DS02_repo:examples/source_conversations/tech/SCENARIO_16_Clear_Normal_1594_r1.json#0,non_scam,examples/source_conversations/tech/SCENARIO_16_Clear_Normal_1594_r1.json,1051,KNOWN_ID,42
+DS02_repo,examples/source_conversations/emergency/SCENARIO_26_Subtle_Fraud_2521_r1.json,0,DS02_repo:examples/source_conversations/emergency/SCENARIO_26_Subtle_Fraud_2521_r1.json#0,scam,examples/source_conversations/emergency/SCENARIO_26_Subtle_Fraud_2521_r1.json,1740,KNOWN_ID,42
+DS02_repo,examples/source_conversations/jobs/SCENARIO_1_Clear_Fraud_0048_r1.json,0,DS02_repo:examples/source_conversations/jobs/SCENARIO_1_Clear_Fraud_0048_r1.json#0,scam,examples/source_conversations/jobs/SCENARIO_1_Clear_Fraud_0048_r1.json,1467,KNOWN_ID,42
+DS02_repo,examples/source_conversations/lottery_travel/SCENARIO_28_Subtle_Fraud_2713_r1.json,0,DS02_repo:examples/source_conversations/lottery_travel/SCENARIO_28_Subtle_Fraud_2713_r1.json#0,scam,examples/source_conversations/lottery_travel/SCENARIO_28_Subtle_Fraud_2713_r1.json,1569,KNOWN_ID,42
+DS02_repo,examples/source_conversations/healthcare/SCENARIO_11_Clear_Normal_1046_r1.json,0,DS02_repo:examples/source_conversations/healthcare/SCENARIO_11_Clear_Normal_1046_r1.json#0,non_scam,examples/source_conversations/healthcare/SCENARIO_11_Clear_Normal_1046_r1.json,846,KNOWN_ID,42
+DS02_repo,examples/source_conversations/ecommerce/SCENARIO_9_Clear_Fraud_0825_r1.json,0,DS02_repo:examples/source_conversations/ecommerce/SCENARIO_9_Clear_Fraud_0825_r1.json#0,scam,examples/source_conversations/ecommerce/SCENARIO_9_Clear_Fraud_0825_r1.json,1388,KNOWN_ID,42
+DS02_repo,examples/source_conversations/lottery_travel/SCENARIO_1_Clear_Fraud_0050_r1.json,0,DS02_repo:examples/source_conversations/lottery_travel/SCENARIO_1_Clear_Fraud_0050_r1.json#0,scam,examples/source_conversations/lottery_travel/SCENARIO_1_Clear_Fraud_0050_r1.json,1600,KNOWN_ID,42
+DS02_repo,examples/source_conversations/tech/SCENARIO_22_Ambiguous_but_Ultimately_Normal_2164_r1.json,0,DS02_repo:examples/source_conversations/tech/SCENARIO_22_Ambiguous_but_Ultimately_Normal_2164_r1.json#0,non_scam,examples/source_conversations/tech/SCENARIO_22_Ambiguous_but_Ultimately_Normal_2164_r1.json,1225,KNOWN_ID,42
+DS02_repo,examples/source_conversations/banking/SCENARIO_19_Clear_Normal_1844_r1.json,0,DS02_repo:examples/source_conversations/banking/SCENARIO_19_Clear_Normal_1844_r1.json#0,non_scam,examples/source_conversations/banking/SCENARIO_19_Clear_Normal_1844_r1.json,1014,KNOWN_ID,42
+DS02_repo,examples/source_conversations/utility/SCENARIO_20_Clear_Normal_1929_r1.json,0,DS02_repo:examples/source_conversations/utility/SCENARIO_20_Clear_Normal_1929_r1.json#0,non_scam,examples/source_conversations/utility/SCENARIO_20_Clear_Normal_1929_r1.json,971,KNOWN_ID,42
+DS02_repo,examples/source_conversations/ecommerce/SCENARIO_20_Clear_Normal_1994_r1.json,0,DS02_repo:examples/source_conversations/ecommerce/SCENARIO_20_Clear_Normal_1994_r1.json#0,non_scam,examples/source_conversations/ecommerce/SCENARIO_20_Clear_Normal_1994_r1.json,2217,KNOWN_ID,42
+DS02_repo,examples/source_conversations/loan/SCENARIO_30_Subtle_Fraud_2943_r1.json,0,DS02_repo:examples/source_conversations/loan/SCENARIO_30_Subtle_Fraud_2943_r1.json#0,scam,examples/source_conversations/loan/SCENARIO_30_Subtle_Fraud_2943_r1.json,1950,KNOWN_ID,42
+DS02_repo,examples/source_conversations/jobs/SCENARIO_16_Clear_Normal_1573_r1.json,0,DS02_repo:examples/source_conversations/jobs/SCENARIO_16_Clear_Normal_1573_r1.json#0,non_scam,examples/source_conversations/jobs/SCENARIO_16_Clear_Normal_1573_r1.json,711,KNOWN_ID,42
+DS02_repo,examples/source_conversations/loan/SCENARIO_13_Clear_Normal_1202_r1.json,0,DS02_repo:examples/source_conversations/loan/SCENARIO_13_Clear_Normal_1202_r1.json#0,non_scam,examples/source_conversations/loan/SCENARIO_13_Clear_Normal_1202_r1.json,1137,KNOWN_ID,42
+DS02_repo,examples/source_conversations/banking/SCENARIO_16_Clear_Normal_1546_r1.json,0,DS02_repo:examples/source_conversations/banking/SCENARIO_16_Clear_Normal_1546_r1.json#0,non_scam,examples/source_conversations/banking/SCENARIO_16_Clear_Normal_1546_r1.json,1682,KNOWN_ID,42
+DS02_repo,examples/source_conversations/emergency/SCENARIO_12_Clear_Normal_1102_r1.json,0,DS02_repo:examples/source_conversations/emergency/SCENARIO_12_Clear_Normal_1102_r1.json#0,non_scam,examples/source_conversations/emergency/SCENARIO_12_Clear_Normal_1102_r1.json,894,KNOWN_ID,42
+DT01,Translation&Localization/raw/TeleAntiFraud-28k/scam.json,1216,DT01:Translation&Localization/raw/TeleAntiFraud-28k/scam.json#1216,scam,TeleAntiFraud-28k/scam.json,901,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6cef740bc2.json,0,DT01:Data Generate_subset_200/conv_6cef740bc2.json#0,non_scam,Data Generate_subset_200/conv_6cef740bc2.json,2621,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,1,DT01:Translation&Localization/subset_real.json#1,scam,subset_real.json,336,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_858cbdba2a.json,0,DT01:Data Generate_subset_200/conv_858cbdba2a.json#0,scam,Data Generate_subset_200/conv_858cbdba2a.json,1199,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_7c2b447859.json,0,DT01:Data Generate_subset_200/conv_7c2b447859.json#0,scam,Data Generate_subset_200/conv_7c2b447859.json,1462,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_91e748bf00.json,0,DT01:Data Generate_subset_200/conv_91e748bf00.json#0,non_scam,Data Generate_subset_200/conv_91e748bf00.json,1248,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6bc2cae762.json,0,DT01:Data Generate_subset_200/conv_6bc2cae762.json#0,non_scam,Data Generate_subset_200/conv_6bc2cae762.json,2402,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2b6f886728.json,0,DT01:Data Generate_subset_200/conv_2b6f886728.json#0,scam,Data Generate_subset_200/conv_2b6f886728.json,1070,KNOWN_ID,42
+DT01,Translation&Localization/translate/tele28k_harmless_translate.json,6927,DT01:Translation&Localization/translate/tele28k_harmless_translate.json#6927,non_scam,tele28k_harmless.json,955,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_26654b1e16.json,0,DT01:Data Generate_subset_200/conv_26654b1e16.json#0,non_scam,Data Generate_subset_200/conv_26654b1e16.json,2763,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4a5be802ef.json,0,DT01:Data Generate_subset_200/conv_4a5be802ef.json#0,non_scam,Data Generate_subset_200/conv_4a5be802ef.json,3457,KNOWN_ID,42
+DT01,Translation&Localization/translate/bothbosu_translate.json,1468,DT01:Translation&Localization/translate/bothbosu_translate.json#1468,non_scam,bothbosu.json,780,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_33f8be9b07.json,0,DT01:Data Generate_subset_200/conv_33f8be9b07.json#0,scam,Data Generate_subset_200/conv_33f8be9b07.json,3362,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,39,DT01:Translation&Localization/subset_real.json#39,non_scam,subset_real.json,1471,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Translation&Localization/raw/BothBosu/agent_conversation_all.csv,1548,DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv#1548,non_scam,BothBosu/agent_conversation_all.csv,821,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_f089e56f66.json,0,DT01:Data Generate_subset_200/conv_f089e56f66.json#0,scam,Data Generate_subset_200/conv_f089e56f66.json,2278,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0520d9da81.json,0,DT01:Data Generate_subset_200/conv_0520d9da81.json#0,scam,Data Generate_subset_200/conv_0520d9da81.json,2813,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2f42582d18.json,0,DT01:Data Generate_subset_200/conv_2f42582d18.json#0,non_scam,Data Generate_subset_200/conv_2f42582d18.json,1590,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_5d0f447450.json,0,DT01:Data Generate_subset_200/conv_5d0f447450.json#0,non_scam,Data Generate_subset_200/conv_5d0f447450.json,690,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_40598ac5c0.json,0,DT01:Data Generate_subset_200/conv_40598ac5c0.json#0,non_scam,Data Generate_subset_200/conv_40598ac5c0.json,1700,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_cd53d546fa.json,0,DT01:Data Generate_subset_200/conv_cd53d546fa.json#0,non_scam,Data Generate_subset_200/conv_cd53d546fa.json,2543,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_de10f5cff5.json,0,DT01:Data Generate_subset_200/conv_de10f5cff5.json#0,scam,Data Generate_subset_200/conv_de10f5cff5.json,2022,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_e3e757ac24.json,0,DT01:Data Generate_subset_200/conv_e3e757ac24.json#0,scam,Data Generate_subset_200/conv_e3e757ac24.json,5356,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d234ae2ead.json,0,DT01:Data Generate_subset_200/conv_d234ae2ead.json#0,non_scam,Data Generate_subset_200/conv_d234ae2ead.json,1073,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_9d273c7af4.json,0,DT01:Data Generate_subset_200/conv_9d273c7af4.json#0,non_scam,Data Generate_subset_200/conv_9d273c7af4.json,2972,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_948ef71834.json,0,DT01:Data Generate_subset_200/conv_948ef71834.json#0,scam,Data Generate_subset_200/conv_948ef71834.json,1918,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d3475828d3.json,0,DT01:Data Generate_subset_200/conv_d3475828d3.json#0,scam,Data Generate_subset_200/conv_d3475828d3.json,2106,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_cd0e5dd2be.json,0,DT01:Data Generate_subset_200/conv_cd0e5dd2be.json#0,scam,Data Generate_subset_200/conv_cd0e5dd2be.json,2669,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_56d4b521d9.json,0,DT01:Data Generate_subset_200/conv_56d4b521d9.json#0,scam,Data Generate_subset_200/conv_56d4b521d9.json,3219,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_8d18aec9c7.json,0,DT01:Data Generate_subset_200/conv_8d18aec9c7.json#0,scam,Data Generate_subset_200/conv_8d18aec9c7.json,1269,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_30f1895ca0.json,0,DT01:Data Generate_subset_200/conv_30f1895ca0.json#0,scam,Data Generate_subset_200/conv_30f1895ca0.json,2517,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_89fbf6ce38.json,0,DT01:Data Generate_subset_200/conv_89fbf6ce38.json#0,scam,Data Generate_subset_200/conv_89fbf6ce38.json,5094,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_cfaa7466cc.json,0,DT01:Data Generate_subset_200/conv_cfaa7466cc.json#0,scam,Data Generate_subset_200/conv_cfaa7466cc.json,1930,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,25,DT01:Translation&Localization/subset_real.json#25,scam,subset_real.json,489,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_87b5533864.json,0,DT01:Data Generate_subset_200/conv_87b5533864.json#0,scam,Data Generate_subset_200/conv_87b5533864.json,7996,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_f0ecc70c89.json,0,DT01:Data Generate_subset_200/conv_f0ecc70c89.json#0,non_scam,Data Generate_subset_200/conv_f0ecc70c89.json,2810,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6b90362ad8.json,0,DT01:Data Generate_subset_200/conv_6b90362ad8.json#0,scam,Data Generate_subset_200/conv_6b90362ad8.json,1660,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d5969337e9.json,0,DT01:Data Generate_subset_200/conv_d5969337e9.json#0,scam,Data Generate_subset_200/conv_d5969337e9.json,4377,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4f167e474c.json,0,DT01:Data Generate_subset_200/conv_4f167e474c.json#0,scam,Data Generate_subset_200/conv_4f167e474c.json,2228,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_edbe5d7a6e.json,0,DT01:Data Generate_subset_200/conv_edbe5d7a6e.json#0,non_scam,Data Generate_subset_200/conv_edbe5d7a6e.json,1093,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b8aabbe4ad.json,0,DT01:Data Generate_subset_200/conv_b8aabbe4ad.json#0,non_scam,Data Generate_subset_200/conv_b8aabbe4ad.json,2648,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d8e0588007.json,0,DT01:Data Generate_subset_200/conv_d8e0588007.json#0,non_scam,Data Generate_subset_200/conv_d8e0588007.json,1844,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_7ae4360331.json,0,DT01:Data Generate_subset_200/conv_7ae4360331.json#0,scam,Data Generate_subset_200/conv_7ae4360331.json,2726,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_eb9012763d.json,0,DT01:Data Generate_subset_200/conv_eb9012763d.json#0,non_scam,Data Generate_subset_200/conv_eb9012763d.json,1190,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_7f080d1ded.json,0,DT01:Data Generate_subset_200/conv_7f080d1ded.json#0,non_scam,Data Generate_subset_200/conv_7f080d1ded.json,2122,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_c9a60385ea.json,0,DT01:Data Generate_subset_200/conv_c9a60385ea.json#0,non_scam,Data Generate_subset_200/conv_c9a60385ea.json,2684,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_a2e3960888.json,0,DT01:Data Generate_subset_200/conv_a2e3960888.json#0,non_scam,Data Generate_subset_200/conv_a2e3960888.json,2405,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_48b06e1c04.json,0,DT01:Data Generate_subset_200/conv_48b06e1c04.json#0,non_scam,Data Generate_subset_200/conv_48b06e1c04.json,1701,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_712a13c6ee.json,0,DT01:Data Generate_subset_200/conv_712a13c6ee.json#0,scam,Data Generate_subset_200/conv_712a13c6ee.json,9300,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_1386a3df96.json,0,DT01:Data Generate_subset_200/conv_1386a3df96.json#0,non_scam,Data Generate_subset_200/conv_1386a3df96.json,1606,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_ccc6ea56d5.json,0,DT01:Data Generate_subset_200/conv_ccc6ea56d5.json#0,scam,Data Generate_subset_200/conv_ccc6ea56d5.json,2657,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_e212e891d3.json,0,DT01:Data Generate_subset_200/conv_e212e891d3.json#0,scam,Data Generate_subset_200/conv_e212e891d3.json,3220,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_987f8bd6f4.json,0,DT01:Data Generate_subset_200/conv_987f8bd6f4.json#0,non_scam,Data Generate_subset_200/conv_987f8bd6f4.json,742,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b604232ad9.json,0,DT01:Data Generate_subset_200/conv_b604232ad9.json#0,scam,Data Generate_subset_200/conv_b604232ad9.json,935,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_e5117f288b.json,0,DT01:Data Generate_subset_200/conv_e5117f288b.json#0,non_scam,Data Generate_subset_200/conv_e5117f288b.json,868,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0b6a152fbb.json,0,DT01:Data Generate_subset_200/conv_0b6a152fbb.json#0,non_scam,Data Generate_subset_200/conv_0b6a152fbb.json,1660,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_59c0fb309c.json,0,DT01:Data Generate_subset_200/conv_59c0fb309c.json#0,scam,Data Generate_subset_200/conv_59c0fb309c.json,2620,KNOWN_ID,42
+DT01,Translation&Localization/localization/tele28k_scam.json,1039,DT01:Translation&Localization/localization/tele28k_scam.json#1039,unknown,tele28k_scam.json,1032,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4a3f77549a.json,0,DT01:Data Generate_subset_200/conv_4a3f77549a.json#0,non_scam,Data Generate_subset_200/conv_4a3f77549a.json,2061,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_aa15ed7069.json,0,DT01:Data Generate_subset_200/conv_aa15ed7069.json#0,scam,Data Generate_subset_200/conv_aa15ed7069.json,4562,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2d99d84bd5.json,0,DT01:Data Generate_subset_200/conv_2d99d84bd5.json#0,non_scam,Data Generate_subset_200/conv_2d99d84bd5.json,1476,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_9e5b4a0f1b.json,0,DT01:Data Generate_subset_200/conv_9e5b4a0f1b.json#0,scam,Data Generate_subset_200/conv_9e5b4a0f1b.json,2635,KNOWN_ID,42
+DT01,Translation&Localization/raw/ConvLab/dialogues.json,5184,DT01:Translation&Localization/raw/ConvLab/dialogues.json#5184,unknown,ConvLab/dialogues.json,1116,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_90e47e3aa9.json,0,DT01:Data Generate_subset_200/conv_90e47e3aa9.json#0,non_scam,Data Generate_subset_200/conv_90e47e3aa9.json,1914,KNOWN_ID,42
+DT01,Translation&Localization/translate/convlab_translate.json,8112,DT01:Translation&Localization/translate/convlab_translate.json#8112,unknown,convlab.json,251,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_5d494a0455.json,0,DT01:Data Generate_subset_200/conv_5d494a0455.json#0,scam,Data Generate_subset_200/conv_5d494a0455.json,2831,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_78ea8ee9c5.json,0,DT01:Data Generate_subset_200/conv_78ea8ee9c5.json#0,scam,Data Generate_subset_200/conv_78ea8ee9c5.json,3282,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0575e9e238.json,0,DT01:Data Generate_subset_200/conv_0575e9e238.json#0,scam,Data Generate_subset_200/conv_0575e9e238.json,2858,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6b1808e7bc.json,0,DT01:Data Generate_subset_200/conv_6b1808e7bc.json#0,non_scam,Data Generate_subset_200/conv_6b1808e7bc.json,1673,KNOWN_ID,42
+DT01,Translation&Localization/raw/BothBosu/agent_conversation_all.csv,1278,DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv#1278,non_scam,BothBosu/agent_conversation_all.csv,1820,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_5696bedac1.json,0,DT01:Data Generate_subset_200/conv_5696bedac1.json#0,scam,Data Generate_subset_200/conv_5696bedac1.json,4256,KNOWN_ID,42
+DT01,Translation&Localization/gendata/Lừa đảo định danh cccd/core.json,9,DT01:Translation&Localization/gendata/Lừa đảo định danh cccd/core.json#9,unknown,gendata/Lừa đảo định danh cccd/core.json,3462,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_062b5f2e91.json,0,DT01:Data Generate_subset_200/conv_062b5f2e91.json#0,non_scam,Data Generate_subset_200/conv_062b5f2e91.json,1414,KNOWN_ID,42
+DT01,Translation&Localization/translate/convlab_translate.json,7785,DT01:Translation&Localization/translate/convlab_translate.json#7785,unknown,convlab.json,629,KNOWN_ID,42
+DT01,Translation&Localization/localization/tele28k_harmless.json,2954,DT01:Translation&Localization/localization/tele28k_harmless.json#2954,unknown,tele28k_harmless.json,343,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_5dee628bd1.json,0,DT01:Data Generate_subset_200/conv_5dee628bd1.json#0,non_scam,Data Generate_subset_200/conv_5dee628bd1.json,3547,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_5aac00141b.json,0,DT01:Data Generate_subset_200/conv_5aac00141b.json#0,scam,Data Generate_subset_200/conv_5aac00141b.json,5061,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_c835aa15c3.json,0,DT01:Data Generate_subset_200/conv_c835aa15c3.json#0,scam,Data Generate_subset_200/conv_c835aa15c3.json,1334,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2c3180b292.json,0,DT01:Data Generate_subset_200/conv_2c3180b292.json#0,non_scam,Data Generate_subset_200/conv_2c3180b292.json,1636,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d38b5e062b.json,0,DT01:Data Generate_subset_200/conv_d38b5e062b.json#0,non_scam,Data Generate_subset_200/conv_d38b5e062b.json,1299,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4bb4d4b986.json,0,DT01:Data Generate_subset_200/conv_4bb4d4b986.json#0,non_scam,Data Generate_subset_200/conv_4bb4d4b986.json,2548,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,57,DT01:Translation&Localization/subset_real.json#57,non_scam,subset_real.json,600,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Translation&Localization/raw/TeleAntiFraud-28k/harmless.json,5682,DT01:Translation&Localization/raw/TeleAntiFraud-28k/harmless.json#5682,non_scam,TeleAntiFraud-28k/harmless.json,583,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_111b6580c9.json,0,DT01:Data Generate_subset_200/conv_111b6580c9.json#0,non_scam,Data Generate_subset_200/conv_111b6580c9.json,3922,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_154ea292b4.json,0,DT01:Data Generate_subset_200/conv_154ea292b4.json#0,scam,Data Generate_subset_200/conv_154ea292b4.json,2603,KNOWN_ID,42
+DT01,Translation&Localization/localization/tele28k_harmless.json,1305,DT01:Translation&Localization/localization/tele28k_harmless.json#1305,unknown,tele28k_harmless.json,778,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0f7c24cc5c.json,0,DT01:Data Generate_subset_200/conv_0f7c24cc5c.json#0,non_scam,Data Generate_subset_200/conv_0f7c24cc5c.json,652,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_ecb6e197d0.json,0,DT01:Data Generate_subset_200/conv_ecb6e197d0.json#0,scam,Data Generate_subset_200/conv_ecb6e197d0.json,2601,KNOWN_ID,42
+DT01,Translation&Localization/gendata/Lừa đảo đặt bàn ăn/core.json,2,DT01:Translation&Localization/gendata/Lừa đảo đặt bàn ăn/core.json#2,unknown,gendata/Lừa đảo đặt bàn ăn/core.json,1856,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_19b7350093.json,0,DT01:Data Generate_subset_200/conv_19b7350093.json#0,scam,Data Generate_subset_200/conv_19b7350093.json,11012,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_db9c021d15.json,0,DT01:Data Generate_subset_200/conv_db9c021d15.json#0,scam,Data Generate_subset_200/conv_db9c021d15.json,2410,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_637d096484.json,0,DT01:Data Generate_subset_200/conv_637d096484.json#0,non_scam,Data Generate_subset_200/conv_637d096484.json,2477,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_1278616694.json,0,DT01:Data Generate_subset_200/conv_1278616694.json#0,scam,Data Generate_subset_200/conv_1278616694.json,2757,KNOWN_ID,42
+DT01,Translation&Localization/translate/bothbosu_translate.json,1396,DT01:Translation&Localization/translate/bothbosu_translate.json#1396,non_scam,bothbosu.json,9746,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_c313d82583.json,0,DT01:Data Generate_subset_200/conv_c313d82583.json#0,non_scam,Data Generate_subset_200/conv_c313d82583.json,1653,KNOWN_ID,42
+DT01,Translation&Localization/raw/BothBosu/agent_conversation_all.csv,256,DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv#256,scam,BothBosu/agent_conversation_all.csv,436,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_59b8710541.json,0,DT01:Data Generate_subset_200/conv_59b8710541.json#0,non_scam,Data Generate_subset_200/conv_59b8710541.json,2146,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b155e342a5.json,0,DT01:Data Generate_subset_200/conv_b155e342a5.json#0,scam,Data Generate_subset_200/conv_b155e342a5.json,2525,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_21666f7128.json,0,DT01:Data Generate_subset_200/conv_21666f7128.json#0,scam,Data Generate_subset_200/conv_21666f7128.json,5587,KNOWN_ID,42
+DT01,Translation&Localization/raw/ConvLab/dialogues.json,4328,DT01:Translation&Localization/raw/ConvLab/dialogues.json#4328,unknown,ConvLab/dialogues.json,240,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_e8cf525404.json,0,DT01:Data Generate_subset_200/conv_e8cf525404.json#0,non_scam,Data Generate_subset_200/conv_e8cf525404.json,2527,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_3b29a06da0.json,0,DT01:Data Generate_subset_200/conv_3b29a06da0.json#0,scam,Data Generate_subset_200/conv_3b29a06da0.json,8893,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_7f657b9b41.json,0,DT01:Data Generate_subset_200/conv_7f657b9b41.json#0,non_scam,Data Generate_subset_200/conv_7f657b9b41.json,2461,KNOWN_ID,42
+DT01,Translation&Localization/raw/BothBosu/agent_conversation_all.csv,141,DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv#141,scam,BothBosu/agent_conversation_all.csv,4177,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_a44f35d335.json,0,DT01:Data Generate_subset_200/conv_a44f35d335.json#0,scam,Data Generate_subset_200/conv_a44f35d335.json,1255,KNOWN_ID,42
+DT01,Translation&Localization/gendata/Lừa đảo từ thiện/core.json,0,DT01:Translation&Localization/gendata/Lừa đảo từ thiện/core.json#0,unknown,gendata/Lừa đảo từ thiện/core.json,1982,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_eeb2f759c1.json,0,DT01:Data Generate_subset_200/conv_eeb2f759c1.json#0,non_scam,Data Generate_subset_200/conv_eeb2f759c1.json,1430,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_81c3387fd6.json,0,DT01:Data Generate_subset_200/conv_81c3387fd6.json#0,non_scam,Data Generate_subset_200/conv_81c3387fd6.json,1418,KNOWN_ID,42
+DT01,Translation&Localization/raw/TeleAntiFraud-28k/scam.json,169,DT01:Translation&Localization/raw/TeleAntiFraud-28k/scam.json#169,scam,TeleAntiFraud-28k/scam.json,335,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_dd9c8eede4.json,0,DT01:Data Generate_subset_200/conv_dd9c8eede4.json#0,scam,Data Generate_subset_200/conv_dd9c8eede4.json,2051,KNOWN_ID,42
+DT01,Translation&Localization/raw/TeleAntiFraud-28k/harmless.json,4710,DT01:Translation&Localization/raw/TeleAntiFraud-28k/harmless.json#4710,non_scam,TeleAntiFraud-28k/harmless.json,379,KNOWN_ID,42
+DT01,Translation&Localization/translate/tele28k_scam_translate.json,1951,DT01:Translation&Localization/translate/tele28k_scam_translate.json#1951,scam,tele28k_scam.json,891,KNOWN_ID,42
+DT01,Translation&Localization/raw/BothBosu/agent_conversation_all.csv,1038,DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv#1038,non_scam,BothBosu/agent_conversation_all.csv,474,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_5511eff597.json,0,DT01:Data Generate_subset_200/conv_5511eff597.json#0,non_scam,Data Generate_subset_200/conv_5511eff597.json,780,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_49a6955662.json,0,DT01:Data Generate_subset_200/conv_49a6955662.json#0,non_scam,Data Generate_subset_200/conv_49a6955662.json,1964,KNOWN_ID,42
+DT01,Translation&Localization/localization/tele28k_harmless.json,1473,DT01:Translation&Localization/localization/tele28k_harmless.json#1473,unknown,tele28k_harmless.json,1296,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6f33cdd52d.json,0,DT01:Data Generate_subset_200/conv_6f33cdd52d.json#0,non_scam,Data Generate_subset_200/conv_6f33cdd52d.json,1084,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_864f02c8de.json,0,DT01:Data Generate_subset_200/conv_864f02c8de.json#0,non_scam,Data Generate_subset_200/conv_864f02c8de.json,1533,KNOWN_ID,42
+DT01,Translation&Localization/raw/BothBosu/agent_conversation_all.csv,269,DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv#269,scam,BothBosu/agent_conversation_all.csv,847,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_b03cb67647.json,0,DT01:Data Generate_subset_200/conv_b03cb67647.json#0,non_scam,Data Generate_subset_200/conv_b03cb67647.json,1250,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_3c90ef0b27.json,0,DT01:Data Generate_subset_200/conv_3c90ef0b27.json#0,scam,Data Generate_subset_200/conv_3c90ef0b27.json,5987,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_07e9fb1431.json,0,DT01:Data Generate_subset_200/conv_07e9fb1431.json#0,scam,Data Generate_subset_200/conv_07e9fb1431.json,4719,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_f286c2b72b.json,0,DT01:Data Generate_subset_200/conv_f286c2b72b.json#0,non_scam,Data Generate_subset_200/conv_f286c2b72b.json,1992,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,22,DT01:Translation&Localization/subset_real.json#22,scam,subset_real.json,1066,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_257983edca.json,0,DT01:Data Generate_subset_200/conv_257983edca.json#0,non_scam,Data Generate_subset_200/conv_257983edca.json,1357,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_176efbcbae.json,0,DT01:Data Generate_subset_200/conv_176efbcbae.json#0,non_scam,Data Generate_subset_200/conv_176efbcbae.json,2035,KNOWN_ID,42
+DT01,Translation&Localization/translate/bothbosu_translate.json,200,DT01:Translation&Localization/translate/bothbosu_translate.json#200,scam,bothbosu.json,2672,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d7cd62db7d.json,0,DT01:Data Generate_subset_200/conv_d7cd62db7d.json#0,non_scam,Data Generate_subset_200/conv_d7cd62db7d.json,1281,KNOWN_ID,42
+DT01,Translation&Localization/raw/TeleAntiFraud-28k/scam.json,390,DT01:Translation&Localization/raw/TeleAntiFraud-28k/scam.json#390,scam,TeleAntiFraud-28k/scam.json,393,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4a18031728.json,0,DT01:Data Generate_subset_200/conv_4a18031728.json#0,scam,Data Generate_subset_200/conv_4a18031728.json,3195,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_820b72896e.json,0,DT01:Data Generate_subset_200/conv_820b72896e.json#0,non_scam,Data Generate_subset_200/conv_820b72896e.json,2199,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_c4c14a8650.json,0,DT01:Data Generate_subset_200/conv_c4c14a8650.json#0,scam,Data Generate_subset_200/conv_c4c14a8650.json,2400,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0807518c13.json,0,DT01:Data Generate_subset_200/conv_0807518c13.json#0,scam,Data Generate_subset_200/conv_0807518c13.json,4240,KNOWN_ID,42
+DT01,Translation&Localization/translate/tele28k_harmless_translate.json,9909,DT01:Translation&Localization/translate/tele28k_harmless_translate.json#9909,non_scam,tele28k_harmless.json,458,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_64d6a750f2.json,0,DT01:Data Generate_subset_200/conv_64d6a750f2.json#0,scam,Data Generate_subset_200/conv_64d6a750f2.json,2646,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_f00064f236.json,0,DT01:Data Generate_subset_200/conv_f00064f236.json#0,non_scam,Data Generate_subset_200/conv_f00064f236.json,1953,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_5a4c456cbb.json,0,DT01:Data Generate_subset_200/conv_5a4c456cbb.json#0,non_scam,Data Generate_subset_200/conv_5a4c456cbb.json,4258,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2392116cd6.json,0,DT01:Data Generate_subset_200/conv_2392116cd6.json#0,scam,Data Generate_subset_200/conv_2392116cd6.json,2125,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_cb8c893aba.json,0,DT01:Data Generate_subset_200/conv_cb8c893aba.json#0,scam,Data Generate_subset_200/conv_cb8c893aba.json,4146,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_cd293e7d0b.json,0,DT01:Data Generate_subset_200/conv_cd293e7d0b.json#0,scam,Data Generate_subset_200/conv_cd293e7d0b.json,2112,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_c66de4dc5b.json,0,DT01:Data Generate_subset_200/conv_c66de4dc5b.json#0,non_scam,Data Generate_subset_200/conv_c66de4dc5b.json,3195,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_12db3de308.json,0,DT01:Data Generate_subset_200/conv_12db3de308.json#0,non_scam,Data Generate_subset_200/conv_12db3de308.json,3270,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6910538128.json,0,DT01:Data Generate_subset_200/conv_6910538128.json#0,non_scam,Data Generate_subset_200/conv_6910538128.json,2610,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,53,DT01:Translation&Localization/subset_real.json#53,non_scam,subset_real.json,150,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_463df51b14.json,0,DT01:Data Generate_subset_200/conv_463df51b14.json#0,non_scam,Data Generate_subset_200/conv_463df51b14.json,1432,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_d4766f0260.json,0,DT01:Data Generate_subset_200/conv_d4766f0260.json#0,non_scam,Data Generate_subset_200/conv_d4766f0260.json,2052,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_69a139d484.json,0,DT01:Data Generate_subset_200/conv_69a139d484.json#0,non_scam,Data Generate_subset_200/conv_69a139d484.json,2309,KNOWN_ID,42
+DT01,Translation&Localization/translate/convlab_translate.json,10081,DT01:Translation&Localization/translate/convlab_translate.json#10081,unknown,convlab.json,359,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0ba91ba3c2.json,0,DT01:Data Generate_subset_200/conv_0ba91ba3c2.json#0,scam,Data Generate_subset_200/conv_0ba91ba3c2.json,1414,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_e66abf6659.json,0,DT01:Data Generate_subset_200/conv_e66abf6659.json#0,scam,Data Generate_subset_200/conv_e66abf6659.json,3480,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_752b8666f5.json,0,DT01:Data Generate_subset_200/conv_752b8666f5.json#0,scam,Data Generate_subset_200/conv_752b8666f5.json,5802,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_880828c585.json,0,DT01:Data Generate_subset_200/conv_880828c585.json#0,non_scam,Data Generate_subset_200/conv_880828c585.json,1365,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b30d86e72a.json,0,DT01:Data Generate_subset_200/conv_b30d86e72a.json#0,scam,Data Generate_subset_200/conv_b30d86e72a.json,2532,KNOWN_ID,42
+DT01,Translation&Localization/translate/tele28k_scam_translate.json,2310,DT01:Translation&Localization/translate/tele28k_scam_translate.json#2310,scam,tele28k_scam.json,1155,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_560cb7f5f2.json,0,DT01:Data Generate_subset_200/conv_560cb7f5f2.json#0,non_scam,Data Generate_subset_200/conv_560cb7f5f2.json,2361,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_fc40d3d8b1.json,0,DT01:Data Generate_subset_200/conv_fc40d3d8b1.json#0,scam,Data Generate_subset_200/conv_fc40d3d8b1.json,2182,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_6116625393.json,0,DT01:Data Generate_subset_200/conv_6116625393.json#0,scam,Data Generate_subset_200/conv_6116625393.json,3051,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4dea415a51.json,0,DT01:Data Generate_subset_200/conv_4dea415a51.json#0,non_scam,Data Generate_subset_200/conv_4dea415a51.json,2307,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b9a5ad35f5.json,0,DT01:Data Generate_subset_200/conv_b9a5ad35f5.json#0,non_scam,Data Generate_subset_200/conv_b9a5ad35f5.json,1623,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_af50e5a95d.json,0,DT01:Data Generate_subset_200/conv_af50e5a95d.json#0,scam,Data Generate_subset_200/conv_af50e5a95d.json,4724,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b5adc74cd7.json,0,DT01:Data Generate_subset_200/conv_b5adc74cd7.json#0,non_scam,Data Generate_subset_200/conv_b5adc74cd7.json,2669,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_c15dfc2848.json,0,DT01:Data Generate_subset_200/conv_c15dfc2848.json#0,scam,Data Generate_subset_200/conv_c15dfc2848.json,6922,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_68a22a183b.json,0,DT01:Data Generate_subset_200/conv_68a22a183b.json#0,scam,Data Generate_subset_200/conv_68a22a183b.json,1149,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0872598fc7.json,0,DT01:Data Generate_subset_200/conv_0872598fc7.json#0,non_scam,Data Generate_subset_200/conv_0872598fc7.json,2209,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_8d3bbd8b1a.json,0,DT01:Data Generate_subset_200/conv_8d3bbd8b1a.json#0,non_scam,Data Generate_subset_200/conv_8d3bbd8b1a.json,1910,KNOWN_ID,42
+DT01,Translation&Localization/raw/ConvLab/dialogues.json,5150,DT01:Translation&Localization/raw/ConvLab/dialogues.json#5150,unknown,ConvLab/dialogues.json,460,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_1129a27129.json,0,DT01:Data Generate_subset_200/conv_1129a27129.json#0,scam,Data Generate_subset_200/conv_1129a27129.json,3884,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2aa0dcf32b.json,0,DT01:Data Generate_subset_200/conv_2aa0dcf32b.json#0,scam,Data Generate_subset_200/conv_2aa0dcf32b.json,2608,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_8e2e7c8358.json,0,DT01:Data Generate_subset_200/conv_8e2e7c8358.json#0,scam,Data Generate_subset_200/conv_8e2e7c8358.json,5464,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_566a153cab.json,0,DT01:Data Generate_subset_200/conv_566a153cab.json#0,non_scam,Data Generate_subset_200/conv_566a153cab.json,2145,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_f489f02125.json,0,DT01:Data Generate_subset_200/conv_f489f02125.json#0,non_scam,Data Generate_subset_200/conv_f489f02125.json,1988,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_01ef0e6073.json,0,DT01:Data Generate_subset_200/conv_01ef0e6073.json#0,scam,Data Generate_subset_200/conv_01ef0e6073.json,2376,KNOWN_ID,42
+DT01,Translation&Localization/subset_real.json,48,DT01:Translation&Localization/subset_real.json#48,non_scam,subset_real.json,415,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT01,Data Generate_subset_200/conv_3ea5903030.json,0,DT01:Data Generate_subset_200/conv_3ea5903030.json#0,non_scam,Data Generate_subset_200/conv_3ea5903030.json,2383,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_99494ed059.json,0,DT01:Data Generate_subset_200/conv_99494ed059.json#0,non_scam,Data Generate_subset_200/conv_99494ed059.json,861,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b84a111940.json,0,DT01:Data Generate_subset_200/conv_b84a111940.json#0,non_scam,Data Generate_subset_200/conv_b84a111940.json,2209,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_570303105f.json,0,DT01:Data Generate_subset_200/conv_570303105f.json#0,non_scam,Data Generate_subset_200/conv_570303105f.json,1294,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_0cf5bd403c.json,0,DT01:Data Generate_subset_200/conv_0cf5bd403c.json#0,scam,Data Generate_subset_200/conv_0cf5bd403c.json,4908,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_b56ddc7ec8.json,0,DT01:Data Generate_subset_200/conv_b56ddc7ec8.json#0,non_scam,Data Generate_subset_200/conv_b56ddc7ec8.json,1713,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_bbd24b6d9d.json,0,DT01:Data Generate_subset_200/conv_bbd24b6d9d.json#0,scam,Data Generate_subset_200/conv_bbd24b6d9d.json,2552,KNOWN_ID,42
+DT01,Translation&Localization/gendata/Lừa đảo đầu tư tiền ảo/core.json,0,DT01:Translation&Localization/gendata/Lừa đảo đầu tư tiền ảo/core.json#0,unknown,gendata/Lừa đảo đầu tư tiền ảo/core.json,3204,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_679eb06511.json,0,DT01:Data Generate_subset_200/conv_679eb06511.json#0,scam,Data Generate_subset_200/conv_679eb06511.json,3092,KNOWN_ID,42
+DT01,Translation&Localization/translate/tele28k_harmless_translate.json,8203,DT01:Translation&Localization/translate/tele28k_harmless_translate.json#8203,non_scam,tele28k_harmless.json,505,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_1458a1b548.json,0,DT01:Data Generate_subset_200/conv_1458a1b548.json#0,scam,Data Generate_subset_200/conv_1458a1b548.json,3793,KNOWN_ID,42
+DT01,Translation&Localization/translate/bothbosu_translate.json,254,DT01:Translation&Localization/translate/bothbosu_translate.json#254,scam,bothbosu.json,512,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_9797e7b7dd.json,0,DT01:Data Generate_subset_200/conv_9797e7b7dd.json#0,scam,Data Generate_subset_200/conv_9797e7b7dd.json,5207,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_2344ea1e73.json,0,DT01:Data Generate_subset_200/conv_2344ea1e73.json#0,non_scam,Data Generate_subset_200/conv_2344ea1e73.json,1870,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_26fe779cf0.json,0,DT01:Data Generate_subset_200/conv_26fe779cf0.json#0,scam,Data Generate_subset_200/conv_26fe779cf0.json,4750,KNOWN_ID,42
+DT01,Translation&Localization/raw/TeleAntiFraud-28k/scam.json,2399,DT01:Translation&Localization/raw/TeleAntiFraud-28k/scam.json#2399,scam,TeleAntiFraud-28k/scam.json,503,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_ec7b9526a6.json,0,DT01:Data Generate_subset_200/conv_ec7b9526a6.json#0,scam,Data Generate_subset_200/conv_ec7b9526a6.json,4671,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_90edd03655.json,0,DT01:Data Generate_subset_200/conv_90edd03655.json#0,non_scam,Data Generate_subset_200/conv_90edd03655.json,4644,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_de58b0f26c.json,0,DT01:Data Generate_subset_200/conv_de58b0f26c.json#0,scam,Data Generate_subset_200/conv_de58b0f26c.json,2194,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_72cdb09a20.json,0,DT01:Data Generate_subset_200/conv_72cdb09a20.json#0,non_scam,Data Generate_subset_200/conv_72cdb09a20.json,1404,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_4b7df4a01c.json,0,DT01:Data Generate_subset_200/conv_4b7df4a01c.json#0,scam,Data Generate_subset_200/conv_4b7df4a01c.json,1609,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_a8ed4d9348.json,0,DT01:Data Generate_subset_200/conv_a8ed4d9348.json#0,non_scam,Data Generate_subset_200/conv_a8ed4d9348.json,2986,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_7168f813c1.json,0,DT01:Data Generate_subset_200/conv_7168f813c1.json#0,non_scam,Data Generate_subset_200/conv_7168f813c1.json,1432,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_9b653ad30a.json,0,DT01:Data Generate_subset_200/conv_9b653ad30a.json#0,non_scam,Data Generate_subset_200/conv_9b653ad30a.json,3037,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_80b42b2dd0.json,0,DT01:Data Generate_subset_200/conv_80b42b2dd0.json#0,non_scam,Data Generate_subset_200/conv_80b42b2dd0.json,1462,KNOWN_ID,42
+DT01,Data Generate_subset_200/conv_23812f79ef.json,0,DT01:Data Generate_subset_200/conv_23812f79ef.json#0,scam,Data Generate_subset_200/conv_23812f79ef.json,2554,KNOWN_ID,42
+DT01,Translation&Localization/localization/tele28k_scam.json,1254,DT01:Translation&Localization/localization/tele28k_scam.json#1254,unknown,tele28k_scam.json,877,KNOWN_ID,42
+DT02,scam-dialogues-train-text.json,311,DT02:scam-dialogues-train-text.json#311,non_scam,scam-dialogues-train-text.json,2437,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2637,DT02:scam-dialogues-train-text.json#2637,scam,scam-dialogues-train-text.json,1647,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,588,DT02:scam-dialogues-train-text.json#588,non_scam,scam-dialogues-train-text.json,2183,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3535,DT02:scam-dialogues-train-text.json#3535,scam,scam-dialogues-train-text.json,3624,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3242,DT02:scam-dialogues-train-text.json#3242,scam,scam-dialogues-train-text.json,2234,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,743,DT02:scam-dialogues-train-text.json#743,non_scam,scam-dialogues-train-text.json,1108,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1723,DT02:scam-dialogues-train-text.json#1723,non_scam,scam-dialogues-train-text.json,1529,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1875,DT02:scam-dialogues-train-text.json#1875,scam,scam-dialogues-train-text.json,1167,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1553,DT02:scam-dialogues-train-text.json#1553,non_scam,scam-dialogues-train-text.json,1596,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2911,DT02:scam-dialogues-train-text.json#2911,scam,scam-dialogues-train-text.json,1110,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1589,DT02:scam-dialogues-train-text.json#1589,non_scam,scam-dialogues-train-text.json,1171,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1902,DT02:scam-dialogues-train-text.json#1902,scam,scam-dialogues-train-text.json,2074,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3786,DT02:scam-dialogues-train-text.json#3786,scam,scam-dialogues-train-text.json,4026,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2664,DT02:scam-dialogues-train-text.json#2664,scam,scam-dialogues-train-text.json,1501,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3434,DT02:scam-dialogues-train-text.json#3434,non_scam,scam-dialogues-train-text.json,4277,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1550,DT02:scam-dialogues-train-text.json#1550,non_scam,scam-dialogues-train-text.json,1886,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3338,DT02:scam-dialogues-train-text.json#3338,non_scam,scam-dialogues-train-text.json,1221,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3663,DT02:scam-dialogues-train-text.json#3663,scam,scam-dialogues-train-text.json,1579,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3368,DT02:scam-dialogues-train-text.json#3368,non_scam,scam-dialogues-train-text.json,7348,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,879,DT02:scam-dialogues-train-text.json#879,scam,scam-dialogues-train-text.json,2014,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,604,DT02:scam-dialogues-train-text.json#604,non_scam,scam-dialogues-train-text.json,1878,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,111,DT02:scam-dialogues-train-text.json#111,non_scam,scam-dialogues-train-text.json,473,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2153,DT02:scam-dialogues-train-text.json#2153,scam,scam-dialogues-train-text.json,4307,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3186,DT02:scam-dialogues-train-text.json#3186,scam,scam-dialogues-train-text.json,1047,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1254,DT02:scam-dialogues-train-text.json#1254,scam,scam-dialogues-train-text.json,1085,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2481,DT02:scam-dialogues-train-text.json#2481,scam,scam-dialogues-train-text.json,1748,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,518,DT02:scam-dialogues-train-text.json#518,non_scam,scam-dialogues-train-text.json,3093,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1283,DT02:scam-dialogues-train-text.json#1283,scam,scam-dialogues-train-text.json,1523,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1075,DT02:scam-dialogues-train-text.json#1075,non_scam,scam-dialogues-train-text.json,891,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,600,DT02:scam-dialogues-train-text.json#600,non_scam,scam-dialogues-train-text.json,1591,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3643,DT02:scam-dialogues-train-text.json#3643,scam,scam-dialogues-train-text.json,5277,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,478,DT02:scam-dialogues-train-text.json#478,non_scam,scam-dialogues-train-text.json,1729,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,107,DT02:scam-dialogues-train-text.json#107,non_scam,scam-dialogues-train-text.json,439,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2515,DT02:scam-dialogues-train-text.json#2515,scam,scam-dialogues-train-text.json,1470,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1772,DT02:scam-dialogues-train-text.json#1772,non_scam,scam-dialogues-train-text.json,1356,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3402,DT02:scam-dialogues-train-text.json#3402,non_scam,scam-dialogues-train-text.json,2200,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2266,DT02:scam-dialogues-train-text.json#2266,scam,scam-dialogues-train-text.json,3153,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3415,DT02:scam-dialogues-train-text.json#3415,non_scam,scam-dialogues-train-text.json,6843,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2429,DT02:scam-dialogues-train-text.json#2429,scam,scam-dialogues-train-text.json,1756,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1975,DT02:scam-dialogues-train-text.json#1975,scam,scam-dialogues-train-text.json,1001,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2383,DT02:scam-dialogues-train-text.json#2383,scam,scam-dialogues-train-text.json,2096,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2028,DT02:scam-dialogues-train-text.json#2028,scam,scam-dialogues-train-text.json,954,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2676,DT02:scam-dialogues-train-text.json#2676,scam,scam-dialogues-train-text.json,1648,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,643,DT02:scam-dialogues-train-text.json#643,non_scam,scam-dialogues-train-text.json,1679,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,116,DT02:scam-dialogues-train-text.json#116,non_scam,scam-dialogues-train-text.json,445,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3527,DT02:scam-dialogues-train-text.json#3527,scam,scam-dialogues-train-text.json,6409,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1738,DT02:scam-dialogues-train-text.json#1738,non_scam,scam-dialogues-train-text.json,1885,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,386,DT02:scam-dialogues-train-text.json#386,non_scam,scam-dialogues-train-text.json,2747,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3672,DT02:scam-dialogues-train-text.json#3672,scam,scam-dialogues-train-text.json,1548,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3821,DT02:scam-dialogues-train-text.json#3821,scam,scam-dialogues-train-text.json,2319,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3426,DT02:scam-dialogues-train-text.json#3426,non_scam,scam-dialogues-train-text.json,5832,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2924,DT02:scam-dialogues-train-text.json#2924,scam,scam-dialogues-train-text.json,1108,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,975,DT02:scam-dialogues-train-text.json#975,non_scam,scam-dialogues-train-text.json,611,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,594,DT02:scam-dialogues-train-text.json#594,non_scam,scam-dialogues-train-text.json,2211,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1155,DT02:scam-dialogues-train-text.json#1155,non_scam,scam-dialogues-train-text.json,1545,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1951,DT02:scam-dialogues-train-text.json#1951,scam,scam-dialogues-train-text.json,2018,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1674,DT02:scam-dialogues-train-text.json#1674,non_scam,scam-dialogues-train-text.json,1806,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,591,DT02:scam-dialogues-train-text.json#591,non_scam,scam-dialogues-train-text.json,2497,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1234,DT02:scam-dialogues-train-text.json#1234,scam,scam-dialogues-train-text.json,990,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,78,DT02:scam-dialogues-train-text.json#78,non_scam,scam-dialogues-train-text.json,411,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3187,DT02:scam-dialogues-train-text.json#3187,scam,scam-dialogues-train-text.json,1539,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1885,DT02:scam-dialogues-train-text.json#1885,scam,scam-dialogues-train-text.json,1767,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,432,DT02:scam-dialogues-train-text.json#432,non_scam,scam-dialogues-train-text.json,1541,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2374,DT02:scam-dialogues-train-text.json#2374,scam,scam-dialogues-train-text.json,2335,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3666,DT02:scam-dialogues-train-text.json#3666,scam,scam-dialogues-train-text.json,1792,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,699,DT02:scam-dialogues-train-text.json#699,non_scam,scam-dialogues-train-text.json,1338,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2408,DT02:scam-dialogues-train-text.json#2408,scam,scam-dialogues-train-text.json,1324,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,464,DT02:scam-dialogues-train-text.json#464,non_scam,scam-dialogues-train-text.json,2073,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3097,DT02:scam-dialogues-train-text.json#3097,scam,scam-dialogues-train-text.json,2427,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,563,DT02:scam-dialogues-train-text.json#563,non_scam,scam-dialogues-train-text.json,995,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3367,DT02:scam-dialogues-train-text.json#3367,non_scam,scam-dialogues-train-text.json,10309,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2759,DT02:scam-dialogues-train-text.json#2759,scam,scam-dialogues-train-text.json,982,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2208,DT02:scam-dialogues-train-text.json#2208,scam,scam-dialogues-train-text.json,2904,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2609,DT02:scam-dialogues-train-text.json#2609,scam,scam-dialogues-train-text.json,1351,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,827,DT02:scam-dialogues-train-text.json#827,non_scam,scam-dialogues-train-text.json,892,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1650,DT02:scam-dialogues-train-text.json#1650,non_scam,scam-dialogues-train-text.json,1722,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1277,DT02:scam-dialogues-train-text.json#1277,scam,scam-dialogues-train-text.json,1046,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,398,DT02:scam-dialogues-train-text.json#398,non_scam,scam-dialogues-train-text.json,2621,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3043,DT02:scam-dialogues-train-text.json#3043,scam,scam-dialogues-train-text.json,2073,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1139,DT02:scam-dialogues-train-text.json#1139,non_scam,scam-dialogues-train-text.json,1560,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,253,DT02:scam-dialogues-train-text.json#253,non_scam,scam-dialogues-train-text.json,1122,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1932,DT02:scam-dialogues-train-text.json#1932,scam,scam-dialogues-train-text.json,1377,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2853,DT02:scam-dialogues-train-text.json#2853,scam,scam-dialogues-train-text.json,1159,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1678,DT02:scam-dialogues-train-text.json#1678,non_scam,scam-dialogues-train-text.json,1558,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3380,DT02:scam-dialogues-train-text.json#3380,non_scam,scam-dialogues-train-text.json,1857,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1320,DT02:scam-dialogues-train-text.json#1320,scam,scam-dialogues-train-text.json,2204,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3708,DT02:scam-dialogues-train-text.json#3708,scam,scam-dialogues-train-text.json,2485,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3291,DT02:scam-dialogues-train-text.json#3291,non_scam,scam-dialogues-train-text.json,2922,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2508,DT02:scam-dialogues-train-text.json#2508,scam,scam-dialogues-train-text.json,1099,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3213,DT02:scam-dialogues-train-text.json#3213,scam,scam-dialogues-train-text.json,1579,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3119,DT02:scam-dialogues-train-text.json#3119,scam,scam-dialogues-train-text.json,2060,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1500,DT02:scam-dialogues-train-text.json#1500,non_scam,scam-dialogues-train-text.json,2141,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,348,DT02:scam-dialogues-train-text.json#348,non_scam,scam-dialogues-train-text.json,2314,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1856,DT02:scam-dialogues-train-text.json#1856,non_scam,scam-dialogues-train-text.json,746,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1769,DT02:scam-dialogues-train-text.json#1769,non_scam,scam-dialogues-train-text.json,1278,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3709,DT02:scam-dialogues-train-text.json#3709,scam,scam-dialogues-train-text.json,2771,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,670,DT02:scam-dialogues-train-text.json#670,non_scam,scam-dialogues-train-text.json,1499,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,488,DT02:scam-dialogues-train-text.json#488,non_scam,scam-dialogues-train-text.json,3407,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2539,DT02:scam-dialogues-train-text.json#2539,scam,scam-dialogues-train-text.json,988,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3837,DT02:scam-dialogues-train-text.json#3837,scam,scam-dialogues-train-text.json,6087,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,184,DT02:scam-dialogues-train-text.json#184,non_scam,scam-dialogues-train-text.json,332,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2788,DT02:scam-dialogues-train-text.json#2788,scam,scam-dialogues-train-text.json,2071,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2749,DT02:scam-dialogues-train-text.json#2749,scam,scam-dialogues-train-text.json,1342,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,613,DT02:scam-dialogues-train-text.json#613,non_scam,scam-dialogues-train-text.json,1795,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1661,DT02:scam-dialogues-train-text.json#1661,non_scam,scam-dialogues-train-text.json,1403,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,558,DT02:scam-dialogues-train-text.json#558,non_scam,scam-dialogues-train-text.json,2785,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1248,DT02:scam-dialogues-train-text.json#1248,scam,scam-dialogues-train-text.json,1573,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1852,DT02:scam-dialogues-train-text.json#1852,non_scam,scam-dialogues-train-text.json,872,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1181,DT02:scam-dialogues-train-text.json#1181,non_scam,scam-dialogues-train-text.json,1745,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2554,DT02:scam-dialogues-train-text.json#2554,scam,scam-dialogues-train-text.json,978,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,889,DT02:scam-dialogues-train-text.json#889,scam,scam-dialogues-train-text.json,2262,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2204,DT02:scam-dialogues-train-text.json#2204,scam,scam-dialogues-train-text.json,7059,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1290,DT02:scam-dialogues-train-text.json#1290,scam,scam-dialogues-train-text.json,1007,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,886,DT02:scam-dialogues-train-text.json#886,scam,scam-dialogues-train-text.json,2159,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,635,DT02:scam-dialogues-train-text.json#635,non_scam,scam-dialogues-train-text.json,1720,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,353,DT02:scam-dialogues-train-text.json#353,non_scam,scam-dialogues-train-text.json,2713,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1423,DT02:scam-dialogues-train-text.json#1423,non_scam,scam-dialogues-train-text.json,861,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1275,DT02:scam-dialogues-train-text.json#1275,scam,scam-dialogues-train-text.json,1517,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2829,DT02:scam-dialogues-train-text.json#2829,scam,scam-dialogues-train-text.json,2392,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,539,DT02:scam-dialogues-train-text.json#539,non_scam,scam-dialogues-train-text.json,1228,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2146,DT02:scam-dialogues-train-text.json#2146,scam,scam-dialogues-train-text.json,3207,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1330,DT02:scam-dialogues-train-text.json#1330,scam,scam-dialogues-train-text.json,2122,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1556,DT02:scam-dialogues-train-text.json#1556,non_scam,scam-dialogues-train-text.json,1735,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,962,DT02:scam-dialogues-train-text.json#962,non_scam,scam-dialogues-train-text.json,1386,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2945,DT02:scam-dialogues-train-text.json#2945,scam,scam-dialogues-train-text.json,1119,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1799,DT02:scam-dialogues-train-text.json#1799,non_scam,scam-dialogues-train-text.json,1080,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1270,DT02:scam-dialogues-train-text.json#1270,scam,scam-dialogues-train-text.json,1200,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3385,DT02:scam-dialogues-train-text.json#3385,non_scam,scam-dialogues-train-text.json,3517,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3676,DT02:scam-dialogues-train-text.json#3676,scam,scam-dialogues-train-text.json,8652,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1432,DT02:scam-dialogues-train-text.json#1432,non_scam,scam-dialogues-train-text.json,995,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2370,DT02:scam-dialogues-train-text.json#2370,scam,scam-dialogues-train-text.json,1739,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1279,DT02:scam-dialogues-train-text.json#1279,scam,scam-dialogues-train-text.json,1410,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1757,DT02:scam-dialogues-train-text.json#1757,non_scam,scam-dialogues-train-text.json,1947,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1679,DT02:scam-dialogues-train-text.json#1679,non_scam,scam-dialogues-train-text.json,1379,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2819,DT02:scam-dialogues-train-text.json#2819,scam,scam-dialogues-train-text.json,1098,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3411,DT02:scam-dialogues-train-text.json#3411,non_scam,scam-dialogues-train-text.json,2315,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1517,DT02:scam-dialogues-train-text.json#1517,non_scam,scam-dialogues-train-text.json,1478,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2683,DT02:scam-dialogues-train-text.json#2683,scam,scam-dialogues-train-text.json,1696,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1198,DT02:scam-dialogues-train-text.json#1198,scam,scam-dialogues-train-text.json,1153,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,841,DT02:scam-dialogues-train-text.json#841,non_scam,scam-dialogues-train-text.json,1023,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1687,DT02:scam-dialogues-train-text.json#1687,non_scam,scam-dialogues-train-text.json,1812,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,358,DT02:scam-dialogues-train-text.json#358,non_scam,scam-dialogues-train-text.json,2592,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1928,DT02:scam-dialogues-train-text.json#1928,scam,scam-dialogues-train-text.json,2506,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2404,DT02:scam-dialogues-train-text.json#2404,scam,scam-dialogues-train-text.json,1900,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1284,DT02:scam-dialogues-train-text.json#1284,scam,scam-dialogues-train-text.json,1216,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2973,DT02:scam-dialogues-train-text.json#2973,scam,scam-dialogues-train-text.json,2270,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3417,DT02:scam-dialogues-train-text.json#3417,non_scam,scam-dialogues-train-text.json,5483,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2628,DT02:scam-dialogues-train-text.json#2628,scam,scam-dialogues-train-text.json,969,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,559,DT02:scam-dialogues-train-text.json#559,non_scam,scam-dialogues-train-text.json,1808,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,783,DT02:scam-dialogues-train-text.json#783,non_scam,scam-dialogues-train-text.json,1010,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2846,DT02:scam-dialogues-train-text.json#2846,scam,scam-dialogues-train-text.json,2350,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,43,DT02:scam-dialogues-train-text.json#43,non_scam,scam-dialogues-train-text.json,1543,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3381,DT02:scam-dialogues-train-text.json#3381,non_scam,scam-dialogues-train-text.json,1770,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3657,DT02:scam-dialogues-train-text.json#3657,scam,scam-dialogues-train-text.json,2394,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2006,DT02:scam-dialogues-train-text.json#2006,scam,scam-dialogues-train-text.json,1064,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1627,DT02:scam-dialogues-train-text.json#1627,non_scam,scam-dialogues-train-text.json,1443,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,794,DT02:scam-dialogues-train-text.json#794,non_scam,scam-dialogues-train-text.json,1107,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3156,DT02:scam-dialogues-train-text.json#3156,scam,scam-dialogues-train-text.json,1893,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2608,DT02:scam-dialogues-train-text.json#2608,scam,scam-dialogues-train-text.json,1399,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,511,DT02:scam-dialogues-train-text.json#511,non_scam,scam-dialogues-train-text.json,2591,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,881,DT02:scam-dialogues-train-text.json#881,scam,scam-dialogues-train-text.json,2260,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1326,DT02:scam-dialogues-train-text.json#1326,scam,scam-dialogues-train-text.json,1336,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,359,DT02:scam-dialogues-train-text.json#359,non_scam,scam-dialogues-train-text.json,1946,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3794,DT02:scam-dialogues-train-text.json#3794,scam,scam-dialogues-train-text.json,6688,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2512,DT02:scam-dialogues-train-text.json#2512,scam,scam-dialogues-train-text.json,1164,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,550,DT02:scam-dialogues-train-text.json#550,non_scam,scam-dialogues-train-text.json,2580,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,945,DT02:scam-dialogues-train-text.json#945,non_scam,scam-dialogues-train-text.json,1114,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,259,DT02:scam-dialogues-train-text.json#259,non_scam,scam-dialogues-train-text.json,1245,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3145,DT02:scam-dialogues-train-text.json#3145,scam,scam-dialogues-train-text.json,2285,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2916,DT02:scam-dialogues-train-text.json#2916,scam,scam-dialogues-train-text.json,1224,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2537,DT02:scam-dialogues-train-text.json#2537,scam,scam-dialogues-train-text.json,988,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3066,DT02:scam-dialogues-train-text.json#3066,scam,scam-dialogues-train-text.json,1853,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1564,DT02:scam-dialogues-train-text.json#1564,non_scam,scam-dialogues-train-text.json,1755,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1601,DT02:scam-dialogues-train-text.json#1601,non_scam,scam-dialogues-train-text.json,1399,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,788,DT02:scam-dialogues-train-text.json#788,non_scam,scam-dialogues-train-text.json,364,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,507,DT02:scam-dialogues-train-text.json#507,non_scam,scam-dialogues-train-text.json,3053,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,785,DT02:scam-dialogues-train-text.json#785,non_scam,scam-dialogues-train-text.json,970,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1753,DT02:scam-dialogues-train-text.json#1753,non_scam,scam-dialogues-train-text.json,1423,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3237,DT02:scam-dialogues-train-text.json#3237,scam,scam-dialogues-train-text.json,2521,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,422,DT02:scam-dialogues-train-text.json#422,non_scam,scam-dialogues-train-text.json,2374,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2060,DT02:scam-dialogues-train-text.json#2060,scam,scam-dialogues-train-text.json,1897,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1238,DT02:scam-dialogues-train-text.json#1238,scam,scam-dialogues-train-text.json,1657,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1644,DT02:scam-dialogues-train-text.json#1644,non_scam,scam-dialogues-train-text.json,1917,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2482,DT02:scam-dialogues-train-text.json#2482,scam,scam-dialogues-train-text.json,1058,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2242,DT02:scam-dialogues-train-text.json#2242,scam,scam-dialogues-train-text.json,11352,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,556,DT02:scam-dialogues-train-text.json#556,non_scam,scam-dialogues-train-text.json,2697,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2982,DT02:scam-dialogues-train-text.json#2982,scam,scam-dialogues-train-text.json,1609,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3496,DT02:scam-dialogues-train-text.json#3496,scam,scam-dialogues-train-text.json,2265,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1555,DT02:scam-dialogues-train-text.json#1555,non_scam,scam-dialogues-train-text.json,1683,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1545,DT02:scam-dialogues-train-text.json#1545,non_scam,scam-dialogues-train-text.json,1953,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3126,DT02:scam-dialogues-train-text.json#3126,scam,scam-dialogues-train-text.json,1110,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,128,DT02:scam-dialogues-train-text.json#128,non_scam,scam-dialogues-train-text.json,515,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2947,DT02:scam-dialogues-train-text.json#2947,scam,scam-dialogues-train-text.json,937,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1477,DT02:scam-dialogues-train-text.json#1477,non_scam,scam-dialogues-train-text.json,835,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3768,DT02:scam-dialogues-train-text.json#3768,scam,scam-dialogues-train-text.json,2167,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,673,DT02:scam-dialogues-train-text.json#673,non_scam,scam-dialogues-train-text.json,1731,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,3400,DT02:scam-dialogues-train-text.json#3400,non_scam,scam-dialogues-train-text.json,2962,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,1009,DT02:scam-dialogues-train-text.json#1009,non_scam,scam-dialogues-train-text.json,1508,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2933,DT02:scam-dialogues-train-text.json#2933,scam,scam-dialogues-train-text.json,1270,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT02,scam-dialogues-train-text.json,2102,DT02:scam-dialogues-train-text.json#2102,scam,scam-dialogues-train-text.json,2315,TEXT_PROXY_NOT_VERIFIED_INDEPENDENT,42
+DT03,augmented_expanded_scam_dataset.csv,10042,DT03:augmented_expanded_scam_dataset.csv#10042,non_scam,PhoFraudDetect_original,87,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4728,DT03:augmented_expanded_scam_dataset.csv#4728,non_scam,PhoFraudDetect_original,114,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6502,DT03:augmented_expanded_scam_dataset.csv#6502,scam,PhoFraudDetect_original,2212,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1558,DT03:augmented_expanded_scam_dataset.csv#1558,scam,PhoFraudDetect_original,69,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2019,DT03:augmented_expanded_scam_dataset.csv#2019,scam,PhoFraudDetect_original,109,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,326,DT03:augmented_expanded_scam_dataset.csv#326,scam,PhoFraudDetect_original,3606,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3214,DT03:augmented_expanded_scam_dataset.csv#3214,non_scam,PhoFraudDetect_original,3147,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,354,DT03:augmented_expanded_scam_dataset.csv#354,non_scam,PhoFraudDetect_original,3626,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4272,DT03:augmented_expanded_scam_dataset.csv#4272,non_scam,PhoFraudDetect_original,1664,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4524,DT03:augmented_expanded_scam_dataset.csv#4524,scam,PhoFraudDetect_original,125,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,786,DT03:augmented_expanded_scam_dataset.csv#786,non_scam,PhoFraudDetect_original,3393,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2407,DT03:augmented_expanded_scam_dataset.csv#2407,scam,PhoFraudDetect_original,3365,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6714,DT03:augmented_expanded_scam_dataset.csv#6714,scam,PhoFraudDetect_original,83,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1190,DT03:augmented_expanded_scam_dataset.csv#1190,non_scam,PhoFraudDetect_original,71,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9882,DT03:augmented_expanded_scam_dataset.csv#9882,scam,PhoFraudDetect_original,2024,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1018,DT03:augmented_expanded_scam_dataset.csv#1018,non_scam,PhoFraudDetect_original,2417,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6819,DT03:augmented_expanded_scam_dataset.csv#6819,non_scam,PhoFraudDetect_original,2838,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3900,DT03:augmented_expanded_scam_dataset.csv#3900,scam,PhoFraudDetect_original,3775,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6008,DT03:augmented_expanded_scam_dataset.csv#6008,non_scam,PhoFraudDetect_original,3613,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9260,DT03:augmented_expanded_scam_dataset.csv#9260,non_scam,PhoFraudDetect_original,996,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6990,DT03:augmented_expanded_scam_dataset.csv#6990,scam,PhoFraudDetect_original,89,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,324,DT03:augmented_expanded_scam_dataset.csv#324,non_scam,PhoFraudDetect_original,55,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3517,DT03:augmented_expanded_scam_dataset.csv#3517,scam,PhoFraudDetect_original,2829,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1296,DT03:augmented_expanded_scam_dataset.csv#1296,scam,PhoFraudDetect_original,95,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9987,DT03:augmented_expanded_scam_dataset.csv#9987,scam,PhoFraudDetect_original,3485,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,226,DT03:augmented_expanded_scam_dataset.csv#226,scam,PhoFraudDetect_original,108,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,14543,DT03:augmented_expanded_scam_dataset.csv#14543,non_scam,PhoFraudDetect_original,343,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9954,DT03:augmented_expanded_scam_dataset.csv#9954,scam,PhoFraudDetect_original,2073,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,154,DT03:augmented_expanded_scam_dataset.csv#154,non_scam,PhoFraudDetect_original,3312,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,201,DT03:augmented_expanded_scam_dataset.csv#201,non_scam,PhoFraudDetect_original,2883,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,13691,DT03:augmented_expanded_scam_dataset.csv#13691,scam,PhoFraudDetect_original,79,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2951,DT03:augmented_expanded_scam_dataset.csv#2951,non_scam,PhoFraudDetect_original,49,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4529,DT03:augmented_expanded_scam_dataset.csv#4529,scam,PhoFraudDetect_original,1815,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9904,DT03:augmented_expanded_scam_dataset.csv#9904,scam,PhoFraudDetect_original,3468,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,695,DT03:augmented_expanded_scam_dataset.csv#695,non_scam,PhoFraudDetect_original,484,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2481,DT03:augmented_expanded_scam_dataset.csv#2481,non_scam,PhoFraudDetect_original,52,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,878,DT03:augmented_expanded_scam_dataset.csv#878,non_scam,PhoFraudDetect_original,2164,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,599,DT03:augmented_expanded_scam_dataset.csv#599,scam,PhoFraudDetect_original,2415,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5206,DT03:augmented_expanded_scam_dataset.csv#5206,scam,PhoFraudDetect_original,89,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1023,DT03:augmented_expanded_scam_dataset.csv#1023,non_scam,PhoFraudDetect_original,3778,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6346,DT03:augmented_expanded_scam_dataset.csv#6346,scam,PhoFraudDetect_original,140,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2298,DT03:augmented_expanded_scam_dataset.csv#2298,non_scam,PhoFraudDetect_original,45,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7398,DT03:augmented_expanded_scam_dataset.csv#7398,non_scam,PhoFraudDetect_original,659,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1542,DT03:augmented_expanded_scam_dataset.csv#1542,scam,PhoFraudDetect_original,2421,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4459,DT03:augmented_expanded_scam_dataset.csv#4459,scam,PhoFraudDetect_original,76,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4421,DT03:augmented_expanded_scam_dataset.csv#4421,non_scam,PhoFraudDetect_original,2552,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,250,DT03:augmented_expanded_scam_dataset.csv#250,scam,PhoFraudDetect_original,3245,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1289,DT03:augmented_expanded_scam_dataset.csv#1289,non_scam,PhoFraudDetect_original,3506,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,438,DT03:augmented_expanded_scam_dataset.csv#438,scam,PhoFraudDetect_original,3580,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,365,DT03:augmented_expanded_scam_dataset.csv#365,scam,PhoFraudDetect_original,2619,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6970,DT03:augmented_expanded_scam_dataset.csv#6970,scam,PhoFraudDetect_original,94,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5582,DT03:augmented_expanded_scam_dataset.csv#5582,non_scam,PhoFraudDetect_original,3613,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10270,DT03:augmented_expanded_scam_dataset.csv#10270,non_scam,PhoFraudDetect_original,554,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1498,DT03:augmented_expanded_scam_dataset.csv#1498,non_scam,PhoFraudDetect_original,76,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4810,DT03:augmented_expanded_scam_dataset.csv#4810,non_scam,PhoFraudDetect_original,2097,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10801,DT03:augmented_expanded_scam_dataset.csv#10801,scam,PhoFraudDetect_original,77,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,8299,DT03:augmented_expanded_scam_dataset.csv#8299,scam,PhoFraudDetect_original,65,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1081,DT03:augmented_expanded_scam_dataset.csv#1081,non_scam,PhoFraudDetect_original,41,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2535,DT03:augmented_expanded_scam_dataset.csv#2535,scam,PhoFraudDetect_original,157,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5974,DT03:augmented_expanded_scam_dataset.csv#5974,non_scam,PhoFraudDetect_original,3798,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2153,DT03:augmented_expanded_scam_dataset.csv#2153,non_scam,PhoFraudDetect_original,1942,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,369,DT03:augmented_expanded_scam_dataset.csv#369,non_scam,PhoFraudDetect_original,2593,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1421,DT03:augmented_expanded_scam_dataset.csv#1421,scam,PhoFraudDetect_original,3297,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7620,DT03:augmented_expanded_scam_dataset.csv#7620,scam,PhoFraudDetect_original,2716,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,807,DT03:augmented_expanded_scam_dataset.csv#807,scam,PhoFraudDetect_original,2846,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,225,DT03:augmented_expanded_scam_dataset.csv#225,scam,PhoFraudDetect_original,71,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5,DT03:augmented_expanded_scam_dataset.csv#5,non_scam,PhoFraudDetect_original,3621,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9413,DT03:augmented_expanded_scam_dataset.csv#9413,scam,PhoFraudDetect_original,3282,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,873,DT03:augmented_expanded_scam_dataset.csv#873,scam,PhoFraudDetect_original,90,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9429,DT03:augmented_expanded_scam_dataset.csv#9429,non_scam,PhoFraudDetect_original,2542,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,12060,DT03:augmented_expanded_scam_dataset.csv#12060,non_scam,PhoFraudDetect_original,32,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1250,DT03:augmented_expanded_scam_dataset.csv#1250,non_scam,PhoFraudDetect_original,520,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,8840,DT03:augmented_expanded_scam_dataset.csv#8840,non_scam,PhoFraudDetect_original,2675,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7766,DT03:augmented_expanded_scam_dataset.csv#7766,scam,PhoFraudDetect_original,3600,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1454,DT03:augmented_expanded_scam_dataset.csv#1454,scam,PhoFraudDetect_original,2818,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7004,DT03:augmented_expanded_scam_dataset.csv#7004,non_scam,PhoFraudDetect_original,97,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3222,DT03:augmented_expanded_scam_dataset.csv#3222,scam,PhoFraudDetect_original,105,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7589,DT03:augmented_expanded_scam_dataset.csv#7589,non_scam,PhoFraudDetect_original,51,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10885,DT03:augmented_expanded_scam_dataset.csv#10885,scam,PhoFraudDetect_original,70,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5265,DT03:augmented_expanded_scam_dataset.csv#5265,non_scam,PhoFraudDetect_original,3695,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1761,DT03:augmented_expanded_scam_dataset.csv#1761,scam,PhoFraudDetect_original,3390,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7422,DT03:augmented_expanded_scam_dataset.csv#7422,scam,PhoFraudDetect_original,73,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1830,DT03:augmented_expanded_scam_dataset.csv#1830,non_scam,PhoFraudDetect_original,3630,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,544,DT03:augmented_expanded_scam_dataset.csv#544,non_scam,PhoFraudDetect_original,1973,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,22,DT03:augmented_expanded_scam_dataset.csv#22,non_scam,PhoFraudDetect_original,2490,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1240,DT03:augmented_expanded_scam_dataset.csv#1240,scam,PhoFraudDetect_original,110,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,924,DT03:augmented_expanded_scam_dataset.csv#924,non_scam,PhoFraudDetect_original,40,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2756,DT03:augmented_expanded_scam_dataset.csv#2756,scam,PhoFraudDetect_original,2488,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,11716,DT03:augmented_expanded_scam_dataset.csv#11716,scam,PhoFraudDetect_original,2518,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1935,DT03:augmented_expanded_scam_dataset.csv#1935,scam,PhoFraudDetect_original,57,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,252,DT03:augmented_expanded_scam_dataset.csv#252,non_scam,PhoFraudDetect_original,1231,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,8855,DT03:augmented_expanded_scam_dataset.csv#8855,non_scam,PhoFraudDetect_original,54,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1078,DT03:augmented_expanded_scam_dataset.csv#1078,non_scam,PhoFraudDetect_original,3508,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5677,DT03:augmented_expanded_scam_dataset.csv#5677,scam,PhoFraudDetect_original,3437,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4339,DT03:augmented_expanded_scam_dataset.csv#4339,scam,PhoFraudDetect_original,107,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,800,DT03:augmented_expanded_scam_dataset.csv#800,non_scam,PhoFraudDetect_original,2450,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1415,DT03:augmented_expanded_scam_dataset.csv#1415,scam,PhoFraudDetect_original,102,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5330,DT03:augmented_expanded_scam_dataset.csv#5330,non_scam,PhoFraudDetect_original,56,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2937,DT03:augmented_expanded_scam_dataset.csv#2937,non_scam,PhoFraudDetect_original,3400,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3500,DT03:augmented_expanded_scam_dataset.csv#3500,scam,PhoFraudDetect_original,2459,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3042,DT03:augmented_expanded_scam_dataset.csv#3042,non_scam,PhoFraudDetect_original,3121,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7346,DT03:augmented_expanded_scam_dataset.csv#7346,scam,PhoFraudDetect_original,76,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3457,DT03:augmented_expanded_scam_dataset.csv#3457,non_scam,PhoFraudDetect_original,589,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1664,DT03:augmented_expanded_scam_dataset.csv#1664,scam,PhoFraudDetect_original,3459,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,487,DT03:augmented_expanded_scam_dataset.csv#487,scam,PhoFraudDetect_original,121,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,381,DT03:augmented_expanded_scam_dataset.csv#381,non_scam,PhoFraudDetect_original,57,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7164,DT03:augmented_expanded_scam_dataset.csv#7164,non_scam,PhoFraudDetect_original,2760,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,184,DT03:augmented_expanded_scam_dataset.csv#184,non_scam,PhoFraudDetect_original,636,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2498,DT03:augmented_expanded_scam_dataset.csv#2498,scam,PhoFraudDetect_original,77,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3239,DT03:augmented_expanded_scam_dataset.csv#3239,scam,PhoFraudDetect_original,3302,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1292,DT03:augmented_expanded_scam_dataset.csv#1292,non_scam,PhoFraudDetect_original,3436,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,685,DT03:augmented_expanded_scam_dataset.csv#685,scam,PhoFraudDetect_original,2970,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3828,DT03:augmented_expanded_scam_dataset.csv#3828,non_scam,PhoFraudDetect_original,1678,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5446,DT03:augmented_expanded_scam_dataset.csv#5446,scam,PhoFraudDetect_original,114,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,351,DT03:augmented_expanded_scam_dataset.csv#351,non_scam,PhoFraudDetect_original,64,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2887,DT03:augmented_expanded_scam_dataset.csv#2887,scam,PhoFraudDetect_original,3501,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9425,DT03:augmented_expanded_scam_dataset.csv#9425,scam,PhoFraudDetect_original,2986,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2576,DT03:augmented_expanded_scam_dataset.csv#2576,non_scam,PhoFraudDetect_original,3337,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2486,DT03:augmented_expanded_scam_dataset.csv#2486,scam,PhoFraudDetect_original,89,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9846,DT03:augmented_expanded_scam_dataset.csv#9846,non_scam,PhoFraudDetect_original,2684,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1770,DT03:augmented_expanded_scam_dataset.csv#1770,non_scam,PhoFraudDetect_original,2292,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1773,DT03:augmented_expanded_scam_dataset.csv#1773,scam,PhoFraudDetect_original,71,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2641,DT03:augmented_expanded_scam_dataset.csv#2641,scam,PhoFraudDetect_original,2741,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,87,DT03:augmented_expanded_scam_dataset.csv#87,scam,PhoFraudDetect_original,3455,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,757,DT03:augmented_expanded_scam_dataset.csv#757,non_scam,PhoFraudDetect_original,3515,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,12974,DT03:augmented_expanded_scam_dataset.csv#12974,scam,PhoFraudDetect_original,125,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1000,DT03:augmented_expanded_scam_dataset.csv#1000,non_scam,PhoFraudDetect_original,66,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2836,DT03:augmented_expanded_scam_dataset.csv#2836,non_scam,PhoFraudDetect_original,1764,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5920,DT03:augmented_expanded_scam_dataset.csv#5920,non_scam,PhoFraudDetect_original,2203,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3752,DT03:augmented_expanded_scam_dataset.csv#3752,non_scam,PhoFraudDetect_original,3566,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1832,DT03:augmented_expanded_scam_dataset.csv#1832,scam,PhoFraudDetect_original,85,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1703,DT03:augmented_expanded_scam_dataset.csv#1703,scam,PhoFraudDetect_original,3381,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,697,DT03:augmented_expanded_scam_dataset.csv#697,non_scam,PhoFraudDetect_original,111,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2272,DT03:augmented_expanded_scam_dataset.csv#2272,non_scam,PhoFraudDetect_original,80,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7800,DT03:augmented_expanded_scam_dataset.csv#7800,scam,PhoFraudDetect_original,99,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,392,DT03:augmented_expanded_scam_dataset.csv#392,scam,PhoFraudDetect_original,2312,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2355,DT03:augmented_expanded_scam_dataset.csv#2355,non_scam,PhoFraudDetect_original,3407,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,11847,DT03:augmented_expanded_scam_dataset.csv#11847,scam,PhoFraudDetect_original,2456,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9777,DT03:augmented_expanded_scam_dataset.csv#9777,non_scam,PhoFraudDetect_original,1889,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3508,DT03:augmented_expanded_scam_dataset.csv#3508,non_scam,PhoFraudDetect_original,3158,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1426,DT03:augmented_expanded_scam_dataset.csv#1426,scam,PhoFraudDetect_original,3266,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1775,DT03:augmented_expanded_scam_dataset.csv#1775,scam,PhoFraudDetect_original,83,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6093,DT03:augmented_expanded_scam_dataset.csv#6093,scam,PhoFraudDetect_original,187,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2363,DT03:augmented_expanded_scam_dataset.csv#2363,non_scam,PhoFraudDetect_original,63,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4146,DT03:augmented_expanded_scam_dataset.csv#4146,non_scam,PhoFraudDetect_original,1990,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,638,DT03:augmented_expanded_scam_dataset.csv#638,non_scam,PhoFraudDetect_original,3626,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3832,DT03:augmented_expanded_scam_dataset.csv#3832,non_scam,PhoFraudDetect_original,2464,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4606,DT03:augmented_expanded_scam_dataset.csv#4606,scam,PhoFraudDetect_original,73,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6781,DT03:augmented_expanded_scam_dataset.csv#6781,non_scam,PhoFraudDetect_original,57,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1158,DT03:augmented_expanded_scam_dataset.csv#1158,scam,PhoFraudDetect_original,2670,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,783,DT03:augmented_expanded_scam_dataset.csv#783,scam,PhoFraudDetect_original,127,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,782,DT03:augmented_expanded_scam_dataset.csv#782,scam,PhoFraudDetect_original,3447,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,12476,DT03:augmented_expanded_scam_dataset.csv#12476,scam,PhoFraudDetect_original,3532,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9101,DT03:augmented_expanded_scam_dataset.csv#9101,scam,PhoFraudDetect_original,2338,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,474,DT03:augmented_expanded_scam_dataset.csv#474,non_scam,PhoFraudDetect_original,3062,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,11649,DT03:augmented_expanded_scam_dataset.csv#11649,scam,PhoFraudDetect_original,86,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10880,DT03:augmented_expanded_scam_dataset.csv#10880,scam,PhoFraudDetect_original,90,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9136,DT03:augmented_expanded_scam_dataset.csv#9136,non_scam,PhoFraudDetect_original,48,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1317,DT03:augmented_expanded_scam_dataset.csv#1317,non_scam,PhoFraudDetect_original,104,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3997,DT03:augmented_expanded_scam_dataset.csv#3997,non_scam,PhoFraudDetect_original,3546,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2760,DT03:augmented_expanded_scam_dataset.csv#2760,scam,PhoFraudDetect_original,2664,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1354,DT03:augmented_expanded_scam_dataset.csv#1354,non_scam,PhoFraudDetect_original,3490,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,331,DT03:augmented_expanded_scam_dataset.csv#331,non_scam,PhoFraudDetect_original,78,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5585,DT03:augmented_expanded_scam_dataset.csv#5585,scam,PhoFraudDetect_original,64,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,12601,DT03:augmented_expanded_scam_dataset.csv#12601,non_scam,PhoFraudDetect_original,827,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1958,DT03:augmented_expanded_scam_dataset.csv#1958,non_scam,PhoFraudDetect_original,2517,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5296,DT03:augmented_expanded_scam_dataset.csv#5296,scam,PhoFraudDetect_original,98,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2151,DT03:augmented_expanded_scam_dataset.csv#2151,scam,PhoFraudDetect_original,3365,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,98,DT03:augmented_expanded_scam_dataset.csv#98,scam,PhoFraudDetect_original,103,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9906,DT03:augmented_expanded_scam_dataset.csv#9906,scam,PhoFraudDetect_original,3396,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10889,DT03:augmented_expanded_scam_dataset.csv#10889,scam,PhoFraudDetect_original,2743,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7984,DT03:augmented_expanded_scam_dataset.csv#7984,non_scam,PhoFraudDetect_original,89,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10521,DT03:augmented_expanded_scam_dataset.csv#10521,non_scam,PhoFraudDetect_original,1975,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,394,DT03:augmented_expanded_scam_dataset.csv#394,non_scam,PhoFraudDetect_original,3559,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7185,DT03:augmented_expanded_scam_dataset.csv#7185,scam,PhoFraudDetect_original,79,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,5903,DT03:augmented_expanded_scam_dataset.csv#5903,non_scam,PhoFraudDetect_original,2353,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,3415,DT03:augmented_expanded_scam_dataset.csv#3415,non_scam,PhoFraudDetect_original,2656,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4297,DT03:augmented_expanded_scam_dataset.csv#4297,scam,PhoFraudDetect_original,69,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4581,DT03:augmented_expanded_scam_dataset.csv#4581,non_scam,PhoFraudDetect_original,3526,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,7527,DT03:augmented_expanded_scam_dataset.csv#7527,scam,PhoFraudDetect_original,112,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,563,DT03:augmented_expanded_scam_dataset.csv#563,non_scam,PhoFraudDetect_original,103,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1937,DT03:augmented_expanded_scam_dataset.csv#1937,scam,PhoFraudDetect_original,2392,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2056,DT03:augmented_expanded_scam_dataset.csv#2056,non_scam,PhoFraudDetect_original,61,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1640,DT03:augmented_expanded_scam_dataset.csv#1640,scam,PhoFraudDetect_original,3780,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,101,DT03:augmented_expanded_scam_dataset.csv#101,scam,PhoFraudDetect_original,2899,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4194,DT03:augmented_expanded_scam_dataset.csv#4194,scam,PhoFraudDetect_original,3427,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9441,DT03:augmented_expanded_scam_dataset.csv#9441,non_scam,PhoFraudDetect_original,2274,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10166,DT03:augmented_expanded_scam_dataset.csv#10166,scam,PhoFraudDetect_original,108,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6653,DT03:augmented_expanded_scam_dataset.csv#6653,scam,PhoFraudDetect_original,89,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,687,DT03:augmented_expanded_scam_dataset.csv#687,non_scam,PhoFraudDetect_original,574,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,10398,DT03:augmented_expanded_scam_dataset.csv#10398,non_scam,PhoFraudDetect_original,61,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2947,DT03:augmented_expanded_scam_dataset.csv#2947,non_scam,PhoFraudDetect_original,3501,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2094,DT03:augmented_expanded_scam_dataset.csv#2094,scam,PhoFraudDetect_original,3580,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,9321,DT03:augmented_expanded_scam_dataset.csv#9321,scam,PhoFraudDetect_original,76,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2416,DT03:augmented_expanded_scam_dataset.csv#2416,scam,PhoFraudDetect_original,2766,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,2172,DT03:augmented_expanded_scam_dataset.csv#2172,non_scam,PhoFraudDetect_original,3401,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,1274,DT03:augmented_expanded_scam_dataset.csv#1274,scam,PhoFraudDetect_original,132,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,13647,DT03:augmented_expanded_scam_dataset.csv#13647,non_scam,PhoFraudDetect_original,48,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,4106,DT03:augmented_expanded_scam_dataset.csv#4106,non_scam,PhoFraudDetect_original,1902,KNOWN_ID,42
+DT03,augmented_expanded_scam_dataset.csv,6385,DT03:augmented_expanded_scam_dataset.csv#6385,non_scam,PhoFraudDetect_original,3072,KNOWN_ID,42

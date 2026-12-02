@@ -1,0 +1,15 @@
+﻿left,right,method,count,unit,scope,threshold
+DS01,DS01,exact,87,duplicate_excess,ALL_LOCAL_RECORDS,1
+DB03,DT01,exact,55056,shared_text_hashes,ALL_LOCAL_RECORDS,1
+DB03,DB03,exact,9780,duplicate_excess,ALL_LOCAL_RECORDS,1
+DT01,DT01,exact,9780,duplicate_excess,ALL_LOCAL_RECORDS,1
+DT02,DT02,exact,3,duplicate_excess,ALL_LOCAL_RECORDS,1
+DT03,DT03,exact,6315,duplicate_excess,ALL_LOCAL_RECORDS,1
+DB04,DB04,exact,144,duplicate_excess,ALL_LOCAL_RECORDS,1
+DS01,DS01,normalized,87,duplicate_excess,ALL_LOCAL_RECORDS,1
+DB03,DT01,normalized,54984,shared_text_hashes,ALL_LOCAL_RECORDS,1
+DB03,DB03,normalized,9852,duplicate_excess,ALL_LOCAL_RECORDS,1
+DT01,DT01,normalized,9852,duplicate_excess,ALL_LOCAL_RECORDS,1
+DT02,DT02,normalized,3,duplicate_excess,ALL_LOCAL_RECORDS,1
+DT03,DT03,normalized,6332,duplicate_excess,ALL_LOCAL_RECORDS,1
+DB04,DB04,normalized,145,duplicate_excess,ALL_LOCAL_RECORDS,1

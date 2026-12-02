@@ -1,0 +1,5 @@
+from common import *
+def readcsv(name):return list(csv.DictReader((ROOT/'results'/name).open(encoding='utf-8-sig')))
+leaks=readcsv('leakage_analysis.csv');prefix=readcsv('prefix_leakage_candidates.csv');dup=readcsv('duplicate_analysis.csv')
+summary={'exact_normalized_split_evidence_rows':dict(Counter((r['dataset']+' / '+r['method']) for r in leaks)),'csid_prefix_containment_pairs':len(prefix),'csid_prefix_affected_unique_records':len(set(x for r in prefix for x in [r['left'],r['right']])),'csid_prefix_pairs_by_split':dict(Counter(' | '.join(sorted([r['left'].split('#')[0],r['right'].split('#')[0]])) for r in prefix)),'note':'pair count is not number of unique source calls; prefix identity is strong candidate evidence, shared generic openings alone were not matched','cross_dataset_normalized':[{k:r[k] for k in ['left','right','count','unit']} for r in dup if r['method']=='normalized' and r['left']!=r['right']]}
+dump('results/leakage_summary.json',summary);print(json.dumps(summary,ensure_ascii=False,indent=2))

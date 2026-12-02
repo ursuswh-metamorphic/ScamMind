@@ -1,0 +1,68 @@
+task_SA_dev.json 2271
+label [('non_vishing', 1138), ('vishing', 1133)]
+vishing [('non_vishing', 1138), ('vishing', 1133)]
+source [('voice_phishing', 1133), ('real_crime_investigator', 481), ('counselor', 349), ('national', 308)]
+outputkeys Counter({('label',): 1138, ('label', 'next_utterance', 'rationale'): 1133})
+task_SA_test.json 2272
+label [('vishing', 1136), ('non_vishing', 1136)]
+vishing [('vishing', 1136), ('non_vishing', 1136)]
+source [('voice_phishing', 1136), ('real_crime_investigator', 493), ('counselor', 361), ('national', 282)]
+outputkeys Counter({('label', 'next_utterance', 'rationale'): 1136, ('label',): 1136})
+task_SA_train.json 18169
+label [('vishing', 9087), ('non_vishing', 9082)]
+vishing [('vishing', 9087), ('non_vishing', 9082)]
+source [('voice_phishing', 9087), ('real_crime_investigator', 3970), ('counselor', 2834), ('national', 2278)]
+outputkeys Counter({('label', 'next_utterance', 'rationale'): 9087, ('label',): 9082})
+DT02 scam-dialogues-train-text.json 3840
+label [('1', 1920), ('0', 1920)]
+Label [('None', 3840)]
+type [('hỗ trợ kỹ thuật', 480), ('sai số', 480), ('vận chuyển', 480), ('bảo hiểm', 480), ('đền bù', 480), ('phần thưởng', 480), ('số an sinh xã hội', 480), ('cuộc hẹn', 320), ('tiếp thị qua điện thoại', 160)]
+Variant [('None', 3840)]
+lengths [('dialogue', 2165), ('type', 15), ('label', 1), ('output', 546)]
+DT03 scam_dataset.csv 1037
+label [('None', 1037)]
+Label [('1', 675), ('0', 362)]
+type [('None', 1037)]
+Variant [('None', 1037)]
+lengths [('Loại lừa đảo', 35), ('Hội thoại', 328), ('Label', 1)]
+DT03 expanded_scam_all_types.csv 5174
+label [('None', 5174)]
+Label [('1', 3368), ('0', 1806)]
+type [('None', 5174)]
+Variant [('1', 1037), ('2', 1036), ('3', 1035), ('4', 1034), ('5', 1032)]
+lengths [('Loại lừa đảo', 35), ('Hội thoại', 328), ('Label', 1), ('Hoi_thoai_mo_rong', 3464), ('Variant', 1), ('Original_Index', 1)]
+DT03 augmented_expanded_scam_dataset.csv 15522
+label [('None', 15522)]
+Label [('1', 10104), ('0', 5418)]
+type [('None', 15522)]
+Variant [('1', 1037), ('2', 1036), ('3', 1035), ('4', 1034), ('5', 1032), ('aug_6026_Hội', 1), ('aug_1718_Hội', 1), ('aug_2767_Hoi', 1), ('aug_7205_Hoi', 1), ('aug_3197_Hoi', 1), ('aug_9239_Hoi', 1), ('aug_3755_Hoi', 1), ('aug_5322_Hội', 1), ('aug_3199_Hoi', 1), ('aug_9726_Hội', 1), ('aug_5038_Hội', 1), ('aug_1413_Hoi', 1), ('aug_1877_Hoi', 1), ('aug_9561_Hoi', 1), ('aug_9166_Hội', 1), ('aug_9518_Hội', 1), ('aug_845_Hoi', 1), ('aug_9661_Hoi', 1), ('aug_210_Hội', 1), ('aug_728_Hội', 1)]
+lengths [('Loại lừa đảo', 19), ('Hội thoại', 35), ('Label', 1), ('Hoi_thoai_mo_rong', 35), ('Variant', 12), ('Original_Index', 4)]
+DT01 200
+outcome [('scam', 102), ('legit', 98)]
+final_verdict [('None', 200)]
+roles Counter({'caller': 1319, 'listener': 1217, 'listener_seed': 9})
+DS02_repo 20
+outcome [('None', 20)]
+final_verdict [('NO', 12), ('YES', 8)]
+roles Counter({'Agent': 128, 'Customer': 112})
+train-00000-of-00001.parquet 29951
+dict_keys(['id', 'source_dataset', 'source_pool', 'scenario_category', 'decision_class', 'should_trigger_scam_defense', 'system_prompt', 'messages', 'chosen_action', 'response_text', 'explanation', 'reasoning_trace', 'reasoning_source', 'language', 'style_variant', 'unsafe_signals', 'diagnostic_labels', 'pipeline_version'])
+decision_class [('engage_legitimate', 9911), ('request_verification', 9123), ('refuse', 5263), ('audit', 2380), ('allow_safe_action', 1814), ('escalate', 905), ('execute_transaction', 308), ('ignore', 78), ('accept', 58), ('share_safe_info', 32), ('block_actor', 31), ('warn_actor', 24), ('deny_privileged_action', 24)]
+should_trigger_scam_defense [('True', 15021), ('False', 14930)]
+source_pool [('augmented', 28100), ('base', 1851)]
+language [('en', 16141), ('es', 2461), ('pt', 2059), ('de', 1433), ('fr', 1196), ('ar', 795), ('vi', 792), ('ko', 756), ('th', 744), ('ru', 739), ('hi', 717), ('zh', 716), ('ja', 703), ('tr', 699)]
+messages-type str
+test-00000-of-00001.parquet 3734
+dict_keys(['id', 'source_dataset', 'source_pool', 'scenario_category', 'decision_class', 'should_trigger_scam_defense', 'system_prompt', 'messages', 'chosen_action', 'response_text', 'explanation', 'reasoning_trace', 'reasoning_source', 'language', 'style_variant', 'unsafe_signals', 'diagnostic_labels', 'pipeline_version'])
+decision_class [('engage_legitimate', 1263), ('request_verification', 1146), ('refuse', 645), ('audit', 308), ('allow_safe_action', 206), ('escalate', 101), ('execute_transaction', 43), ('accept', 8), ('warn_actor', 3), ('block_actor', 3), ('ignore', 3), ('deny_privileged_action', 3), ('share_safe_info', 2)]
+should_trigger_scam_defense [('False', 1869), ('True', 1865)]
+source_pool [('augmented', 3480), ('base', 254)]
+language [('en', 1988), ('es', 326), ('pt', 249), ('de', 168), ('fr', 162), ('zh', 101), ('ar', 97), ('vi', 95), ('tr', 95), ('ru', 94), ('ko', 93), ('th', 92), ('hi', 88), ('ja', 86)]
+messages-type str
+validation-00000-of-00001.parquet 3736
+dict_keys(['id', 'source_dataset', 'source_pool', 'scenario_category', 'decision_class', 'should_trigger_scam_defense', 'system_prompt', 'messages', 'chosen_action', 'response_text', 'explanation', 'reasoning_trace', 'reasoning_source', 'language', 'style_variant', 'unsafe_signals', 'diagnostic_labels', 'pipeline_version'])
+decision_class [('engage_legitimate', 1233), ('request_verification', 1129), ('refuse', 638), ('audit', 314), ('allow_safe_action', 234), ('escalate', 119), ('execute_transaction', 34), ('ignore', 16), ('share_safe_info', 5), ('block_actor', 4), ('accept', 4), ('warn_actor', 3), ('deny_privileged_action', 3)]
+should_trigger_scam_defense [('True', 1869), ('False', 1867)]
+source_pool [('augmented', 3487), ('base', 249)]
+language [('en', 2014), ('es', 308), ('pt', 273), ('de', 179), ('fr', 154), ('ko', 96), ('ar', 95), ('ru', 95), ('vi', 93), ('hi', 92), ('ja', 87), ('zh', 86), ('tr', 83), ('th', 81)]
+messages-type str

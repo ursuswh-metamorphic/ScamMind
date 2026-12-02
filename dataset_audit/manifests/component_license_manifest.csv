@@ -1,0 +1,4 @@
+﻿component,revision,declared_license,source_url,copied_version_identity,translation_rights,local_license,commercial,note
+ConvLab/dailydialog,745c1796cfe209b469394567f496815d2bc495d2,"[""cc-by-nc-sa-4.0""]",https://huggingface.co/datasets/ConvLab/dailydialog,UNVERIFIED,UNRESOLVED,UNRESOLVED,NC_RESTRICTION,Upstream public-release terms do not establish identity/rights of copied translated snapshot
+BothBosu/multi-agent-scam-conversation,709db2b6c37f424c3070f29138abb33971e21ab9,"""apache-2.0""",https://huggingface.co/datasets/BothBosu/multi-agent-scam-conversation,UNVERIFIED,UNRESOLVED,UNRESOLVED,UNRESOLVED,Upstream public-release terms do not establish identity/rights of copied translated snapshot
+JimmyMa99/TeleAntiFraud,0872e54b584b28d34e0911dffcf696f0b2e5e49a,"""apache-2.0""",https://huggingface.co/datasets/JimmyMa99/TeleAntiFraud,UNVERIFIED,UNRESOLVED,UNRESOLVED,UNRESOLVED,Upstream public-release terms do not establish identity/rights of copied translated snapshot

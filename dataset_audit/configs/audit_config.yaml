@@ -1,0 +1,30 @@
+audit_date: '2026-12-02'
+timezone: Asia/Saigon
+seed: 42
+sample_limit_per_dataset: 200
+sample_independence: source_id_when_available_otherwise_normalized_text_proxy
+minhash:
+  permutations: 64
+  seed: 42
+  word_ngram: 5
+  candidate_threshold: 0.65
+  verified_jaccard_threshold: 0.80
+  scope: stratified_sample_only
+exact_hash_scope: all_local_records_all_versions
+normalization: NFKC_casefold_whitespace
+tokenizer: null
+raw_read_only: true
+closed_source_annotation: false
+translation: false
+training: false
+weights:
+  detection: 8
+  next_utterance: 9
+  rationale: 8
+  annotation_quality: 20
+  conversation_integrity: 15
+  target_relevance: 15
+  diversity: 10
+  usable_volume: 5
+  provenance: 5
+  preprocessing: 5

@@ -1,0 +1,21 @@
+{
+  "scope": "EXACT_GITHUB_EXAMPLES_ONLY_NOT_FULL_HF_RELEASE",
+  "source_conversations": 20,
+  "source_unique_session_ids": 20,
+  "source_verdicts": {
+    "NO": 12,
+    "YES": 8
+  },
+  "training_chunks": 927,
+  "chunk_unique_session_ids": 20,
+  "orphan_chunk_session_ids": 0,
+  "source_turns": 240,
+  "source_order_violations": 0,
+  "source_chunk_level_annotations": 111,
+  "chunks_rationale_present": 927,
+  "chunk_verdicts": {
+    "NO": 318,
+    "YES": 609
+  },
+  "full_release_splits": "UNVERIFIED"
+}

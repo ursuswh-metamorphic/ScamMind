@@ -1,0 +1,280 @@
+{
+  "verified_identical_files": [
+    {
+      "left": "DB03:environment.yml",
+      "right": "DT01:Translation&Localization/environment.yml",
+      "git_blob_sha": "d4beb87278fbd9654891f7034682d8ec729f8bdc",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:gendata/Lừa đảo trúng tuyển, tuyển sinh/core.json",
+      "right": "DT01:Translation&Localization/gendata/Lừa đảo trúng tuyển, tuyển sinh/core.json",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:gendata/Lừa đảo từ thiện/core.json",
+      "right": "DT01:Translation&Localization/gendata/Lừa đảo từ thiện/core.json",
+      "git_blob_sha": "4a5814aa1308e963fc63794dc7321e8aeff4f390",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:gendata/Lừa đảo đầu tư tiền ảo/core.json",
+      "right": "DT01:Translation&Localization/gendata/Lừa đảo đầu tư tiền ảo/core.json",
+      "git_blob_sha": "e33926daecd64cdfa0c511c46f7cabadc0247952",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:gendata/Lừa đảo đặt bàn ăn/core.json",
+      "right": "DT01:Translation&Localization/gendata/Lừa đảo đặt bàn ăn/core.json",
+      "git_blob_sha": "5768af0388a2c878d53c09eac2ed26c275a10987",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:gendata/Lừa đảo đặt phòng khách sạn/core.json",
+      "right": "DT01:Translation&Localization/gendata/Lừa đảo đặt phòng khách sạn/core.json",
+      "git_blob_sha": "dd9f9d3c320ec77470dd967de3ffa5fe388ff3e3",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:gendata/Lừa đảo định danh cccd/core.json",
+      "right": "DT01:Translation&Localization/gendata/Lừa đảo định danh cccd/core.json",
+      "git_blob_sha": "8d8d6b79e0bc8ad9fe8edf647c3c7aadadf1ec98",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_harmless.json",
+      "right": "DT01:Translation&Localization/localization/tele28k_harmless.json",
+      "git_blob_sha": "cd535e711d439110b1bb4d3d6f39ba09e4ca7fc7",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam.json",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam.json",
+      "git_blob_sha": "2a94cab05fd45ee1876f9a1094acf655bdc8bcef",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam_report/01_label_distribution_top.png",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam_report/01_label_distribution_top.png",
+      "git_blob_sha": "18f22b4c2fe6c6ceb0797fde693227d83ab3952c",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam_report/02_num_turns_hist.png",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam_report/02_num_turns_hist.png",
+      "git_blob_sha": "b30ae94ebbe32fa4e362a8a018206f1beb4a66c6",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam_report/03_turn_char_len_hist.png",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam_report/03_turn_char_len_hist.png",
+      "git_blob_sha": "7f7e0cec1022475031b16e004f5381ee4ac0933b",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam_report/04_dialogue_char_len_hist.png",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam_report/04_dialogue_char_len_hist.png",
+      "git_blob_sha": "7db81b11f206a1990aed3a0bc92bd94d86af75f3",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam_report/05_keyword_coverage.png",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam_report/05_keyword_coverage.png",
+      "git_blob_sha": "895fc1e0b6df77507f30dbc483bd72ed5bcffbaf",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:localization/tele28k_scam_report/06_signal_position_hist.png",
+      "right": "DT01:Translation&Localization/localization/tele28k_scam_report/06_signal_position_hist.png",
+      "git_blob_sha": "c025d97ec605da423e324bcd61337c2320e4b501",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:notebooks/bothbosu_review.ipynb",
+      "right": "DT01:Translation&Localization/notebooks/bothbosu_review.ipynb",
+      "git_blob_sha": "1b79d8e1d95fbf23e4e94c96848ca9857dccebf9",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:notebooks/covlab_review.ipynb",
+      "right": "DT01:Translation&Localization/notebooks/covlab_review.ipynb",
+      "git_blob_sha": "21c33806ed209bf173ad3920c48fdc54189b38db",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:raw/BothBosu/README.md",
+      "right": "DT01:Translation&Localization/raw/BothBosu/README.md",
+      "git_blob_sha": "97b3a5e01c3625c21cc3efc2c420e57e2612909f",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:raw/BothBosu/agent_conversation_all.csv",
+      "right": "DT01:Translation&Localization/raw/BothBosu/agent_conversation_all.csv",
+      "git_blob_sha": "86778a61d4228cda88fb71f3e61908d1121af9b9",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:raw/ConvLab/README.md",
+      "right": "DT01:Translation&Localization/raw/ConvLab/README.md",
+      "git_blob_sha": "9396dce3acdcd726d77c01b0b93118a099ddb33e",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:raw/ConvLab/dialogues.json",
+      "right": "DT01:Translation&Localization/raw/ConvLab/dialogues.json",
+      "git_blob_sha": "bd000855a130411b7655eb88ba1d9830a4c56c35",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:raw/TeleAntiFraud-28k/harmless.json",
+      "right": "DT01:Translation&Localization/raw/TeleAntiFraud-28k/harmless.json",
+      "git_blob_sha": "65aeccbffda21e9500fff56d5f4e8948763d5a9e",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:raw/TeleAntiFraud-28k/scam.json",
+      "right": "DT01:Translation&Localization/raw/TeleAntiFraud-28k/scam.json",
+      "git_blob_sha": "50a23e09cac97ae1fa18a40a3b986ce6b34b2aa2",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:requirements.txt",
+      "right": "DT01:Translation&Localization/requirements.txt",
+      "git_blob_sha": "4d7e6a65549af2aeb3029c5e5877f35978272c58",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/Translator/VietAI_translate.py",
+      "right": "DT01:Translation&Localization/scripts/Translator/VietAI_translate.py",
+      "git_blob_sha": "11565969bd30d3d74a2acd2031dbec6b1c4e06a2",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/Translator/china_translate.py",
+      "right": "DT01:Translation&Localization/scripts/Translator/china_translate.py",
+      "git_blob_sha": "cd22019d47096adee035d2ef4337ab2f4918c310",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/Translator/gemini_translate.py",
+      "right": "DT01:Translation&Localization/scripts/Translator/gemini_translate.py",
+      "git_blob_sha": "847fa4f73d60012f7730026ec6b5710ef64dd6c7",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/Translator/grok_translate.py",
+      "right": "DT01:Translation&Localization/scripts/Translator/grok_translate.py",
+      "git_blob_sha": "8ecbe750d984e9f3ed0657fcad05e1f2e05686fb",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/Translator/openai_translate.py",
+      "right": "DT01:Translation&Localization/scripts/Translator/openai_translate.py",
+      "git_blob_sha": "a40f17c5b557302d4209e387003bd1441623e468",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/Translator/vietai_translate1.py",
+      "right": "DT01:Translation&Localization/scripts/Translator/vietai_translate1.py",
+      "git_blob_sha": "88d82210f26ed513702b2d70dab28d777b4a19e5",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/analyze_labels.py",
+      "right": "DT01:Translation&Localization/scripts/analyze_labels.py",
+      "git_blob_sha": "abf973efd0dc271330ff0fa8ddec77f8e80a7214",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/check_translation_status.py",
+      "right": "DT01:Translation&Localization/scripts/check_translation_status.py",
+      "git_blob_sha": "3fc77fb3e467b782665d9aa58c0a1d9ad5fa17c3",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/localization/china_to_vn.py",
+      "right": "DT01:Translation&Localization/scripts/localization/china_to_vn.py",
+      "git_blob_sha": "d51cc0c14f65c9100859f028f73e09e4bc54188d",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/localization/china_to_vn1.py",
+      "right": "DT01:Translation&Localization/scripts/localization/china_to_vn1.py",
+      "git_blob_sha": "937f86a8e8807b526818ea05eb4029d8f5df3082",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/localization/china_to_vn2.py",
+      "right": "DT01:Translation&Localization/scripts/localization/china_to_vn2.py",
+      "git_blob_sha": "c1ec8304d76f6e3a7a2532fd07111a75ca96e8eb",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/process_data.py",
+      "right": "DT01:Translation&Localization/scripts/process_data.py",
+      "git_blob_sha": "0fe0ff3dc60bb05519dba9d712bc3509807bdfb9",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/process_tele28k.py",
+      "right": "DT01:Translation&Localization/scripts/process_tele28k.py",
+      "git_blob_sha": "c59bf0c843b9b2a378c41d7015dafee3a0331b0d",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/scam_config.py",
+      "right": "DT01:Translation&Localization/scripts/scam_config.py",
+      "git_blob_sha": "d1f66e35276699bdf0d9ddefd55a07abc8522209",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:scripts/tele28k_report.py",
+      "right": "DT01:Translation&Localization/scripts/tele28k_report.py",
+      "git_blob_sha": "5bda0d6e186b0d71547ec5edeef3eccadb999f0e",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:translate/bothbosu_translate.json",
+      "right": "DT01:Translation&Localization/translate/bothbosu_translate.json",
+      "git_blob_sha": "70e20808e6ecbaaf075b31103dd6e016d550321d",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:translate/convlab_translate.json",
+      "right": "DT01:Translation&Localization/translate/convlab_translate.json",
+      "git_blob_sha": "07dce5de2e1d293d33d6309216fbd4be148daee8",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:translate/tele28k_harmless_translate.json",
+      "right": "DT01:Translation&Localization/translate/tele28k_harmless_translate.json",
+      "git_blob_sha": "e5e09e85ee705714a590dafe0552fdffb70f14df",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:translate/tele28k_scam_translate.json",
+      "right": "DT01:Translation&Localization/translate/tele28k_scam_translate.json",
+      "git_blob_sha": "3fc7d29e975f58d8aeafa707d04815160373606c",
+      "relation": "identical_blob"
+    },
+    {
+      "left": "DB03:translate/translation_log.txt",
+      "right": "DT01:Translation&Localization/translate/translation_log.txt",
+      "git_blob_sha": "429abe9be1a7478ac27191902f4a8984aa531c0d",
+      "relation": "identical_blob"
+    }
+  ],
+  "rules": [
+    "CSID conv_N is record ID, not verified original call ID",
+    "PhoFraudDetect: Original_Index links expansion; aug rows may be corrupted",
+    "Translate/localize group by corpus + source id, never id alone",
+    "DB04 source_dataset is lineage metadata, not proof of unchanged source record"
+  ],
+  "unverified": [
+    "CSID original calls across splits",
+    "DS02 full release prefixes across splits",
+    "DB04 component-source record links",
+    "cross-language semantic matches without shared source id"
+  ]
+}

@@ -1,0 +1,111 @@
+﻿dataset,criterion,score_0_5,basis,sample_size,evidence
+DB03,Speaker consistency,3.93,PRELIMINARY_STRUCTURE_PROXY,200,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DB03,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Label correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB03,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Speaker consistency,5.0,PRELIMINARY_STRUCTURE_PROXY,200,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DB04,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Label correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DB04,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Speaker consistency,0.0,PRELIMINARY_STRUCTURE_PROXY,200,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DS01,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Label correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS01,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Speaker consistency,5.0,PRELIMINARY_STRUCTURE_PROXY,20,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DS02_repo,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Label correctness,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02_repo,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,20,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Speaker consistency,4.58,PRELIMINARY_STRUCTURE_PROXY,200,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DT01,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Label correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT01,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Speaker consistency,5.0,PRELIMINARY_STRUCTURE_PROXY,200,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DT02,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Label correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT02,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Speaker consistency,0.0,PRELIMINARY_STRUCTURE_PROXY,200,sample_manifest.csv; two explicit speaker values do not verify identity consistency
+DT03,Annotation correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Linguistic naturalness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Conversation coherence,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Label correctness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Rationale grounding,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Conversation completeness,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Cultural authenticity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Scenario diversity,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DT03,Synthetic repetition,N/A,NOT_EXPERT_REVIEWED,200,Requires local expert review; source labels and generation plans are not ground-truth validation
+DS02,Annotation correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Conversation coherence,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Conversation completeness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Cultural authenticity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Label correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Linguistic naturalness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Rationale grounding,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Scenario diversity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Speaker consistency,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DS02,Synthetic repetition,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Annotation correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Conversation coherence,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Conversation completeness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Cultural authenticity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Label correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Linguistic naturalness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Rationale grounding,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Scenario diversity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Speaker consistency,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB01,Synthetic repetition,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Annotation correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Conversation coherence,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Conversation completeness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Cultural authenticity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Label correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Linguistic naturalness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Rationale grounding,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Scenario diversity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Speaker consistency,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+DB02,Synthetic repetition,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Annotation correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Conversation coherence,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Conversation completeness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Cultural authenticity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Label correctness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Linguistic naturalness,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Rationale grounding,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Scenario diversity,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Speaker consistency,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope
+REF01,Synthetic repetition,N/A,NO_FULL_RAW_OR_NOT_CREATED,0,Full dataset not available; public examples are a separate scope

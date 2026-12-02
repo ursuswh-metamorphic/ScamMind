@@ -1,0 +1,8 @@
+dataset_audit/raw/
+dataset_audit/private/
+__pycache__/
+*.pyc
+CSID.zip
+dataset_audit/.deps/
+dataset_audit/*peek*
+dataset_audit/*.log

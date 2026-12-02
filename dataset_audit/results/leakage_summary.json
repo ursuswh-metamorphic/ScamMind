@@ -1,0 +1,24 @@
+{
+  "exact_normalized_split_evidence_rows": {
+    "DS01 / exact": 21,
+    "DB04 / exact": 38,
+    "DS01 / normalized": 21,
+    "DB04 / normalized": 38
+  },
+  "csid_prefix_containment_pairs": 12046,
+  "csid_prefix_affected_unique_records": 6709,
+  "csid_prefix_pairs_by_split": {
+    "DS01:task_SA_dev.json | DS01:task_SA_train.json": 5641,
+    "DS01:task_SA_dev.json | DS01:task_SA_test.json": 715,
+    "DS01:task_SA_test.json | DS01:task_SA_train.json": 5690
+  },
+  "note": "pair count is not number of unique source calls; prefix identity is strong candidate evidence, shared generic openings alone were not matched",
+  "cross_dataset_normalized": [
+    {
+      "left": "DB03",
+      "right": "DT01",
+      "count": "54984",
+      "unit": "shared_text_hashes"
+    }
+  ]
+}
