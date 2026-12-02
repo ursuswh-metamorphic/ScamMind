@@ -12,7 +12,7 @@ class LocalReviewHTTP(unittest.TestCase):
             self.assertTrue(tmp.resolve().is_relative_to(parent.resolve()))
             for p in (ROOT/'data_pipeline/configs').glob('*.yaml'):shutil.copyfile(p,tmp/p.name)
             cfg=yaml.safe_load((tmp/'etsa.yaml').read_text());cfg['private_dir']=str(tmp);(tmp/'etsa.yaml').write_text(yaml.safe_dump(cfg))
-            r=fixture();r['conversation'][0]['text']='Lịch họp. Email test@example.org';sid=r['sample_id'];dbpath=tmp/'fixture.sqlite'
+            r=fixture();r['conversation'][0]['text']='Lịch họp. This is John Doe. Email test@example.org';sid=r['sample_id'];dbpath=tmp/'fixture.sqlite'
             with sqlite3.connect(dbpath) as db:db.execute('CREATE TABLE records(id TEXT PRIMARY KEY,payload TEXT)');db.execute('INSERT INTO records VALUES (?,?)',(sid,json.dumps(r)))
             db.close()
             (tmp/'active_run.json').write_text(json.dumps({'database':str(dbpath),'fingerprint':'fixture-fingerprint'}));(tmp/'pilot.json').write_text(json.dumps([{'sample_id':sid,'source':'ICFD','double_annotation':True}]))
@@ -23,7 +23,7 @@ class LocalReviewHTTP(unittest.TestCase):
                 with urllib.request.urlopen(base+path,timeout=5) as resp:return resp.read().decode()
             try:
                 csrf=re.search("token='([a-f0-9]+)'",get('/')).group(1)
-                context=json.loads(get('/context?id='+sid+'&reviewer=reviewer_a'));self.assertNotIn('original_label',context);self.assertNotIn('test@example.org',json.dumps(context))
+                context=json.loads(get('/context?id='+sid+'&reviewer=reviewer_a'));self.assertNotIn('original_label',context);self.assertNotIn('test@example.org',json.dumps(context));self.assertNotIn('John Doe',json.dumps(context))
                 with self.assertRaises(urllib.error.HTTPError):get('/rationale?id='+sid+'&reviewer=reviewer_a')
                 with self.assertRaises(urllib.error.HTTPError):get('/agentic?id='+sid+'&reviewer=reviewer_a')
                 def post(kind,who='reviewer_a',**kwargs):

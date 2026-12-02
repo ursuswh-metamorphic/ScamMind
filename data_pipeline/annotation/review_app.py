@@ -9,6 +9,10 @@ from data_pipeline.annotation.review_queue import redact,agreement
 from data_pipeline.quality.validators import review_allowed
 from data_pipeline.storage import unpack
 from data_pipeline.annotation.agentic import review_bridge
+from data_pipeline.annotation.agentic.privacy import redact_text
+
+def display_redact(text):
+    return redact(redact_text(text)[0])
 def serve(config_path=None,port=8765,ready=None):
     cfg=load(config_path);private=ROOT/cfg['private_dir'];active=json.loads((private/'active_run.json').read_text());pilots=json.loads((private/'pilot.json').read_text());ids={r['sample_id'] for r in pilots};csrf=secrets.token_hex(24)
     def current_queue():
@@ -43,11 +47,11 @@ def serve(config_path=None,port=8765,ready=None):
                 if u.path=='/queue':return self.reply(current_queue())
                 sid=q.get('id',[''])[0];reviewer=q.get('reviewer',[''])[0];r=get_record(sid)
                 if reviewer not in cfg['quality_gates']['reviewer_ids']+cfg['quality_gates']['adjudicator_ids']:raise PermissionError('Unknown reviewer')
-                if u.path=='/context':return self.reply({'sample_id':sid,'conversation':[dict(t,text=redact(t['text'])) for t in r['conversation']],'observation_hash':digest(json.dumps(r['conversation'],sort_keys=True)),'warning':'Best-effort redaction. Check names/address/identifiers; use insufficient evidence if unsafe.'})
+                if u.path=='/context':return self.reply({'sample_id':sid,'conversation':[dict(t,text=display_redact(t['text'])) for t in r['conversation']],'observation_hash':digest(json.dumps(r['conversation'],sort_keys=True)),'warning':'Best-effort redaction. Check names/address/identifiers; use insufficient evidence if unsafe.'})
                 if u.path=='/rationale':
                     with conn() as db:prior=db.execute('SELECT 1 FROM reviews WHERE sample=? AND reviewer=? AND kind=?',(sid,reviewer,'blind_label')).fetchone()
                     if not prior:raise PermissionError('Blind label must be saved first')
-                    return self.reply({'rationale':redact(r['rationale'] or ''),'criteria':cfg['quality_gates']['review_criteria']})
+                    return self.reply({'rationale':display_redact(r['rationale'] or ''),'criteria':cfg['quality_gates']['review_criteria']})
                 if u.path=='/agentic':
                     if reviewer not in cfg['quality_gates']['adjudicator_ids']:
                         with conn() as db:prior=db.execute('SELECT 1 FROM reviews WHERE sample=? AND reviewer=? AND kind=?',(sid,reviewer,'blind_label')).fetchone()
@@ -56,7 +60,7 @@ def serve(config_path=None,port=8765,ready=None):
                 if u.path=='/provenance':
                     if reviewer not in cfg['quality_gates']['adjudicator_ids']:raise PermissionError('Adjudication only')
                     with conn() as db:reviews=[json.loads(p[0]) for p in db.execute('SELECT payload FROM reviews WHERE sample=? AND kind=?',(sid,'rationale_review'))]
-                    return self.reply({'source':{k:r[k] for k in ['source_reference','original_label','annotation_origin','license_status','quality_flags']},'rationale':redact(r['rationale'] or ''),'independent_reviews':reviews,'criteria':cfg['quality_gates']['review_criteria']})
+                    return self.reply({'source':{k:r[k] for k in ['source_reference','original_label','annotation_origin','license_status','quality_flags']},'rationale':display_redact(r['rationale'] or ''),'independent_reviews':reviews,'criteria':cfg['quality_gates']['review_criteria']})
                 self.reply({'error':'not found'},404)
             except (ValueError,PermissionError) as e:self.reply({'error':str(e)},403)
         def do_POST(self):
