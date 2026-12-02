@@ -1,0 +1,26 @@
+{
+  "environment_presence_only": {
+    "HF_TOKEN": false,
+    "HUGGING_FACE_HUB_TOKEN": false,
+    "HF_HOME": false,
+    "HF_TOKEN_PATH": false,
+    "HF_ENDPOINT": false
+  },
+  "sdk_default_endpoint": true,
+  "sdk_token_file_exists": true,
+  "default_sdk": {
+    "whoami": "FAILED",
+    "error_type": "HTTPError",
+    "http_status": 401
+  },
+  "cached_session_without_env_override": {
+    "whoami": "FAILED",
+    "error_type": "HTTPError",
+    "http_status": 401
+  },
+  "public_metadata": {
+    "status": "OK",
+    "revision": "ef6b72a2948396eadd4870b926bf21b77c827032",
+    "gated": "auto"
+  }
+}

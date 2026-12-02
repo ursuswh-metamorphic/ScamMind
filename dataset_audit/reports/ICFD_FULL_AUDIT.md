@@ -1,6 +1,6 @@
 # ICFD Full Audit — trạng thái chưa hoàn tất
 
-Ngày kiểm tra: 2026-12-02T10:45:41.137110+00:00. **Không có full audit được xác nhận ở lần chạy này.** Không dùng tên báo cáo để ngụ ý đã tải hoặc kiểm đủ dữ liệu.
+Ngày kiểm tra: 2026-12-02T10:56:07.217000+00:00. **Không có full audit được xác nhận ở lần chạy này.** Không dùng tên báo cáo để ngụ ý đã tải hoặc kiểm đủ dữ liệu.
 
 | Kiểm tra | Kết quả |
 |---|---|
@@ -8,12 +8,22 @@ Ngày kiểm tra: 2026-12-02T10:45:41.137110+00:00. **Không có full audit đư
 | CLI execution | BLOCKED_BY_OS_POLICY; WinError 4551 |
 | SDK whoami | NOT_LOGGED_IN_OR_INVALID_SESSION |
 | Full release access | DENIED_OR_UNAVAILABLE; HTTP 401 |
+| Active SDK cache file last modified | 2025-07-01T07:59:11.460007+00:00 |
 | Full source/chunks/splits | UNVERIFIED |
 | Full corpus CSID-usable count | UNVERIFIED; không phải 0, 31000 hoặc 1111071 |
 
 Chỉ dùng SDK-managed cached credentials; không mở/in/lưu token. HTTP 401 không đủ để phân biệt chưa đăng nhập với phiên không còn hợp lệ. CLI legacy bị Windows Application Control chặn; SDK là phương thức API độc lập, không sửa/bỏ chính sách hệ điều hành. Không tự chấp thuận điều kiện hoặc lấy credential từ browser.
 
 Người dùng cần chạy `hf auth login` trong terminal riêng. Nếu CLI chưa có, có thể đăng nhập tương tác bằng Python đã cài: `python -c "from huggingface_hub import login; login()"`. Không gửi token vào chat. Tự xem và chấp thuận [điều kiện truy cập](https://huggingface.co/datasets/rishia2220/icfd-31k) nếu được yêu cầu. Sau đó chạy `scripts/icfd_access_v2.py`, `scripts/download_icfd_full_v2.py`; full profiling vẫn cần dựa trên schema được tải thật, chưa được đánh dấu hoàn tất.
+
+Người dùng đã báo đăng nhập/chấp thuận, nhưng kiểm tra lại tại local SDK vẫn HTTP 401. `hf_session_diagnostics_v2.json` chỉ ghi presence flags/status, không chứa token. Không có HF_TOKEN/HUGGING_FACE_HUB_TOKEN environment override; active cache file vẫn có timestamp 01/07/2025 ở lần kiểm tra này. Vì vậy cần xác minh login bằng đúng interpreter mà audit sử dụng, không chỉ browser hoặc môi trường khác:
+
+```powershell
+& 'C:\Users\USER\AppData\Local\Programs\Python\Python312\python.exe' -c "from huggingface_hub import login; login()"
+& 'C:\Users\USER\AppData\Local\Programs\Python\Python312\python.exe' -c "from huggingface_hub import HfApi; print(HfApi().whoami()['name'])"
+```
+
+Chỉ metadata công khai được kiểm tra không dùng token; file gated luôn dùng phiên SDK đã lưu. Không xem giá trị credential, không tìm token trong browser và không chấp thuận terms thay người dùng. Sau acquisition, chạy `inspect_icfd_release_v2.py` để khám phá schema thật trước full profiling; script từ chối chạy nếu access chưa GRANTED.
 
 ## Bằng chứng đã có và tái sử dụng
 

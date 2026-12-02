@@ -70,12 +70,22 @@ Ngày kiểm tra: {auth['checked_utc']}. **Không có full audit được xác n
 | CLI execution | {auth.get('whoami_cli_status','ran')}; WinError {auth.get('whoami_cli_winerror','N/A')} |
 | SDK whoami | {auth['authentication']} |
 | Full release access | {auth['release_summary_access']}; HTTP {auth.get('http_status','N/A')} |
+| Active SDK cache file last modified | {auth.get('sdk_token_file_modified_utc','NOT_RECORDED')} |
 | Full source/chunks/splits | UNVERIFIED |
 | Full corpus CSID-usable count | UNVERIFIED; không phải 0, 31000 hoặc 1111071 |
 
 Chỉ dùng SDK-managed cached credentials; không mở/in/lưu token. HTTP 401 không đủ để phân biệt chưa đăng nhập với phiên không còn hợp lệ. CLI legacy bị Windows Application Control chặn; SDK là phương thức API độc lập, không sửa/bỏ chính sách hệ điều hành. Không tự chấp thuận điều kiện hoặc lấy credential từ browser.
 
 Người dùng cần chạy `hf auth login` trong terminal riêng. Nếu CLI chưa có, có thể đăng nhập tương tác bằng Python đã cài: `python -c "from huggingface_hub import login; login()"`. Không gửi token vào chat. Tự xem và chấp thuận [điều kiện truy cập](https://huggingface.co/datasets/rishia2220/icfd-31k) nếu được yêu cầu. Sau đó chạy `scripts/icfd_access_v2.py`, `scripts/download_icfd_full_v2.py`; full profiling vẫn cần dựa trên schema được tải thật, chưa được đánh dấu hoàn tất.
+
+Người dùng đã báo đăng nhập/chấp thuận, nhưng kiểm tra lại tại local SDK vẫn HTTP 401. `hf_session_diagnostics_v2.json` chỉ ghi presence flags/status, không chứa token. Không có HF_TOKEN/HUGGING_FACE_HUB_TOKEN environment override; active cache file vẫn có timestamp 01/07/2025 ở lần kiểm tra này. Vì vậy cần xác minh login bằng đúng interpreter mà audit sử dụng, không chỉ browser hoặc môi trường khác:
+
+```powershell
+& 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe' -c "from huggingface_hub import login; login()"
+& 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe' -c "from huggingface_hub import HfApi; print(HfApi().whoami()['name'])"
+```
+
+Chỉ metadata công khai được kiểm tra không dùng token; file gated luôn dùng phiên SDK đã lưu. Không xem giá trị credential, không tìm token trong browser và không chấp thuận terms thay người dùng. Sau acquisition, chạy `inspect_icfd_release_v2.py` để khám phá schema thật trước full profiling; script từ chối chạy nếu access chưa GRANTED.
 
 ## Bằng chứng đã có và tái sử dụng
 

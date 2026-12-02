@@ -2,11 +2,15 @@
 from common import ROOT, dump
 import subprocess,shutil,sys,datetime
 from pathlib import Path
-from huggingface_hub import HfApi,hf_hub_download
+from huggingface_hub import HfApi,hf_hub_download,constants
 
 def main():
     repo='rishia2220/icfd-31k'
     report={'dataset':repo,'checked_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'credential_handling':'SDK-managed cached session only; no credential values recorded','terms_acceptance':'USER_ONLY','full_audit_status':'UNVERIFIED'}
+    active_path=Path(constants.HF_TOKEN_PATH)
+    report['sdk_token_file_exists']=active_path.is_file()
+    if active_path.is_file():
+        report['sdk_token_file_modified_utc']=datetime.datetime.fromtimestamp(active_path.stat().st_mtime,datetime.timezone.utc).isoformat()
     cli=shutil.which('hf')
     legacy=Path(sys.executable).parent/'Scripts'/'huggingface-cli.exe'
     command=[cli,'auth','whoami'] if cli else [str(legacy),'whoami'] if legacy.exists() else None
@@ -28,7 +32,8 @@ def main():
         report['authentication']='NOT_LOGGED_IN_OR_INVALID_SESSION'
         report['authentication_error_type']=type(e).__name__
     try:
-        info=api.dataset_info(repo,files_metadata=True)
+        # Public metadata is inspected anonymously; gated content still uses the saved session below.
+        info=HfApi(token=False).dataset_info(repo,files_metadata=True)
         report['revision']=info.sha;report['gated']=info.gated
         files=[{'path':s.rfilename,'size':s.size} for s in info.siblings]
         dump('raw/DS02_full/_file_listing_v2.json',{'revision':info.sha,'files':files})
